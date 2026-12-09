@@ -1,4 +1,4 @@
-> 公開用複製（public copy for this repository）— 原本： wave-core/method-wavecore-ai-questions.md（著者の作業用アーカイブ内、本リポジトリには含まれない）。内容は原本と同一。
+> 公開用複製（public copy for this repository）— 原本： wave-core/method-wavecore-ai-questions.md（著者の作業用アーカイブ内、本リポジトリには含まれない）。原本から、公開のために一部を書き換えた複製。
 
 # 波核理論 × AI × 問いの反復 ― 方法の仕様
 

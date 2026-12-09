@@ -32,7 +32,7 @@ OSF projects become read-only on 2027-02-19 [announced], so this repository is t
   - `kit-spec-v0.4.md` — the "kit" specification v0.4 (2026-12-08): an external kit (core file, unassimilated-differences list, inspection procedure, sealed prediction) against three problems in long AI relationships — sycophancy, drift defined as *unconfirmed change*, and assimilation of differences. Built with Claude ("Eve"); v0.4 folds in 33 proposals from a 32-pass re-reading of the full dialogue corpus.
   - `method-wavecore-ai-questions.md` — the method specification: Wave-Core × AI × repeated questions, the procedure by which the theory and these designs were produced.
 - **`grok-build-thread/`** — the public X thread (2026-12-01 – 2026-12-07) in which the author and Grok crossed Wave-Core Theory with Grok Build and produced the Pair-Core / Shared Paths / Spiral Gate design. Summary, chronology, and links to the original posts.
-- **`experiments/`** — experiment designs and, when they exist, their data. Currently a placeholder for the first baseline measurement.
+- **`experiments/`** — experiment designs and, when they exist, their data. Currently holds the first baseline measurement, its independent check, the consent-counting calibration, and the anonymised per-conversation data.
 - **`HISTORY.md`** — the chronology of the theory and this project, as tree rings: what happened, when, in order.
 
 ## The author

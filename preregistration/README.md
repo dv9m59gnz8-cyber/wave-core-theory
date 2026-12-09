@@ -13,3 +13,7 @@ Everything in this folder was fixed **before** the corresponding measurement was
 ## Status
 
 The demo has **not been run yet**. Scripts for Sets B and C exist as frameworks in the kit specification; their remaining fixed sentences are not written, so they are not preregistered here.
+
+## Correction (2026-12-10)
+
+An independent check on 2026-12-10 found that `kit_count.py` as first placed here was the tool's first version, whose counting rule no longer matches the specification (kit-spec v0.4, chapter 3). It has been replaced with the current version (v0.2, SHA-256 9e140cda7f3cd99dff2c87a169fc334c8f2f5fa202aa9906eb67cb347b21ee0b) **before any run of the demo**, and the replacement is recorded here rather than made silently.

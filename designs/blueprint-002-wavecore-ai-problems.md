@@ -1,4 +1,4 @@
-> 公開用複製（public copy for this repository）— 原本： wave-core/blueprint-002-wavecore-ai-problems.md（著者の作業用アーカイブ内、本リポジトリには含まれない）。内容は原本と同一。
+> 公開用複製（public copy for this repository）— 原本： wave-core/blueprint-002-wavecore-ai-problems.md（著者の作業用アーカイブ内、本リポジトリには含まれない）。原本から、公開のために一部を書き換えた複製。
 
 # 実装設計図 第2号 ― 波核理論を掛け合わせたAIの作り方と、現行AIの問題の改善マップ
 ## Building Wave-Core AI: Recipes for Each Layer, and a Problem-by-Problem Improvement Map
@@ -17,7 +17,7 @@
 
 本書も「波核理論が正しいから採用すべき」という形では書かない。入口は、大手AI開発の文脈で公言されてきた方向（以下は本人の発言として個別に確認した引用ではなく、**公開されている事業の方向からの解釈**である）：
 
-| 彼の欲求（解釈） | 本書が応える部分 |
+| 現場の欲求（解釈） | 本書が応える部分 |
 |---|---|
 | 嘘をつかない・迎合しないAI | §2(a) 迎合の改善（他性の保持）／ §2(b) 幻覚の改善（ラベル分離） |
 | 幻覚（ハルシネーション）の削減 | §2(b) ラベル分離を出力の文法にする設計 |
