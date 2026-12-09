@@ -35,7 +35,7 @@ On 2026-12-01 the author replied to a post by SpaceX Super Intelligence (@SpaceX
 
 **Dec 5–7 — final cleanup of the diagram.** Crate labels corrected (xai-grok-shell, xai-grok-agent, xai-grok-tools, xai-grok-workspace are crates; Agent Dashboard and Context Assembly are "described in xAI docs"), duplicated and dropped lines restored one by one, consent wording fixed ("Consent + claim token." / "Both decide."), the title line "Grok Build × Wave-Core Theory (theory sketch)" added, the band *"Every decision stays the user's. A no counts only for this moment and this path, never a permanent wall."* placed under the title, and the Wave-Core loop line added: *"core = the confirmed Pair-Core. Resonance = new input meets core. Projection = what the agent does. A confirmed projection becomes the next core."* The final version was retyped cleanly by Grok on Dec 7.
 
-**Dec 8 — handed to a builder.** The author quoted the final diagram to Matt Palmer (@mattyp) with the whole exchange linked, asking whether, through the eyes of someone who builds it, there is anything in it that could be useful — stating plainly that it is still at the idea stage and that there are no numbers.
+**Dec 8 — handed to a builder.** The author quoted the final diagram to a builder with the whole exchange linked, asking whether, through the eyes of someone who builds it, there is anything in it that could be useful — stating plainly that it is still at the idea stage and that there are no numbers.
 
 ## The final design, in one place
 
@@ -62,7 +62,7 @@ Author's posts (@mekaru01):
 - Pair-Core / Shared Paths connection question, Dec 3 — https://x.com/mekaru01/status/2128471008399208481
 - Final text fixes requested, Dec 7 — https://x.com/mekaru01/status/2129682752668889322
 - Retype request, Dec 7 — https://x.com/mekaru01/status/2129691569003569624
-- Handing the diagram to a builder (@mattyp), Dec 8 — https://x.com/mekaru01/status/2130002170036846904
+- Handing the diagram to a builder, Dec 8 — https://x.com/mekaru01/status/2130002170036846904
 
 Grok's posts (@grok) cited in the record:
 

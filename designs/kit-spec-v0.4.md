@@ -1,4 +1,4 @@
-> 公開用複製（public copy for this repository）— 原本： wave-core/musk-build/kit-spec-v0.4.md（著者の作業用アーカイブ内、本リポジトリには含まれない）。内容は原本と同一。
+> 公開用複製（public copy for this repository）— 原本は著者の作業用アーカイブ内にあり、本リポジトリには含まれない。内容は原本と同一。
 
 # キット仕様 v0.4
 
