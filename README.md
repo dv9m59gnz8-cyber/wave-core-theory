@@ -38,3 +38,9 @@ OSF projects become read-only on 2027-02-19 [announced], so this repository is t
 ## The author
 
 Masatsune Mekaru （銘苅将永）, Japan. Not an engineer and not a professional researcher — the designs here are offered in exactly that spirit: worked out in public dialogue with AI, and handed to people who can test them. The final decision on every design stays with the person using it; that principle is itself part of the theory.
+
+## License
+
+The documentation in this repository (all text, designs, and records) is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)** — see `LICENSE-CC-BY-4.0.txt`. You may share and adapt it, including commercially, as long as you give appropriate credit.
+
+Code in this repository is licensed under the **MIT License** — see `LICENSE`.
