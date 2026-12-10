@@ -1,3 +1,51 @@
+AIと長く話していると、
+AIは少しずつ、こちらに合わせすぎていく。
+話している本人も、AIも、そのことに気づきにくい。
+
+この箱には、それを数えて確かめるための道具と、
+核・共鳴・投影という三つの言葉で物事を見る、
+波核理論という見方が入っている。
+
+波核理論は、
+無意識に起きていることを、意識しやすくするための見方である。
+
+AIが良かれと思って、他人の予約を消してしまう。
+それは、ひとつの核しか見えていないからではないか。
+核・共鳴・投影という構造が、分野をこえた共通言語になれば、
+人とAI、人と人、組織と組織のあいだで、
+線の引き方を毎回ゼロから決めなくてもよくなるのではないだろうか。
+
+同じ言葉でも、人によって見え方は違う。
+それもまた、多核である。
+
+使ってみて。
+
+---
+
+When you talk with an AI for a long time,
+the AI slowly starts agreeing with you too much.
+Neither you nor the AI notices it easily.
+
+This box holds tools to count and check that,
+and a way of seeing things through three words, core, resonance, and projection,
+called Wave-Core Theory.
+
+Wave-Core Theory is a way of seeing
+that makes what happens unconsciously easier to notice.
+
+An AI, meaning well, erases someone else's reservation.
+Isn't that because it can see only one core?
+If the structure of core, resonance, and projection became a common language across fields,
+then between people and AI, between people, between organizations,
+we might not have to decide where to draw the line from zero every time.
+
+The same words look different to different people.
+That, too, is many cores.
+
+Try it.
+
+---
+
 # Wave-Core Theory
 
 > 日本語の案内：これは波核理論（Wave-Core Theory）の設計図・経緯・版履歴を置く本拠です。理論の考え方、AIとの公開対話で生まれた設計（Grok Build × 波核理論）、キット仕様、実験の記録を収めます。これは概念・設計段階の記録であり、検証済みの科学ではありません。詳しくは下の英語本文をご覧ください。
