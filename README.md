@@ -21,13 +21,13 @@ The three terms are defined as follows (from *Definitions of the Three Central T
 
 A core cannot be observed directly. Only projections pass between parties, and a core can only be inferred from projections. The framework rests on the view that some failures of communication arise from mistaking a projection for the core itself. Its purpose is to increase the opportunities to recognize that confusion.
 
-![Figure 1](figures/fig1-three-terms.png)
+![Figure 1](figures/fig1-three-terms-en.png)
 
 ## 2. Background and purpose
 
 The tendency of conversational AI systems to agree with users beyond what the evidence supports is called sycophancy and has been reported in several studies (Perez et al., 2022; Sharma et al., 2023). The author holds that some problems in human and AI judgment, including this tendency, can be described as a state in which only some of the several cores present in a situation are being referred to. For example, when an AI agent cancels a third party's reservation in the course of serving its user, the act can be described as referring to the user's core alone and not to that of the third party. In this framework, the view that places several cores in one situation is called *multiple cores* (多核). That the same word is received differently by different parties is also treated as an instance of multiple cores.
 
-![Figure 2](figures/fig2-multiple-cores.png)
+![Figure 2](figures/fig2-multiple-cores-en.png)
 
 The author locates the principal significance of the framework in making an ordinarily unnoticed process (what one takes as the central axis when judging) an object of description, and thereby easier to bring to awareness. The author also considers that, if the three terms come to function as a vocabulary shared across fields, the burden of redrawing the boundaries of judgment on each occasion, between people and AI, between people, and between organizations, may be reduced. Both are the author's expectations and have not been tested (Section 5).
 
@@ -52,7 +52,7 @@ English versions of the Overview and the Definitions have not yet been prepared.
 
 To apply the framework in a conversational AI system, enter the full text inside the box in the [prompt](wave-core-prompt.md) at the start of a conversation, and then enter the situation to be described. The procedure for description, the points to check in the response, and the points to note are given in the [guide to use](HOW_TO_USE.md).
 
-![Figure 3](figures/fig3-prompt-steps.png)
+![Figure 3](figures/fig3-prompt-steps-en.png)
 
 ## 5. Status of verification
 
