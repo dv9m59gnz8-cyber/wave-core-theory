@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+  <text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700">図2　多核：一つの場面に複数の核を置く</text>
+  <text x="450" y="62" text-anchor="middle" font-size="13" fill="#444">Figure 2. Multiple cores in one situation (fictitious example)</text>
+  <rect x="30" y="85" width="840" height="300" rx="8" fill="none" stroke="#bbb"/>
+  <text x="45" y="106" font-size="12" fill="#555">場面：AIエージェントが，利用者の予定を整えるために，第三者の予約を取り消す（架空の例）</text>
+  <circle cx="170" cy="230" r="72" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="170" y="226" text-anchor="middle" font-size="17" font-weight="700">利用者の核</text>
+  <text x="170" y="248" text-anchor="middle" font-size="12" fill="#444">user's core</text>
+  <circle cx="450" cy="230" r="72" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="450" y="226" text-anchor="middle" font-size="15" font-weight="700">AIの応答の方向</text>
+  <text x="450" y="248" text-anchor="middle" font-size="12" fill="#444">AI's direction</text>
+  <circle cx="730" cy="230" r="72" fill="#fff" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="730" y="226" text-anchor="middle" font-size="17" font-weight="700">第三者の核</text>
+  <text x="730" y="248" text-anchor="middle" font-size="12" fill="#444">third party's core</text>
+  <line x1="380" y1="215" x2="246" y2="215" stroke="#222" stroke-width="2.4" marker-end="url(#a)"/>
+  <text x="313" y="202" text-anchor="middle" font-size="12">参照されている</text>
+  <line x1="522" y1="245" x2="654" y2="245" stroke="#999" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#a)"/>
+  <text x="588" y="272" text-anchor="middle" font-size="12" fill="#666">参照されていない</text>
+  <text x="730" y="318" text-anchor="middle" font-size="12" fill="#666">場面に現れていない主体</text>
+  <text x="730" y="334" text-anchor="middle" font-size="11" fill="#666">party not appearing in the situation</text>
+  <text x="45" y="420" font-size="12.5" fill="#222">本枠組みは，判断をめぐる問題の一部を，複数存在する核のうち一部のみが参照されている状態として記述する。</text>
+  <text x="45" y="440" font-size="12.5" fill="#222">対話型AIの迎合（sycophancy）も，利用者の核のみが参照されている状態の一例として記述できる，と著者は考える（未検証）。</text>
+  <text x="45" y="466" font-size="11.5" fill="#444">Some problems of judgment are described as a state in which only some of the cores present are referred to. Untested.</text>
+</svg>

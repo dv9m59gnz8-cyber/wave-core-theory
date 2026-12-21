@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif">
+  <rect width="900" height="510" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+  </defs>
+  <text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#111">図1　核・共鳴・投影の関係</text>
+  <text x="450" y="62" text-anchor="middle" font-size="13" fill="#444">Figure 1. Relation of core, resonance, and projection</text>
+  <!-- region of non-observable -->
+  <rect x="40" y="100" width="230" height="250" rx="6" fill="#f2f2f2" stroke="#999" stroke-dasharray="5 4"/>
+  <rect x="630" y="100" width="230" height="250" rx="6" fill="#f2f2f2" stroke="#999" stroke-dasharray="5 4"/>
+  <text x="155" y="124" text-anchor="middle" font-size="12" fill="#555">観察できない領域 / not observable</text>
+  <text x="745" y="124" text-anchor="middle" font-size="12" fill="#555">観察できない領域 / not observable</text>
+  <circle cx="155" cy="225" r="70" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <circle cx="745" cy="225" r="70" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="155" y="220" text-anchor="middle" font-size="22" font-weight="700">核 A</text>
+  <text x="155" y="244" text-anchor="middle" font-size="12" fill="#444">core A</text>
+  <text x="745" y="220" text-anchor="middle" font-size="22" font-weight="700">核 B</text>
+  <text x="745" y="244" text-anchor="middle" font-size="12" fill="#444">core B</text>
+  <!-- projections -->
+  <line x1="228" y1="195" x2="668" y2="195" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="672" y1="255" x2="232" y2="255" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="450" y="183" text-anchor="middle" font-size="15">投影（言葉，行い，見え方）</text>
+  <text x="450" y="283" text-anchor="middle" font-size="15">投影</text>
+  <text x="450" y="300" text-anchor="middle" font-size="12" fill="#444">projection: words, actions, how a thing appears</text>
+  <!-- resonance -->
+  <path d="M155,298 C155,350 745,350 745,298" fill="none" stroke="#666" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="450" y="395" text-anchor="middle" font-size="15">共鳴：互いの作用により，それぞれに変化が生じる</text>
+  <text x="450" y="413" text-anchor="middle" font-size="12" fill="#444">resonance: mutual action through which a change arises in each core</text>
+  <text x="40" y="462" font-size="12" fill="#333">主体の間で授受されるのは投影のみであり，核は投影から推定される。主体は人に限らない（人，組織，AI，物）。</text>
+  <text x="40" y="482" font-size="12" fill="#333">Only projections pass between parties; a core is inferred from projections. Parties are not limited to persons.</text>
+</svg>

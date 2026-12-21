@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 584" font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif">
+<rect width="900" height="584" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700">図3　プロンプトの手順</text>
+<text x="450" y="62" text-anchor="middle" font-size="13" fill="#444">Figure 3. Steps of the prompt (version 5)</text>
+<rect x="150" y="90" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="119" font-size="18" font-weight="700">1</text>
+<text x="205" y="111" font-size="14.5">投影を記述する</text>
+<text x="205" y="128" font-size="11.5" fill="#555">Describe projections (observed only)</text>
+<line x1="450" y1="136" x2="450" y2="150" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="150" y="152" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="181" font-size="18" font-weight="700">2</text>
+<text x="205" y="173" font-size="14.5">核を推定する（「推定」と明記，候補は二つ以上）</text>
+<text x="205" y="190" font-size="11.5" fill="#555">Infer cores, marked as inferred</text>
+<line x1="450" y1="198" x2="450" y2="212" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="150" y="214" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="243" font-size="18" font-weight="700">3</text>
+<text x="205" y="235" font-size="14.5">核と核の間の作用をたどる（場面の外，前後を含む）</text>
+<text x="205" y="252" font-size="11.5" fill="#555">Trace actions between cores</text>
+<line x1="450" y1="260" x2="450" y2="274" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="150" y="276" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="305" font-size="18" font-weight="700">4</text>
+<text x="205" y="297" font-size="14.5">場面に現れていない主体と，その核を挙げる</text>
+<text x="205" y="314" font-size="11.5" fill="#555">Parties not appearing, and their cores</text>
+<line x1="450" y1="322" x2="450" y2="336" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="150" y="338" width="600" height="46" rx="5" fill="#f2f2f2" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="367" font-size="18" font-weight="700">5</text>
+<text x="205" y="359" font-size="14.5">方向の異なる解釈を対置し，場面の文言で検討する</text>
+<text x="205" y="376" font-size="11.5" fill="#555">Set opposing interpretations against each other</text>
+<line x1="450" y1="384" x2="450" y2="398" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="150" y="400" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="429" font-size="18" font-weight="700">6</text>
+<text x="205" y="421" font-size="14.5">記述の立場を一行で記す</text>
+<text x="205" y="438" font-size="11.5" fill="#555">State the standpoint</text>
+<line x1="450" y1="446" x2="450" y2="460" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="150" y="462" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="172" y="491" font-size="18" font-weight="700">7</text>
+<text x="205" y="483" font-size="14.5">次に確認できる事項を記す（責任の所在は判定しない）</text>
+<text x="205" y="500" font-size="11.5" fill="#555">What can be checked next</text>
+<text x="150" y="540" font-size="11.5" fill="#444">手順5は著者の発案による。退けられなかった不一致は統合せず，不一致のまま記述する。</text>
+</svg>
