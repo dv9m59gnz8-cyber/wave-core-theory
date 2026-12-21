@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<rect width="900" height="480" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="450" y="44" text-anchor="middle" font-size="21" font-weight="700">Figure 2. Multiple cores in one situation</text>
+<rect x="30" y="75" width="840" height="300" rx="8" fill="none" stroke="#bbb"/>
+<text x="45" y="98" font-size="13" fill="#555">Situation (fictitious): an AI agent cancels a third party's reservation to arrange its user's schedule.</text>
+<circle cx="170" cy="220" r="72" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="170" y="227" text-anchor="middle" font-size="17" font-weight="700">User's core</text>
+<circle cx="450" cy="220" r="72" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="450" y="214" text-anchor="middle" font-size="14" font-weight="700">Direction of</text>
+<text x="450" y="236" text-anchor="middle" font-size="14" font-weight="700">the AI's response</text>
+<circle cx="730" cy="220" r="72" fill="#fff" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="730" y="214" text-anchor="middle" font-size="17" font-weight="700">Third party's</text>
+<text x="730" y="236" text-anchor="middle" font-size="17" font-weight="700">core</text>
+<line x1="380" y1="205" x2="246" y2="205" stroke="#222" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="313" y="192" text-anchor="middle" font-size="13">referred to</text>
+<line x1="522" y1="235" x2="654" y2="235" stroke="#999" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<text x="588" y="262" text-anchor="middle" font-size="13" fill="#666">not referred to</text>
+<text x="730" y="320" text-anchor="middle" font-size="13" fill="#666">party not appearing in the situation</text>
+<text x="45" y="412" font-size="13.5" fill="#222">Some problems of judgment are described as a state in which only some of the cores present are referred to.</text>
+<text x="45" y="436" font-size="13.5" fill="#222">The author considers that sycophancy in conversational AI can be described as one such case (untested).</text>
+</svg>
