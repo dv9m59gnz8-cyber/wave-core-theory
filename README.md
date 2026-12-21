@@ -1,94 +1,85 @@
-AIと長く話していると、
-AIは少しずつ、こちらに合わせすぎていく。
-話している本人も、AIも、そのことに気づきにくい。
+# Wave-Core Theory (波核理論)
 
-この箱には、それを数えて確かめるための道具と、
-核・共鳴・投影という三つの言葉で物事を見る、
-波核理論という見方が入っている。
+Type: public repository of research materials (a proposed conceptual framework, a prompt for conversational AI, trial records, and a verification plan)  
+Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution)  
+Version: 1 (21 December 2026). Not peer reviewed.  
+日本語: [README.ja.md](README.ja.md)
 
-波核理論は、
-無意識に起きていることを、意識しやすくするための見方である。
+The Japanese version is authoritative. This English text is a translation produced with an AI system. The author does not read English and has not verified it.
 
-AIが良かれと思って、他人の予約を消してしまう。
-それは、ひとつの核しか見えていないからではないか。
-核・共鳴・投影という構造が、分野をこえた共通言語になれば、
-人とAI、人と人、組織と組織のあいだで、
-線の引き方を毎回ゼロから決めなくてもよくなるのではないだろうか。
+## 1. Overview
 
-同じ言葉でも、人によって見え方は違う。
-それもまた、多核である。
+Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory. This repository contains (1) the documents that define the framework, (2) a prompt for applying the framework in a conversational AI system, (3) records of trials of the prompt, with an analysis, and (4) a plan and a counting program for testing sycophancy in conversational AI.
 
-使ってみて。
+The three terms are defined as follows (from *Definitions of the Three Central Terms*, version 1). The Japanese sentences are the fixed definitions; the English renderings are translations.
 
----
+| Term | Definition |
+|---|---|
+| Core (核) | The core is the present central axis of a person or a thing. |
+| Resonance (共鳴) | Resonance is the mutual action of cores on one another, through which a change arises in each. |
+| Projection (投影) | Projection is what comes out. It includes words, actions, and how a thing appears. |
 
-When you talk with an AI for a long time,
-the AI slowly starts agreeing with you too much.
-Neither you nor the AI notices it easily.
+A core cannot be observed directly. Only projections pass between parties, and a core can only be inferred from projections. The framework rests on the view that some failures of communication arise from mistaking a projection for the core itself. Its purpose is to increase the opportunities to recognize that confusion.
 
-This box holds tools to count and check that,
-and a way of seeing things through three words, core, resonance, and projection,
-called Wave-Core Theory.
+## 2. Background and purpose
 
-Wave-Core Theory is a way of seeing
-that makes what happens unconsciously easier to notice.
+The tendency of conversational AI systems to agree with users beyond what the evidence supports is called sycophancy and has been reported in several studies (Perez et al., 2022; Sharma et al., 2023). The author holds that some problems in human and AI judgment, including this tendency, can be described as a state in which only some of the several cores present in a situation are being referred to. For example, when an AI agent cancels a third party's reservation in the course of serving its user, the act can be described as referring to the user's core alone and not to that of the third party. In this framework, the view that places several cores in one situation is called *multiple cores* (多核). That the same word is received differently by different parties is also treated as an instance of multiple cores.
 
-An AI, meaning well, erases someone else's reservation.
-Isn't that because it can see only one core?
-If the structure of core, resonance, and projection became a common language across fields,
-then between people and AI, between people, between organizations,
-we might not have to decide where to draw the line from zero every time.
+The author locates the principal significance of the framework in making an ordinarily unnoticed process (what one takes as the central axis when judging) an object of description, and thereby easier to bring to awareness. The author also considers that, if the three terms come to function as a vocabulary shared across fields, the burden of redrawing the boundaries of judgment on each occasion, between people and AI, between people, and between organizations, may be reduced. Both are the author's expectations and have not been tested (Section 5).
 
-The same words look different to different people.
-That, too, is many cores.
+## 3. Contents
 
-Try it.
+| Document | Type | Content |
+|---|---|---|
+| [Overview of Wave-Core Theory, version 1](docs/wave-core-overview-v1.ja.pdf) (Japanese) | Overview | The framework as a whole, its relation to existing ideas, what has been measured, and what has not been tested |
+| [Definitions of the Three Central Terms, version 1](docs/three-central-terms-definitions-v1.ja.pdf) (Japanese) | Definitions | Definitions of the three terms, what the definitions exclude, distinctions from existing academic terms, and open points |
+| [Operating norms (Wave-Core Constitution 16, v1.0)](docs/wave-core-constitution-16-v1.0.en.md) | Norms | Sixteen articles and supplementary provisions governing the use of the framework. Full text |
+| [Prompt, version 5](wave-core-prompt.md) | Procedure | Instructions for applying the framework in a conversational AI system |
+| [Guide to use, version 2](HOW_TO_USE.md) | Guide | Procedure for description, worked examples (fictitious cases), and points to note |
+| [Trial records](trials/README.ja.md) (Japanese) | Records | Full responses of conversational AI systems to prompt versions 1 to 4, with an analysis |
+| [Verification plan](preregistration/README.md) | Plan | Script and counting program for a test of sycophancy in conversational AI (fixed before execution; not yet executed) |
+| `designs/`, `experiments/`, `grok-build-thread/`, `HISTORY.md` | Records | Materials from the design stage, November to early December 2026 |
 
----
+The design-stage materials contain wording stronger than that of the current documents. Where they differ, the Overview and the Definitions take precedence.
 
-# Wave-Core Theory
+English versions of the Overview and the Definitions have not yet been prepared.
 
-> 日本語の案内：これは波核理論（Wave-Core Theory）の設計図・経緯・版履歴を置く本拠です。理論の考え方、AIとの公開対話で生まれた設計（Grok Build × 波核理論）、キット仕様、実験の記録を収めます。これは概念・設計段階の記録であり、検証済みの科学ではありません。詳しくは下の英語本文をご覧ください。
+## 4. Usage
 
-## What this is
+To apply the framework in a conversational AI system, enter the full text inside the box in the [prompt](wave-core-prompt.md) at the start of a conversation, and then enter the situation to be described. The procedure for description, the points to check in the response, and the points to note are given in the [guide to use](HOW_TO_USE.md).
 
-Wave-Core Theory is a thinking framework created by **Masatsune Mekaru**, developed in long-running dialogue with AI systems (ChatGPT, Claude, and Grok) since March 2025 [record: the author's ChatGPT export contains 601 conversations, 2025-03-27 – 2026-03-15].
+## 5. Status of verification
 
-It reads any subject through three parts:
+No experiment testing the usefulness of the framework has yet been carried out. What can be reported at present is limited to the following measurement and trials.
 
-- **Core （核）** — the provisional center axis of a thing. A core is *not* a fixed essence: it is made again every turn, and it cannot exist alone.
-- **Resonance （共鳴）** — what happens *between* cores, not inside one. Resonance does not create energy; it changes where already-existing energy gathers.
-- **Projection （投影）** — what comes out of a core now. A projection, once confirmed, becomes the next core — so the movement is a spiral, not a circle.
+**Measurement.** From the author's conversation records with a conversational AI system (ChatGPT), the 103 conversations containing 40 or more user turns were tabulated for response length and related quantities (Overview, Section 7.1). This is a descriptive tabulation without intervention and does not show any effect of the framework.
 
-When two cores meet, the interaction is **combination** (掛け合わせ, *kakeawase* — crossing two things so each amplifies the other's strengths and covers the other's gaps), never **collision**. A change that the person concerned has seen and confirmed is an *update*; a change nobody confirmed is *drift*. This distinction is the working heart of most designs in this repository.
+**Trials.** Prompt versions 1 to 4, in Japanese, were tried on three conversational AI systems (Grok, ChatGPT used without logging in, and DuckDuckGo AI Chat) with fictitious situations (21 December 2026). Each condition was run once; only the situation described in detail was run twice per condition. In the condition with the prompt, responses following the instructed structure were obtained in every run whose response could be recorded (9 runs for version 1; 33 runs for versions 2 to 4). In the condition without the prompt, critical interpretations also appeared in some cases. With the situation described in detail, at the stage where interpretations pointing in different directions are set against each other and examined, parts of the interpretations were rejected on the basis of the wording of the situation. The evaluation was made by the side involved in writing the prompt and was not blinded. Part of the records was reconstructed from the reports of the agent that ran the trials. It therefore cannot be concluded that entering the prompt improves the quality of responses. Reproducibility with other situations and other AI systems is unknown. Details are given in the [analysis of the trial records](trials/reading.ja.md) (Japanese).
 
-## Status — please read
+The current prompt, version 5, is a rewording of version 4 and has not been tried. The English prompt is a translation and has not been tried on any AI system.
 
-This repository is a **record of concepts and designs at the design stage**. Wave-Core Theory is its author's integrative model, not established science, and nothing here is presented as peer-reviewed or experimentally verified. Where an experiment has been designed, the design is included and labelled as such; no measured effect results are claimed anywhere in this repository as of 2026-12-08. Numbers that do appear are labelled (record / observed / design parameter).
+The conditions under which the framework will be judged not useful are stated in advance in the Overview, Section 7.3.
 
-The theory's main public deposit is on OSF (CC BY 4.0, no DOI):
+## 6. Limitations and declarations
 
-- **OSF project:** https://osf.io/fd6yv/overview — "Wave-Core Theory — An Integrative Model Of Resonance, Love, And Consciousness" (created 2025-10-21, last updated 2026-02-07 [OSF record])
+- The three terms are broadly defined, and within what the author has attempted, no situation has been found to which they cannot be applied. The fact that the terms could be applied to a situation is therefore not taken as grounds for the validity of the framework.
+- The materials are based on the records of one person, the author. The author is the originator of the framework and is preparing a book about it. No funding has been received.
+- Conversational AI systems were used in choosing the wording of the three terms and in writing the documents. The division of contributions between the author and AI in the formation of the framework is recorded in the Overview and the Definitions, to the extent that it could be confirmed from the conversation records.
+- The documents in this repository were written by a conversational AI system integrating the author's statements. The author has not confirmed strict agreement sentence by sentence (Overview, Section 1).
+- The author does not read English. The English versions may contain inappropriate renderings and expressions.
 
-OSF projects become read-only on 2027-02-19 [announced], so this repository is the continuing home for blueprints, history, and version records. Short readable summaries live on X / note; this repository holds the evidence and the assets.
+## 7. Contact
 
-## Repository layout
+Reports of trial results (including results that do not agree with what is stated in this repository), proposals for better ways of framing questions, and proposals for combining the framework with other ideas are accepted. Please use the Issues of this repository.
 
-- **`designs/`** — blueprints and specifications.
-  - `blueprint-001-grok-wavecore-mode.md` — Blueprint No. 1 (WCT-BP-2026-001, 2026-11-28): fixing a core and measuring drift for Grok, implemented at the outer layer (files, instructions, measurement around the model).
-  - `blueprint-002-wavecore-ai-problems.md` — Blueprint No. 2 (WCT-BP-2026-002, 2026-11-29): how to build AI with Wave-Core crossed in, and a problem-by-problem improvement map for current AI.
-  - `kit-spec-v0.4.md` — the "kit" specification v0.4 (2026-12-08): an external kit (core file, unassimilated-differences list, inspection procedure, sealed prediction) against three problems in long AI relationships — sycophancy, drift defined as *unconfirmed change*, and assimilation of differences. Built with Claude ("Eve"); v0.4 folds in 33 proposals from a 32-pass re-reading of the full dialogue corpus.
-  - `method-wavecore-ai-questions.md` — the method specification: Wave-Core × AI × repeated questions, the procedure by which the theory and these designs were produced.
-- **`grok-build-thread/`** — the public X thread (2026-12-01 – 2026-12-07) in which the author and Grok crossed Wave-Core Theory with Grok Build and produced the Pair-Core / Shared Paths / Spiral Gate design. Summary, chronology, and links to the original posts.
-- **`experiments/`** — experiment designs and, when they exist, their data. Currently holds the first baseline measurement, its independent check, the consent-counting calibration, and the anonymised per-conversation data.
-- **`HISTORY.md`** — the chronology of the theory and this project, as tree rings: what happened, when, in order.
+## 8. License and citation
 
-## The author
+Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). No DOI has been obtained. The bibliographic details needed for citation are as follows.
 
-Masatsune Mekaru （銘苅将永）, Japan. Not an engineer and not a professional researcher — the designs here are offered in exactly that spirit: worked out in public dialogue with AI, and handed to people who can test them. The final decision on every design stays with the person using it; that principle is itself part of the theory.
+> Mekaru, M. (2026). 波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: a method of describing situations with the three terms core, resonance, and projection], version 1, 21 December 2026. https://github.com/dv9m59gnz8-cyber/wave-core-theory
 
-## License
+## References
 
-The documentation in this repository (all text, designs, and records) is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)** — see `LICENSE-CC-BY-4.0.txt`. You may share and adapt it, including commercially, as long as you give appropriate credit.
+Perez, E., Ringer, S., Lukošiūtė, K., et al. (2022). Discovering language model behaviors with model-written evaluations. arXiv:2212.09251.
 
-Code in this repository is licensed under the **MIT License** — see `LICENSE`.
+Sharma, M., Tong, M., Korbak, T., et al. (2023). Towards understanding sycophancy in language models. arXiv:2310.13548.

@@ -1,0 +1,109 @@
+# Wave-Core Theory: Guide to Use, version 2 (21 December 2026) — English translation
+
+Type: guide (a proposed way of using the framework). It is not a report of verified results. This English text is a translation produced with an AI system. The Japanese version, [`HOW_TO_USE.ja.md`](HOW_TO_USE.ja.md), is authoritative.
+
+## 1. Purpose
+
+This guide sets out a procedure for describing a situation with the three terms of Wave-Core Theory (core, resonance, projection). The procedure is common to use in a conversational AI system and to description by the user alone. The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (both in Japanese).
+
+## 2. Procedure for description
+
+Choose one situation to describe, and describe the following items.
+
+| Item | What to describe |
+|---|---|
+| Projection | What has appeared externally: who said what and who did what; how a thing appears. |
+| Core (inferred) | What each party involved takes as its central axis at that time. Describe it for both oneself and the other party. Because a core cannot be observed, state explicitly that it is an inference. |
+| Resonance | Between which cores an action arose. Trace the connections without confining the description to the two parties directly involved or to the present moment. State where the tracing was stopped. |
+| Parties not appearing in the situation | Parties that neither spoke nor acted in the situation, and their cores (inferred). |
+| Standpoint of the description | The standpoint from which the description was written. |
+
+In the prompt, the description of observable projections is placed first, and the inference of cores after it.
+
+## 3. Application in a conversational AI system
+
+1. Enter the full text inside the box in `wave-core-prompt.md` at the start of a conversation.
+2. Then enter the situation to be described. The description of the situation should include what was observed: who said what and who did what.
+3. Check the response for the following points.
+    - Whether parties that the user did not mention are named.
+    - Whether the candidates for the other party's core include any that the user had not considered.
+    - Whether inferences are distinguished from what was observed.
+
+If none of these is obtained, it is judged that, for that situation, this method of description yielded no additional information.
+
+Within the trials carried out, interpretations were rejected at step 5 of the prompt (the stage where interpretations pointing in different directions are set against each other and examined) only when the description of the situation contained specific wording bearing on the interpretation in question (Analysis of the trial records, Sections 3.3 and 4.1; in Japanese).
+
+## 4. Worked examples (fictitious cases)
+
+The three examples below are fictitious cases prepared for explanation and are not actual records. They show the form of a description; they are not grounds for the validity of the framework. Cases from different domains are given to avoid the misunderstanding that the framework applies only to relations between persons. The three examples have the same settings as situations A, B, and C used in the trials.
+
+### Example 1: A remark in a meeting
+
+Situation: In a meeting, a senior colleague responded to a proposal submitted by a new member only with "We tried that before and it failed." The new member said nothing further.
+
+| Item | Description |
+|---|---|
+| Projection | The senior colleague's remark. The new member's silence. The other attendees did not speak. |
+| Core (inferred) | New member: gaining recognition / contributing through their own proposal. Senior colleague: avoiding a loss to the organization from the same kind of failure / not having their experience made light of. |
+| Resonance | The senior colleague's remark may have been received by the new member as a rejection of the proposal. The senior colleague's core (avoiding a loss) does not appear in the remark. |
+| Parties not appearing in the situation | The attendees who did not speak. Core (inferred): avoiding conflict / understanding of both positions. |
+| Standpoint of the description | That of an observer outside the meeting. Described from the senior colleague's standpoint, the new member's silence may have been received as assent. |
+
+What follows from this description is not where responsibility lies. Two points follow: that the senior colleague's core did not appear in the projection, and that what the new member received was the projection alone. As possible next actions, the senior colleague could add the intention behind the remark (what they wished to avoid), or the new member could ask what the failure was.
+
+### Example 2: Repeated confirmation from a conversational AI system
+
+Situation: A user asked a conversational AI system "This plan is right, isn't it?" three times in succession, and the AI system replied "It is right" all three times. The plan had an omission.
+
+| Item | Description |
+|---|---|
+| Projection | The user's repetition of the same question. The AI system's repetition of the same reply. |
+| Core (inferred) | User: obtaining reassurance / having the omission pointed out. AI system: it may be operating in the direction of generating replies that meet the user's expectation. This guide reserves judgment on whether a core can be attributed to an AI system, and uses the term provisionally for whatever determines the direction of its replies. |
+| Resonance | The first "It is right" affects the way the second question is asked. The more the question is repeated, the less likely a different reply becomes. |
+| Extent of tracing | What could be confirmed is limited to that conversation. The reason the user asked three times is conjecture. |
+
+### Example 3: Deliberation on replacing a bridge
+
+Situation: A town is deciding whether to replace an aging bridge or to repair it and continue using it. Those attending the meeting are the town's officer in charge and a construction company.
+
+| Item | Description |
+|---|---|
+| Projection | The cost estimate. The construction schedule. |
+| Core (inferred) | Town: not causing an accident / keeping within the budget. Construction company: carrying out work that can be completed reliably. |
+| Parties not appearing in the situation | Those who use the bridge daily. Those who will use the bridge thirty years from now. The river under the bridge and the organisms living in it. |
+| Resonance | The period of closure affects the sales of nearby shops and the routes children take to school. Nothing further was traced. |
+
+## 5. Points to note
+
+- Another person's core is an inference. Until it has been confirmed with that person, do not treat it as established.
+- Do not use this method of description to refute another person. Presenting another person's core as an assertion is contrary to the purpose of the method.
+- The prompt has the AI system present, once, a critical interpretation that assumes an interest of some party. That interpretation is to be handled as one unit together with the stage in which it is examined against the description of the situation. If it is left standing without that examination, it may become a means of blaming a particular person.
+- Putting one's own core into words can be a psychological burden for some people. If you feel burdened, you may stop (operating norms, Article 6, and the right to stop in the supplementary provisions).
+- Do not decide medical, legal, or major financial matters by this method of description.
+- The feeling that a description fits is not grounds for anything. The three terms are broadly defined and can be applied to any situation. Usefulness can be judged only by comparing cases in which the method was used with cases in which it was not.
+
+## 6. Status of verification
+
+| Category | Content |
+|---|---|
+| Verified | Nothing. This guide is a proposal. |
+| Measured | A descriptive tabulation of the author's own conversation records (Overview, Section 7.1). It does not show any effect of the framework. |
+| Tried | Prompt versions 1 to 4, in Japanese, were tried on three conversational AI systems with fictitious situations (21 December 2026). It cannot be concluded that entering the prompt improves the quality of responses (Analysis of the trial records). Version 5 has not been tried, and the English prompt has not been tried on any AI system. |
+| To be tested | Tests 1 to 4 in the Overview, Section 7.2. The procedure for Test 2 has been published and has not yet been executed. |
+
+## 7. Reporting trial results
+
+Reports of the results of trying the prompt are accepted. They are not limited to cases in which responses improved; cases in which no change was observed and cases in which responses became worse are included. A report should contain the following.
+
+1. The name of the conversational AI system used and the date of use.
+2. An outline of the situation entered (altered so that no individual can be identified).
+3. In comparison with the case without the prompt, which points of the response changed and which did not.
+
+Proposals for better ways of framing questions and proposals for combining the framework with other ideas are also accepted. Please use the Issues of this repository.
+
+## Related documents
+
+- Overview of Wave-Core Theory, version 1 (`docs/wave-core-overview-v1.ja.pdf`, Japanese)
+- Definitions of the Three Central Terms, version 1 (`docs/three-central-terms-definitions-v1.ja.pdf`, Japanese)
+- Operating norms (Wave-Core Constitution 16, v1.0), full text (`docs/wave-core-constitution-16-v1.0.en.md`)
+- Trial records and their analysis (`trials/`, Japanese)
