@@ -39,6 +39,7 @@ The author locates the principal significance of the framework in making an ordi
 | [Definitions of the Three Central Terms, version 1](docs/three-central-terms-definitions-v1.ja.pdf) (Japanese) | Definitions | Definitions of the three terms, what the definitions exclude, distinctions from existing academic terms, and open points |
 | [Operating norms (Wave-Core Constitution 16, v1.0)](docs/wave-core-constitution-16-v1.0.en.md) | Norms | Sixteen articles and supplementary provisions governing the use of the framework. Full text |
 | [Errata for the 2025 documents](docs/errata-2025.en.md) | Errata | Statements withdrawn from the documents published on OSF in 2025 |
+| [Anticipated questions and answers](FAQ.md) | Supplement | Is it physics? Is there evidence? Did an AI write it? |
 | [Prompt, version 5](wave-core-prompt.md) | Procedure | Instructions for applying the framework in a conversational AI system |
 | [Guide to use, version 2](HOW_TO_USE.md) | Guide | Procedure for description, worked examples (fictitious cases), and points to note |
 | [Trial records](trials/README.ja.md) (Japanese) | Records | Full responses of conversational AI systems to prompt versions 1 to 4, with an analysis |
