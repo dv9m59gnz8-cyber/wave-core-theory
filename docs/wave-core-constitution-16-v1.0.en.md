@@ -4,7 +4,7 @@ Type: norms. This document is an English translation of the full text of "Wave-C
 
 ## About this document
 
-- "Constitution" is the author's own coinage and has no legal meaning. *Overview of Wave-Core Theory*, version 1, and *Definitions of the Three Central Terms*, version 1, refer to this document as "the cautions" (注意書き).
+- "Constitution" is the author's own coinage and has no legal meaning. *Overview of Wave-Core Theory*, version 1, and *Definitions of the Three Central Terms*, version 1, refer to this document as "the operating norms" (運用規範).
 - It is not a fixed set of rules but the version current at present. Revisions are made by issuing new versions.
 - The preamble contains statements asserting the efficacy of the framework (applicable across fields, provides an effective structure, powerful, and so on). These have not been verified. The distinction between what has been verified and what has not follows the Overview, Section 7.
 - The explanation of the three terms in the preamble (core as "what is placed as the central axis now", resonance as "the influences that shake the core", projection as "what is put out") is worded from the side of the person using the terms. Wording that does not depend on the scale of the object is given in the Definitions. The two refer to the same thing.
