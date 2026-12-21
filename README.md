@@ -35,7 +35,7 @@ The author locates the principal significance of the framework in making an ordi
 
 | Document | Type | Content |
 |---|---|---|
-| [Overview of Wave-Core Theory, version 1](docs/wave-core-overview-v1.ja.pdf) (Japanese) | Overview | The framework as a whole, its relation to existing ideas, what has been measured, and what has not been tested |
+| Overview of Wave-Core Theory, version 1 ([Japanese](docs/wave-core-overview-v1.ja.pdf), [English](docs/wave-core-overview-v1.en.pdf)) | Overview | The framework as a whole, its relation to existing ideas, what has been measured, and what has not been tested |
 | [Definitions of the Three Central Terms, version 1](docs/three-central-terms-definitions-v1.ja.pdf) (Japanese) | Definitions | Definitions of the three terms, what the definitions exclude, distinctions from existing academic terms, and open points |
 | [Operating norms (Wave-Core Constitution 16, v1.0)](docs/wave-core-constitution-16-v1.0.en.md) | Norms | Sixteen articles and supplementary provisions governing the use of the framework. Full text |
 | [Errata for the 2025 documents](docs/errata-2025.en.md) | Errata | Statements withdrawn from the documents published on OSF in 2025 |
@@ -48,7 +48,7 @@ The author locates the principal significance of the framework in making an ordi
 
 The design-stage materials contain wording stronger than that of the current documents. Where they differ, the Overview and the Definitions take precedence.
 
-English versions of the Overview and the Definitions have not yet been prepared.
+An English version of the Overview is available (translation; the Japanese version is authoritative). An English version of the Definitions has not yet been prepared.
 
 ## 4. Usage
 
