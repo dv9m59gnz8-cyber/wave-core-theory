@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Wave-Core Theory (波核理論): A Conceptual Framework for Describing Situations with Three Terms — Core, Resonance, and Projection"
+type: dataset
+authors:
+  - family-names: "Mekaru"
+    given-names: "Masatsune"
+    affiliation: "Independent researcher"
+version: "1"
+date-released: 2026-12-21
+license: CC-BY-4.0
+repository-code: "https://github.com/dv9m59gnz8-cyber/wave-core-theory"
+url: "https://osf.io/fd6yv/"
+abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory. Includes an overview, definitions, operating norms, a prompt for conversational AI, and trial records."
+keywords:
+  - conceptual framework
+  - human-AI interaction
+  - sycophancy
+  - large language models
+  - prompt
