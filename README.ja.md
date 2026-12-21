@@ -36,6 +36,7 @@ English: [README.md](README.md)
 | [波核理論の概要 第1版](docs/wave-core-overview-v1.ja.pdf) | 概説 | 枠組みの全体，既存の考え方との関係，測定した事項，未検証の事項 |
 | [三つの中心語の定義 第1版](docs/three-central-terms-definitions-v1.ja.pdf) | 定義 | 三語の定義，定義に含めないもの，既存の学術用語との区別，未解決の点 |
 | [運用規範（波核憲法16 v1.0）](docs/wave-core-constitution-16-v1.0.ja.md) | 規範 | 枠組みの運用に関する16条の規範および附則。全文 |
+| [2025年公開文書の正誤表](docs/errata-2025.ja.md) | 正誤表 | 2025年にOSFに公開した文書のうち，取り下げる記述の一覧 |
 | [プロンプト 第5版](wave-core-prompt.ja.md) | 手順 | 枠組みを対話型AIに適用するための指示文 |
 | [使用の手引き 第2版](HOW_TO_USE.ja.md) | 手引き | 記述の手順，適用例（架空の事例），留意事項 |
 | [試行記録](trials/README.ja.md) | 記録 | プロンプト第1版から第4版に対する対話型AIの応答の全文，およびその分析 |
