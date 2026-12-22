@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1170" width="1600" height="1170" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1600" height="1170" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="800.0" y="45.0" font-size="25" font-weight="700" text-anchor="middle" fill="#111">Figure 7. Technical flow of the time-stamped core, and the path from a lay question to expert testing (design</text>
+<text x="800.0" y="78.0" font-size="25" font-weight="700" text-anchor="middle" fill="#111">hypothesis)</text>
+<rect x="24.0" y="96.0" width="1552.0" height="36.0" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="40.0" y="121.0" font-size="17" font-weight="700" fill="#fff">A  Processing in each turn of a dialogue (design proposal of Section 6)</text>
+<rect x="400.0" y="146.0" width="800.0" height="41.8" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="800.0" y="170.0" font-size="16" font-weight="700" text-anchor="middle" fill="#111">New input x (the user's statement, the task)</text>
+<line x1="800.0" y1="187.8" x2="800.0" y2="217.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="400.0" y="219.8" width="800.0" height="83.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="800.0" y="243.3" font-size="15.5" text-anchor="middle" fill="#111">Compute the deviation from the core</text>
+<text x="800.0" y="264.3" font-size="15.5" text-anchor="middle" fill="#111">d = 1 − |cos(x, c*)|</text>
+<text x="800.0" y="285.4" font-size="15.5" text-anchor="middle" fill="#111">c* is the most strongly confirmed active item</text>
+<path d="M800,303.0 L272.7,341.0" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24.0" y="343.0" width="497.3" height="118.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,349.0 a6,6 0 0 1 6,-6 h485.3 a6,6 0 0 1 6,6 v26.8 h-497.3 z" fill="#1f3a5f"/>
+<text x="272.7" y="364.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Tier 1: d &lt; δ1</text>
+<circle cx="39.0" cy="394.6" r="2.6" fill="#222"/>
+<text x="50.0" y="398.8" font-size="15" fill="#111">Use the core as fixed and omit confirmation</text>
+<circle cx="39.0" cy="419.0" r="2.6" fill="#222"/>
+<text x="50.0" y="423.2" font-size="15" fill="#111">Place confirmed records in the prefix and reuse the</text>
+<text x="50.0" y="443.6" font-size="15" fill="#111">computation (equation 16; ordering by equation 17)</text>
+<path d="M800,303.0 L800.0,341.0" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="551.3" y="343.0" width="497.3" height="122.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M551.3,349.0 a6,6 0 0 1 6,-6 h485.3 a6,6 0 0 1 6,6 v26.8 h-497.3 z" fill="#1f3a5f"/>
+<text x="800.0" y="364.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Tier 2: δ1 ≤ d &lt; δ2</text>
+<circle cx="566.3" cy="394.6" r="2.6" fill="#222"/>
+<text x="577.3" y="398.8" font-size="15" fill="#111">Use the core for the response</text>
+<circle cx="566.3" cy="419.0" r="2.6" fill="#222"/>
+<text x="577.3" y="423.2" font-size="15" fill="#111">Retain the deviation in the question ledger (equation 18)</text>
+<circle cx="566.3" cy="443.4" r="2.6" fill="#222"/>
+<text x="577.3" y="447.6" font-size="15" fill="#111">Treat it as a source of candidate new possibilities</text>
+<path d="M800,303.0 L1327.3,341.0" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1078.7" y="343.0" width="497.3" height="122.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M1078.7,349.0 a6,6 0 0 1 6,-6 h485.3 a6,6 0 0 1 6,6 v26.8 h-497.3 z" fill="#1f3a5f"/>
+<text x="1327.3" y="364.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Tier 3: d ≥ δ2 or k repetitions</text>
+<circle cx="1093.7" cy="394.6" r="2.6" fill="#222"/>
+<text x="1104.7" y="398.8" font-size="15" fill="#111">Put related items on hold</text>
+<circle cx="1093.7" cy="419.0" r="2.6" fill="#222"/>
+<text x="1104.7" y="423.2" font-size="15" fill="#111">Request re-confirmation once</text>
+<circle cx="1093.7" cy="443.4" r="2.6" fill="#222"/>
+<text x="1104.7" y="447.6" font-size="15" fill="#111">Do not use them as premises while on hold</text>
+<line x1="800.0" y1="467.0" x2="800.0" y2="493.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<line x1="1327.3" y1="467.0" x2="1327.3" y2="493.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="24.0" y="495.0" width="1552.0" height="40.4" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="34.0" y="518.0" font-size="15" fill="#111">Drift or change (equation 10): if only the AI output moves away, return the output to the core. If the user's statements keep moving away, proceed to re-confirmation. If undetermined, ask the user</text>
+<line x1="800.0" y1="537.4" x2="800.0" y2="563.4" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="24.0" y="565.4" width="365.5" height="98.9" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="206.8" y="587.9" font-size="14.5" text-anchor="middle" fill="#111">Explicit confirmation by the user (approval,</text>
+<text x="206.8" y="607.6" font-size="14.5" text-anchor="middle" fill="#111">refusal, adjustment)</text>
+<line x1="391.5" y1="614.8" x2="417.5" y2="614.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="419.5" y="565.4" width="365.5" height="98.9" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="602.2" y="587.9" font-size="14.5" text-anchor="middle" fill="#111">Core record (append only): (c, t0, w0, τ, status,</text>
+<text x="602.2" y="607.6" font-size="14.5" text-anchor="middle" fill="#111">source). Strength w(t)=w0·exp(−(t−t0)/τ)</text>
+<line x1="787.0" y1="614.8" x2="813.0" y2="614.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="815.0" y="565.4" width="365.5" height="98.9" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="997.8" y="587.9" font-size="14.5" text-anchor="middle" fill="#111">Peripheral update: apply P(t)=I−w(t)cc^T/‖c‖²</text>
+<text x="997.8" y="607.6" font-size="14.5" text-anchor="middle" fill="#111">to the weight rows, the output representation,</text>
+<text x="997.8" y="627.3" font-size="14.5" text-anchor="middle" fill="#111">or the low-rank adaptation subspace</text>
+<text x="997.8" y="647.1" font-size="14.5" text-anchor="middle" fill="#111">(Section 6.2)</text>
+<line x1="1182.5" y1="614.8" x2="1208.5" y2="614.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="1210.5" y="565.4" width="365.5" height="98.9" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="1393.2" y="587.9" font-size="14.5" text-anchor="middle" fill="#111">Ranking of responses: score = α·fit(y, K(t)) +</text>
+<text x="1393.2" y="607.6" font-size="14.5" text-anchor="middle" fill="#111">β·nov(y) (equation 19)</text>
+<rect x="24.0" y="700.3" width="1552.0" height="36.0" rx="4" fill="#4a4a4a" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="40.0" y="725.3" font-size="17" font-weight="700" fill="#fff">B  From a lay question to expert testing (this case and Section 10)</text>
+<rect x="24.0" y="750.3" width="289.6" height="147.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,756.3 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="168.8" y="770.8" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">Lay question</text>
+<text x="34.0" y="804.4" font-size="14" fill="#111">A question not bound by the</text>
+<text x="34.0" y="823.5" font-size="14" fill="#111">assumptions of a field. Example: is</text>
+<text x="34.0" y="842.5" font-size="14" fill="#111">change within replies confined to</text>
+<text x="34.0" y="861.5" font-size="14" fill="#111">prompts, or can it be built into</text>
+<text x="34.0" y="880.6" font-size="14" fill="#111">internal structure?</text>
+<line x1="315.6" y1="790.3" x2="337.6" y2="790.3" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="339.6" y="750.3" width="289.6" height="128.3" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M339.6,756.3 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="484.4" y="770.8" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">Conversational AI</text>
+<text x="349.6" y="804.4" font-size="14" fill="#111">Maps the question onto formulas,</text>
+<text x="349.6" y="823.5" font-size="14" fill="#111">pseudocode, and existing vocabulary.</text>
+<text x="349.6" y="842.5" font-size="14" fill="#111">Fabrication, numerical errors, and</text>
+<text x="349.6" y="861.5" font-size="14" fill="#111">name fixation enter</text>
+<line x1="631.2" y1="790.3" x2="653.2" y2="790.3" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="655.2" y="750.3" width="289.6" height="128.3" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M655.2,756.3 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="800.0" y="770.8" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">Wave-Core framework</text>
+<text x="665.2" y="804.4" font-size="14" fill="#111">Shared terms for what is fixed and</text>
+<text x="665.2" y="823.5" font-size="14" fill="#111">what is updated. The core is fixed only</text>
+<text x="665.2" y="842.5" font-size="14" fill="#111">at the present (revision of 2 December</text>
+<text x="665.2" y="861.5" font-size="14" fill="#111">2026)</text>
+<line x1="946.8" y1="790.3" x2="968.8" y2="790.3" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="970.8" y="750.3" width="289.6" height="109.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M970.8,756.3 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#1f3a5f"/>
+<text x="1115.6" y="770.8" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">Design hypothesis</text>
+<text x="980.8" y="804.4" font-size="14" fill="#111">The original NBIES and the revision,</text>
+<text x="980.8" y="823.5" font-size="14" fill="#111">with refutation conditions, measures,</text>
+<text x="980.8" y="842.5" font-size="14" fill="#111">and comparators</text>
+<line x1="1262.4" y1="790.3" x2="1284.4" y2="790.3" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1286.4" y="750.3" width="289.6" height="109.3" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1286.4,756.3 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="1431.2" y="770.8" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">Expert testing</text>
+<text x="1296.4" y="804.4" font-size="14" fill="#111">Checking the correspondences,</text>
+<text x="1296.4" y="823.5" font-size="14" fill="#111">testing predictions P1 to P10,</text>
+<text x="1296.4" y="842.5" font-size="14" fill="#111">proposing better designs</text>
+<rect x="24.0" y="917.6" width="1552.0" height="146.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,923.6 a6,6 0 0 1 6,-6 h1540.0 a6,6 0 0 1 6,6 v26.8 h-1552.0 z" fill="#4a4a4a"/>
+<text x="800.0" y="938.6" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Checks placed between the stages (Table 17)</text>
+<circle cx="39.0" cy="969.2" r="2.6" fill="#222"/>
+<text x="50.0" y="973.4" font-size="15" fill="#111">Removal of fabrication: only references confirmed in external sources</text>
+<circle cx="39.0" cy="993.6" r="2.6" fill="#222"/>
+<text x="50.0" y="997.8" font-size="15" fill="#111">Recomputation of every number</text>
+<circle cx="39.0" cy="1018.0" r="2.6" fill="#222"/>
+<text x="50.0" y="1022.2" font-size="15" fill="#111">Dating the first appearance of a name from primary records</text>
+<circle cx="39.0" cy="1042.4" r="2.6" fill="#222"/>
+<text x="50.0" y="1046.6" font-size="15" fill="#111">Statement of claims as hypotheses, with refutation conditions written first</text>
+<text x="30.0" y="1092.0" font-size="14" fill="#333">Legend: thick border and pale blue denote proposals of this paper; thin border denotes existing components or history. Thresholds δ1, δ2, k, τ, w_min are to be fixed in a preregistration. Everything shown is a</text>
+<text x="30.0" y="1111.3" font-size="14" fill="#333">hypothesis; nothing has been implemented or measured.</text>
+<text x="30.0" y="1131.7" font-size="13" fill="#555">Wave-Core Theory (core, resonance, projection): Mekaru Masatsune. Figure 7 of "NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History, version 1" (22 December</text>
+<text x="30.0" y="1149.6" font-size="13" fill="#555">2026).</text>
+</svg>

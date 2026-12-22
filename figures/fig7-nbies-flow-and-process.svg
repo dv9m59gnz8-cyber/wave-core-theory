@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1042" width="1600" height="1042" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1600" height="1042" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="800.0" y="45.0" font-size="25" font-weight="700" text-anchor="middle" fill="#111">図7　時点つきの核の技術的な流れと，設計仮説が生じて検証に至る進め方（設計の仮説）</text>
+<rect x="24.0" y="63.0" width="1552.0" height="36.0" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="40.0" y="88.0" font-size="17" font-weight="700" fill="#fff">A　対話の各往復における処理の流れ（6節の設計案）</text>
+<rect x="400.0" y="113.0" width="800.0" height="41.8" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="800.0" y="137.0" font-size="16" font-weight="700" text-anchor="middle" fill="#111">新たな入力 x（利用者の発言，課題）</text>
+<line x1="800.0" y1="154.8" x2="800.0" y2="184.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="400.0" y="186.8" width="800.0" height="83.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="800.0" y="210.3" font-size="15.5" text-anchor="middle" fill="#111">核とのずれを計算する</text>
+<text x="800.0" y="231.3" font-size="15.5" text-anchor="middle" fill="#111">d = 1 − |cos(x, c*)|</text>
+<text x="800.0" y="252.4" font-size="15.5" text-anchor="middle" fill="#111">c* は最も強く確認された有効な項目</text>
+<path d="M800,270.0 L272.7,308.0" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24.0" y="310.0" width="497.3" height="118.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,316.0 a6,6 0 0 1 6,-6 h485.3 a6,6 0 0 1 6,6 v26.8 h-497.3 z" fill="#1f3a5f"/>
+<text x="272.7" y="331.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">第1段：d &lt; δ1</text>
+<circle cx="39.0" cy="361.6" r="2.6" fill="#222"/>
+<text x="50.0" y="365.8" font-size="15" fill="#111">核を固定として用い，確認を省く</text>
+<circle cx="39.0" cy="386.0" r="2.6" fill="#222"/>
+<text x="50.0" y="390.2" font-size="15" fill="#111">確認済みの記録を前置きに置き，計算を再利用する（式(16)，並べ</text>
+<text x="50.0" y="410.6" font-size="15" fill="#111">方は式(17)）</text>
+<path d="M800,270.0 L800.0,308.0" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="551.3" y="310.0" width="497.3" height="122.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M551.3,316.0 a6,6 0 0 1 6,-6 h485.3 a6,6 0 0 1 6,6 v26.8 h-497.3 z" fill="#1f3a5f"/>
+<text x="800.0" y="331.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">第2段：δ1 ≤ d &lt; δ2</text>
+<circle cx="566.3" cy="361.6" r="2.6" fill="#222"/>
+<text x="577.3" y="365.8" font-size="15" fill="#111">応答には核を用いる</text>
+<circle cx="566.3" cy="386.0" r="2.6" fill="#222"/>
+<text x="577.3" y="390.2" font-size="15" fill="#111">ずれを問いの帳に保持する（式(18)）</text>
+<circle cx="566.3" cy="410.4" r="2.6" fill="#222"/>
+<text x="577.3" y="414.6" font-size="15" fill="#111">新しい可能性の候補の源とする</text>
+<path d="M800,270.0 L1327.3,308.0" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1078.7" y="310.0" width="497.3" height="122.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M1078.7,316.0 a6,6 0 0 1 6,-6 h485.3 a6,6 0 0 1 6,6 v26.8 h-497.3 z" fill="#1f3a5f"/>
+<text x="1327.3" y="331.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">第3段：d ≥ δ2 または k 回の繰り返し</text>
+<circle cx="1093.7" cy="361.6" r="2.6" fill="#222"/>
+<text x="1104.7" y="365.8" font-size="15" fill="#111">関係する項目を保留にする</text>
+<circle cx="1093.7" cy="386.0" r="2.6" fill="#222"/>
+<text x="1104.7" y="390.2" font-size="15" fill="#111">再確認を一度だけ求める</text>
+<circle cx="1093.7" cy="410.4" r="2.6" fill="#222"/>
+<text x="1104.7" y="414.6" font-size="15" fill="#111">保留の間は前提にしない</text>
+<line x1="800.0" y1="434.0" x2="800.0" y2="460.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<line x1="1327.3" y1="434.0" x2="1327.3" y2="460.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="24.0" y="462.0" width="1552.0" height="40.4" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="34.0" y="485.0" font-size="15" fill="#111">逸脱か変化かの判定（式(10)）：AIの出力だけが離れる場合は出力を核へ戻す。利用者の発言が続けて離れる場合は再確認へ回す。判定できない場合は利用者に問う</text>
+<line x1="800.0" y1="504.4" x2="800.0" y2="530.4" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="24.0" y="532.4" width="365.5" height="79.2" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="206.8" y="554.9" font-size="14.5" text-anchor="middle" fill="#111">利用者の明示の確認（承認，否，調整）</text>
+<line x1="391.5" y1="572.0" x2="417.5" y2="572.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="419.5" y="532.4" width="365.5" height="79.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="602.2" y="554.9" font-size="14.5" text-anchor="middle" fill="#111">核の記録（追記のみ）：(c, t0, w0, τ, 状態, 出どこ</text>
+<text x="602.2" y="574.6" font-size="14.5" text-anchor="middle" fill="#111">ろ)。確認の強さ w(t)=w0·exp(−(t−t0)/τ)</text>
+<line x1="787.0" y1="572.0" x2="813.0" y2="572.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="815.0" y="532.4" width="365.5" height="79.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="997.8" y="554.9" font-size="14.5" text-anchor="middle" fill="#111">周辺の更新：P(t)=I−w(t)cc^T/‖c‖² を重みの行，</text>
+<text x="997.8" y="574.6" font-size="14.5" text-anchor="middle" fill="#111">出力の表現，低ランクの適応の部分空間のいずれか</text>
+<text x="997.8" y="594.3" font-size="14.5" text-anchor="middle" fill="#111">に掛ける（6.2節）</text>
+<line x1="1182.5" y1="572.0" x2="1208.5" y2="572.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="1210.5" y="532.4" width="365.5" height="79.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="1393.2" y="554.9" font-size="14.5" text-anchor="middle" fill="#111">応答の並べ替え：score = α·fit(y, K(t)) + β·nov(y)</text>
+<text x="1393.2" y="574.6" font-size="14.5" text-anchor="middle" fill="#111">（式(19)）</text>
+<rect x="24.0" y="647.6" width="1552.0" height="36.0" rx="4" fill="#4a4a4a" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="40.0" y="672.6" font-size="17" font-weight="700" fill="#fff">B　一般の問いから専門家の検証に至る進め方（本事例と10節）</text>
+<rect x="24.0" y="697.6" width="289.6" height="109.3" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,703.6 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="168.8" y="718.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">一般の問い</text>
+<text x="34.0" y="751.7" font-size="14" fill="#111">分野の前提に拘束されない問い。例：返信</text>
+<text x="34.0" y="770.7" font-size="14" fill="#111">の中の変化はプロンプトの範囲にとどまる</text>
+<text x="34.0" y="789.8" font-size="14" fill="#111">か，内部の構造に組み込めるか</text>
+<line x1="315.6" y1="737.6" x2="337.6" y2="737.6" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="339.6" y="697.6" width="289.6" height="109.3" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M339.6,703.6 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="484.4" y="718.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">対話型AI</text>
+<text x="349.6" y="751.7" font-size="14" fill="#111">問いを数式，疑似コード，既存の分野の語</text>
+<text x="349.6" y="770.7" font-size="14" fill="#111">彙に写す。作り話，数値の誤り，名の固着</text>
+<text x="349.6" y="789.8" font-size="14" fill="#111">が混入する</text>
+<line x1="631.2" y1="737.6" x2="653.2" y2="737.6" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="655.2" y="697.6" width="289.6" height="109.3" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M655.2,703.6 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="800.0" y="718.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">波核理論の枠組み</text>
+<text x="665.2" y="751.7" font-size="14" fill="#111">何を固定し何を更新するかを指す共通の</text>
+<text x="665.2" y="770.7" font-size="14" fill="#111">語。核の固定は現在時点に限る（2026年</text>
+<text x="665.2" y="789.8" font-size="14" fill="#111">12月2日の修正）</text>
+<line x1="946.8" y1="737.6" x2="968.8" y2="737.6" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="970.8" y="697.6" width="289.6" height="90.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M970.8,703.6 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#1f3a5f"/>
+<text x="1115.6" y="718.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">設計仮説</text>
+<text x="980.8" y="751.7" font-size="14" fill="#111">原形のNBIESと改良版。反証の条件，測</text>
+<text x="980.8" y="770.7" font-size="14" fill="#111">定項目，比較の相手を付す</text>
+<line x1="1262.4" y1="737.6" x2="1284.4" y2="737.6" stroke="#222" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1286.4" y="697.6" width="289.6" height="90.2" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1286.4,703.6 a6,6 0 0 1 6,-6 h277.6 a6,6 0 0 1 6,6 v26.2 h-289.6 z" fill="#4a4a4a"/>
+<text x="1431.2" y="718.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">専門家の検証</text>
+<text x="1296.4" y="751.7" font-size="14" fill="#111">対応づけの点検，予想P1〜P10の検証，</text>
+<text x="1296.4" y="770.7" font-size="14" fill="#111">より良い設計の提案</text>
+<rect x="24.0" y="826.8" width="1552.0" height="146.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,832.8 a6,6 0 0 1 6,-6 h1540.0 a6,6 0 0 1 6,6 v26.8 h-1552.0 z" fill="#4a4a4a"/>
+<text x="800.0" y="847.8" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">各段の間に置く点検（表17）</text>
+<circle cx="39.0" cy="878.4" r="2.6" fill="#222"/>
+<text x="50.0" y="882.6" font-size="15" fill="#111">作り話の除去：文献は外部の資料で確認したものに限る</text>
+<circle cx="39.0" cy="902.8" r="2.6" fill="#222"/>
+<text x="50.0" y="907.0" font-size="15" fill="#111">数値をすべて計算し直す</text>
+<circle cx="39.0" cy="927.2" r="2.6" fill="#222"/>
+<text x="50.0" y="931.4" font-size="15" fill="#111">名の初出を一次の記録によって定める</text>
+<circle cx="39.0" cy="951.6" r="2.6" fill="#222"/>
+<text x="50.0" y="955.8" font-size="15" fill="#111">主張を仮説として述べ，反証の条件を先に書く</text>
+<text x="30.0" y="1001.2" font-size="14" fill="#333">凡例：太枠と淡い青は本稿の提案，細枠は既存の部品または経緯を表す。閾値δ1，δ2，k，τ，w_min は事前登録で定める。すべて仮説であり，実装も測定もされていない。</text>
+<text x="30.0" y="1021.5" font-size="13" fill="#555">波核理論（核，共鳴，投影）：銘苅将永。本図は「NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯 第1版」（2026年12月22日）の図7。</text>
+</svg>

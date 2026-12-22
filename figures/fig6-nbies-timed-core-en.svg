@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1065" width="1600" height="1065" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1600" height="1065" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="800.0" y="46.0" font-size="26" font-weight="700" text-anchor="middle" fill="#111">Figure 6. From the original NBIES to a time-stamped core (design hypothesis)</text>
+<rect x="24.0" y="62.0" width="1552.0" height="59.2" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="800.0" y="83.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">The original held the core immovable. The revision fixes the core only at the present moment and weakens its protection as confirmation fades. Everything shown is a hypothesis;</text>
+<text x="800.0" y="104.6" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">nothing has been implemented or measured.</text>
+<rect x="24.0" y="137.2" width="660.0" height="278.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,143.2 a6,6 0 0 1 6,-6 h648.0 a6,6 0 0 1 6,6 v28.1 h-660.0 z" fill="#4a4a4a"/>
+<text x="354.0" y="159.2" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">Original NBIES (from the figures of 14 to 15 November 2026)</text>
+<circle cx="39.0" cy="190.1" r="2.6" fill="#222"/>
+<text x="50.0" y="194.3" font-size="15" fill="#111">Core fixing: a single immovable core N. Φ: S→N, Φ(Φ(x))=Φ(x). Clarity κ is invariant</text>
+<circle cx="39.0" cy="214.5" r="2.6" fill="#222"/>
+<text x="50.0" y="218.7" font-size="15" fill="#111">Resonance separation: R_ij=exp(−‖c_i−c_j‖²/2σ²). The reading of large and small</text>
+<text x="50.0" y="239.1" font-size="15" fill="#111">D is reversed. Example R12 given as 0.135 (correct value 0.0392)</text>
+<circle cx="39.0" cy="259.3" r="2.6" fill="#222"/>
+<text x="50.0" y="263.5" font-size="15" fill="#111">Deviation detection: Δ=1−|cos| compared with one threshold and corrected at</text>
+<text x="50.0" y="283.9" font-size="15" fill="#111">once. Example given as about 0.2 (correct value 0.0299)</text>
+<circle cx="39.0" cy="304.1" r="2.6" fill="#222"/>
+<text x="50.0" y="308.3" font-size="15" fill="#111">Immediate spiral update: Ψ←Ψ+Δt·F. F is undefined. In the pseudocode the result</text>
+<text x="50.0" y="328.7" font-size="15" fill="#111">of refinement is lost</text>
+<circle cx="39.0" cy="348.9" r="2.6" fill="#222"/>
+<text x="50.0" y="353.1" font-size="15" fill="#111">Unbroken execution: κ≥κ_min. Since κ is constant, the condition decides nothing</text>
+<circle cx="39.0" cy="373.3" r="2.6" fill="#222"/>
+<text x="50.0" y="377.5" font-size="15" fill="#111">Non-destructive integration: P⊥=I−cc^T/‖c‖². The formula is correct, but only</text>
+<text x="50.0" y="397.9" font-size="15" fill="#111">one linear quantity is preserved. The side of multiplication is undefined</text>
+<rect x="916.0" y="137.2" width="660.0" height="318.9" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M916.0,143.2 a6,6 0 0 1 6,-6 h648.0 a6,6 0 0 1 6,6 v28.1 h-660.0 z" fill="#1f3a5f"/>
+<text x="1246.0" y="159.2" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">Revision: time-stamped core (proposal)</text>
+<circle cx="931.0" cy="190.1" r="2.6" fill="#222"/>
+<text x="942.0" y="194.3" font-size="15" fill="#111">Core item: (c, time of confirmation t0, strength w0, status, source). Append only;</text>
+<text x="942.0" y="214.7" font-size="15" fill="#111">deletion only by the user's retraction</text>
+<circle cx="931.0" cy="234.9" r="2.6" fill="#222"/>
+<text x="942.0" y="239.1" font-size="15" fill="#111">Strength of confirmation: w(t)=w0·exp(−(t−t0)/τ). Put on hold when w&lt;w_min.</text>
+<text x="942.0" y="259.5" font-size="15" fill="#111">Items such as prohibitions can be made non-decaying</text>
+<circle cx="931.0" cy="279.7" r="2.6" fill="#222"/>
+<text x="942.0" y="283.9" font-size="15" fill="#111">Soft projection: P(t)=I−w(t)cc^T/‖c‖². Protects the core direction while</text>
+<text x="942.0" y="304.3" font-size="15" fill="#111">confirmation is strong and lets it move as it fades</text>
+<circle cx="931.0" cy="324.5" r="2.6" fill="#222"/>
+<text x="942.0" y="328.7" font-size="15" fill="#111">Three tiers of deviation: small, use as fixed; medium, keep in the question ledger;</text>
+<text x="942.0" y="349.1" font-size="15" fill="#111">large or repeated, re-confirm</text>
+<circle cx="931.0" cy="369.3" r="2.6" fill="#222"/>
+<text x="942.0" y="373.5" font-size="15" fill="#111">Drift versus change: if only the AI output moves away, candidate drift; if the user's</text>
+<text x="942.0" y="393.9" font-size="15" fill="#111">statements keep moving away, candidate change</text>
+<circle cx="931.0" cy="414.1" r="2.6" fill="#222"/>
+<text x="942.0" y="418.3" font-size="15" fill="#111">Unbroken execution: what is unbroken is the record and the process, not the</text>
+<text x="942.0" y="438.7" font-size="15" fill="#111">content of the core. Faded parts return to asking</text>
+<line x1="694.0" y1="296.6" x2="906.0" y2="296.6" stroke="#1f3a5f" stroke-width="4" marker-end="url(#a)"/>
+<text x="800.0" y="223.6" font-size="15" font-weight="700" text-anchor="middle" fill="#1f3a5f">2 December 2026</text>
+<text x="800.0" y="243.6" font-size="15" font-weight="700" text-anchor="middle" fill="#1f3a5f">revision fixing</text>
+<text x="800.0" y="263.6" font-size="15" font-weight="700" text-anchor="middle" fill="#1f3a5f">the core only at</text>
+<text x="800.0" y="283.6" font-size="15" font-weight="700" text-anchor="middle" fill="#1f3a5f">the present</text>
+<rect x="24.0" y="478.1" width="900.0" height="500.0" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="34.0" y="498.1" font-size="16" font-weight="700" fill="#111">First central hypothesis: U-shaped cost (equation 11; assumed values c_q=1, c_e=4, λ=0.02)</text>
+<line x1="114" y1="888.1" x2="884" y2="888.1" stroke="#222" stroke-width="1.5"/>
+<line x1="114" y1="888.1" x2="114" y2="558.1" stroke="#222" stroke-width="1.5"/>
+<line x1="114.0" y1="888.1" x2="114.0" y2="894.1" stroke="#222"/>
+<text x="114.0" y="912.1" font-size="14" text-anchor="middle" fill="#111">1</text>
+<line x1="229.9" y1="888.1" x2="229.9" y2="894.1" stroke="#222"/>
+<text x="229.9" y="912.1" font-size="14" text-anchor="middle" fill="#111">2</text>
+<line x1="383.1" y1="888.1" x2="383.1" y2="894.1" stroke="#222"/>
+<text x="383.1" y="912.1" font-size="14" text-anchor="middle" fill="#111">5</text>
+<line x1="499.0" y1="888.1" x2="499.0" y2="894.1" stroke="#222"/>
+<text x="499.0" y="912.1" font-size="14" text-anchor="middle" fill="#111">10</text>
+<line x1="614.9" y1="888.1" x2="614.9" y2="894.1" stroke="#222"/>
+<text x="614.9" y="912.1" font-size="14" text-anchor="middle" fill="#111">20</text>
+<line x1="768.1" y1="888.1" x2="768.1" y2="894.1" stroke="#222"/>
+<text x="768.1" y="912.1" font-size="14" text-anchor="middle" fill="#111">50</text>
+<line x1="884.0" y1="888.1" x2="884.0" y2="894.1" stroke="#222"/>
+<text x="884.0" y="912.1" font-size="14" text-anchor="middle" fill="#111">100</text>
+<line x1="108" y1="888.1" x2="114" y2="888.1" stroke="#222"/>
+<text x="104.0" y="893.1" font-size="14" text-anchor="end" fill="#111">0.0</text>
+<line x1="108" y1="822.1" x2="114" y2="822.1" stroke="#222"/>
+<text x="104.0" y="827.1" font-size="14" text-anchor="end" fill="#111">0.5</text>
+<line x1="108" y1="756.1" x2="114" y2="756.1" stroke="#222"/>
+<text x="104.0" y="761.1" font-size="14" text-anchor="end" fill="#111">1.0</text>
+<line x1="108" y1="690.1" x2="114" y2="690.1" stroke="#222"/>
+<text x="104.0" y="695.1" font-size="14" text-anchor="end" fill="#111">1.5</text>
+<line x1="108" y1="624.1" x2="114" y2="624.1" stroke="#222"/>
+<text x="104.0" y="629.1" font-size="14" text-anchor="end" fill="#111">2.0</text>
+<line x1="108" y1="558.1" x2="114" y2="558.1" stroke="#222"/>
+<text x="104.0" y="563.1" font-size="14" text-anchor="end" fill="#111">2.5</text>
+<polyline points="114.0,745.6 229.9,806.5 297.7,823.5 345.8,829.5 383.1,831.2 413.6,830.7 439.4,829.0 461.7,826.7 481.4,823.8 499.0,820.7 514.9,817.3 529.5,813.8 542.9,810.3 555.3,806.6 566.8,802.9 577.6,799.2 587.7,795.5 597.3,791.8 606.3,788.0 614.9,784.3 623.1,780.7 630.8,777.0 638.3,773.4 645.4,769.8 652.2,766.2 658.8,762.6 665.1,759.1 671.2,755.6 677.0,752.2 682.7,748.8 688.2,745.4 693.5,742.1 698.6,738.8 703.6,735.5 708.5,732.3 713.2,729.1 717.8,725.9 722.2,722.8 726.6,719.7 730.8,716.6 734.9,713.6 739.0,710.6 742.9,707.7 746.7,704.7 750.5,701.8 754.2,699.0 757.8,696.2 761.3,693.4 764.7,690.6 768.1,687.9 771.4,685.2 774.7,682.5 777.8,679.9 781.0,677.3 784.0,674.7 787.1,672.2 790.0,669.7 792.9,667.2 795.8,664.7 798.6,662.3 801.4,659.9 804.1,657.5 806.7,655.2 809.4,652.9 812.0,650.6 814.5,648.3 817.0,646.1 819.5,643.9 822.0,641.7 824.4,639.5 826.7,637.4 829.1,635.3 831.4,633.2 833.7,631.1 835.9,629.1 838.1,627.1 840.3,625.1 842.5,623.1 844.6,621.1 846.7,619.2 848.8,617.3 850.8,615.4 852.8,613.5 854.8,611.7 856.8,609.9 858.8,608.1 860.7,606.3 862.6,604.5 864.5,602.8 866.4,601.0 868.2,599.3 870.1,597.6 871.9,596.0 873.7,594.3 875.4,592.7 877.2,591.1 878.9,589.5 880.6,587.9 882.3,586.3 884.0,584.8" fill="none" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="114" y1="857.7" x2="884" y2="857.7" stroke="#8a4b00" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="114" y1="740.3" x2="884" y2="740.3" stroke="#8a4b00" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="383.1" cy="831.2" r="6" fill="#1f3a5f"/>
+<circle cx="114.0" cy="745.6" r="5" fill="#222"/>
+<circle cx="884.0" cy="584.8" r="5" fill="#222"/>
+<text x="126.0" y="735.6" font-size="14" fill="#111">Re-confirm every turn (m=1): 1.08</text>
+<text x="876.0" y="570.8" font-size="14" text-anchor="end" fill="#111">Toward fully fixed (m=100: 2.30)</text>
+<text x="383.1" y="817.2" font-size="14" font-weight="700" text-anchor="middle" fill="#1f3a5f">Minimum m=5: 0.43</text>
+<text x="880.0" y="877.7" font-size="13.5" text-anchor="end" fill="#8a4b00">Time-stamped scheme with reliable signs (p=0.5, f=0.05): 0.23</text>
+<text x="181.8" y="764.3" font-size="13.5" fill="#8a4b00">With unreliable signs (p=0.1, f=0.3): 1.12</text>
+<text x="499.0" y="938.1" font-size="14.5" text-anchor="middle" fill="#111">Re-confirmation interval m (log scale)</text>
+<text x="50" y="723.1" font-size="14.5" text-anchor="middle" transform="rotate(-90 50 723.1)">Expected cost per turn C(m)</text>
+<rect x="944.0" y="478.1" width="632.0" height="500.0" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="954.0" y="498.1" font-size="16" font-weight="700" fill="#111">Decay of confirmation and protection (equations 5 and 6; τ=10,</text>
+<text x="954.0" y="519.1" font-size="16" font-weight="700" fill="#111">w_min=0.3)</text>
+<line x1="1014" y1="888.1" x2="1546" y2="888.1" stroke="#222" stroke-width="1.5"/>
+<line x1="1014" y1="888.1" x2="1014" y2="558.1" stroke="#222" stroke-width="1.5"/>
+<line x1="1014.0" y1="888.1" x2="1014.0" y2="894.1" stroke="#222"/>
+<text x="1014.0" y="912.1" font-size="14" text-anchor="middle" fill="#111">0</text>
+<line x1="1120.4" y1="888.1" x2="1120.4" y2="894.1" stroke="#222"/>
+<text x="1120.4" y="912.1" font-size="14" text-anchor="middle" fill="#111">5</text>
+<line x1="1226.8" y1="888.1" x2="1226.8" y2="894.1" stroke="#222"/>
+<text x="1226.8" y="912.1" font-size="14" text-anchor="middle" fill="#111">10</text>
+<line x1="1333.2" y1="888.1" x2="1333.2" y2="894.1" stroke="#222"/>
+<text x="1333.2" y="912.1" font-size="14" text-anchor="middle" fill="#111">15</text>
+<line x1="1439.6" y1="888.1" x2="1439.6" y2="894.1" stroke="#222"/>
+<text x="1439.6" y="912.1" font-size="14" text-anchor="middle" fill="#111">20</text>
+<line x1="1546.0" y1="888.1" x2="1546.0" y2="894.1" stroke="#222"/>
+<text x="1546.0" y="912.1" font-size="14" text-anchor="middle" fill="#111">25</text>
+<text x="1004.0" y="893.1" font-size="14" text-anchor="end" fill="#111">0.0</text>
+<text x="1004.0" y="728.1" font-size="14" text-anchor="end" fill="#111">0.5</text>
+<text x="1004.0" y="563.1" font-size="14" text-anchor="end" fill="#111">1.0</text>
+<polyline points="1014.0,558.1 1016.1,561.4 1018.3,564.6 1020.4,567.9 1022.5,571.0 1024.6,574.2 1026.8,577.3 1028.9,580.4 1031.0,583.5 1033.2,586.5 1035.3,589.5 1037.4,592.5 1039.5,595.4 1041.7,598.3 1043.8,601.2 1045.9,604.1 1048.0,606.9 1050.2,609.7 1052.3,612.5 1054.4,615.2 1056.6,617.9 1058.7,620.6 1060.8,623.3 1062.9,625.9 1065.1,628.5 1067.2,631.1 1069.3,633.7 1071.5,636.2 1073.6,638.7 1075.7,641.2 1077.8,643.6 1080.0,646.1 1082.1,648.5 1084.2,650.9 1086.4,653.2 1088.5,655.6 1090.6,657.9 1092.7,660.2 1094.9,662.4 1097.0,664.7 1099.1,666.9 1101.2,669.1 1103.4,671.3 1105.5,673.4 1107.6,675.6 1109.8,677.7 1111.9,679.8 1114.0,681.8 1116.1,683.9 1118.3,685.9 1120.4,687.9 1122.5,689.9 1124.7,691.9 1126.8,693.9 1128.9,695.8 1131.0,697.7 1133.2,699.6 1135.3,701.5 1137.4,703.3 1139.6,705.2 1141.7,707.0 1143.8,708.8 1145.9,710.6 1148.1,712.3 1150.2,714.1 1152.3,715.8 1154.4,717.5 1156.6,719.2 1158.7,720.9 1160.8,722.6 1163.0,724.2 1165.1,725.9 1167.2,727.5 1169.3,729.1 1171.5,730.7 1173.6,732.2 1175.7,733.8 1177.9,735.3 1180.0,736.8 1182.1,738.3 1184.2,739.8 1186.4,741.3 1188.5,742.8 1190.6,744.2 1192.8,745.6 1194.9,747.1 1197.0,748.5 1199.1,749.8 1201.3,751.2 1203.4,752.6 1205.5,753.9 1207.6,755.3 1209.8,756.6 1211.9,757.9 1214.0,759.2 1216.2,760.5 1218.3,761.7 1220.4,763.0 1222.5,764.2 1224.7,765.5 1226.8,766.7 1228.9,767.9 1231.1,769.1 1233.2,770.3 1235.3,771.5 1237.4,772.6 1239.6,773.8 1241.7,774.9 1243.8,776.0 1246.0,777.1 1248.1,778.3 1250.2,779.3 1252.3,780.4 1254.5,781.5 1256.6,782.6 1258.7,783.6 1260.8,784.6 1263.0,785.7 1265.1,786.7 1267.2,787.7 1269.4,788.7 1271.5,789.7 1273.6,790.7 1275.7,791.6 1277.9,792.6 1280.0,793.6 1282.1,794.5 1284.3,795.4 1286.4,796.3 1288.5,797.3 1290.6,798.2 1292.8,799.1 1294.9,799.9 1297.0,800.8 1299.2,801.7 1301.3,802.6 1303.4,803.4 1305.5,804.2 1307.7,805.1 1309.8,805.9 1311.9,806.7 1314.0,807.5 1316.2,808.3 1318.3,809.1 1320.4,809.9 1322.6,810.7 1324.7,811.5 1326.8,812.2 1328.9,813.0 1331.1,813.7 1333.2,814.5 1335.3,815.2 1337.5,815.9 1339.6,816.6 1341.7,817.4 1343.8,818.1 1346.0,818.8 1348.1,819.4 1350.2,820.1 1352.4,820.8 1354.5,821.5 1356.6,822.1 1358.7,822.8 1360.9,823.4 1363.0,824.1 1365.1,824.7 1367.2,825.4 1369.4,826.0 1371.5,826.6 1373.6,827.2 1375.8,827.8 1377.9,828.4 1380.0,829.0 1382.1,829.6 1384.3,830.2 1386.4,830.8 1388.5,831.3 1390.7,831.9 1392.8,832.4 1394.9,833.0 1397.0,833.6 1399.2,834.1 1401.3,834.6 1403.4,835.2 1405.6,835.7 1407.7,836.2 1409.8,836.7 1411.9,837.2 1414.1,837.7 1416.2,838.2 1418.3,838.7 1420.4,839.2 1422.6,839.7 1424.7,840.2 1426.8,840.7 1429.0,841.1 1431.1,841.6 1433.2,842.1 1435.3,842.5 1437.5,843.0 1439.6,843.4 1441.7,843.9 1443.9,844.3 1446.0,844.8 1448.1,845.2 1450.2,845.6 1452.4,846.0 1454.5,846.5 1456.6,846.9 1458.8,847.3 1460.9,847.7 1463.0,848.1 1465.1,848.5 1467.3,848.9 1469.4,849.3 1471.5,849.7 1473.6,850.0 1475.8,850.4 1477.9,850.8 1480.0,851.2 1482.2,851.5 1484.3,851.9 1486.4,852.3 1488.5,852.6 1490.7,853.0 1492.8,853.3 1494.9,853.7 1497.1,854.0 1499.2,854.3 1501.3,854.7 1503.4,855.0 1505.6,855.3 1507.7,855.7 1509.8,856.0 1512.0,856.3 1514.1,856.6 1516.2,856.9 1518.3,857.3 1520.5,857.6 1522.6,857.9 1524.7,858.2 1526.8,858.5 1529.0,858.8 1531.1,859.0 1533.2,859.3 1535.4,859.6 1537.5,859.9 1539.6,860.2 1541.7,860.5 1543.9,860.7 1546.0,861.0" fill="none" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="1014" y1="789.1" x2="1546" y2="789.1" stroke="#8a4b00" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1270.2" y1="888.1" x2="1270.2" y2="789.1" stroke="#8a4b00" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="1278.2" y="779.1" font-size="14" fill="#8a4b00">w&lt;0.3: hold and re-confirm</text>
+<text x="1099.1" y="607.6" font-size="14" fill="#1f3a5f">Core-direction update scaled by (1−w)</text>
+<text x="1280.0" y="938.1" font-size="14.5" text-anchor="middle" fill="#111">Time since confirmation t</text>
+<text x="974.0" y="548.1" font-size="14.5" fill="#111">w(t)</text>
+<text x="30.0" y="1006.1" font-size="14" fill="#333">Legend: left, the elements of the original and the errors identified in this paper. Right, the revision proposed in this paper. The two graphs below are models with assumed values, not measurements.</text>
+<text x="30.0" y="1026.4" font-size="13" fill="#555">Wave-Core Theory (core, resonance, projection): Mekaru Masatsune. Figure 6 of "NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History, version 1" (22 December</text>
+<text x="30.0" y="1044.4" font-size="13" fill="#555">2026).</text>
+</svg>
