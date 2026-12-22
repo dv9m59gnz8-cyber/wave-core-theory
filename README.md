@@ -112,7 +112,7 @@ Documents are provided under CC BY 4.0 and programs under the MIT License (`LICE
 |---|---|---|---|
 | v1.0 | 22 December 2026 | [10.5281/zenodo.25514335](https://doi.org/10.5281/zenodo.25514335) | The first archived version: the Overview, the Definitions, the Applications and Possibilities, the NBIES document, the operating norms, the errata, the anticipated questions and answers, the prompt, the guide to use, the trial records, the verification plan, and the design-stage records |
 | v1.1 | 22 December 2026 | [10.5281/zenodo.25519304](https://doi.org/10.5281/zenodo.25519304) | The content of v1.0 with the Introduction for General Readers, the preregistration (`preregistration-nbies/`), the document on companies and organizations, and the guide to proposing applications added, and with revisions to the README and other texts |
-| v1.2 (planned tag; not yet released) | Not yet set | (to be added after release) | The version planned to contain version 1.1 of the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, and the document on companies and organizations, together with the glossary, the one-page summary, the open questions, and the CHANGELOG |
+| v1.2 | 22 December 2026 | [10.5281/zenodo.25523784](https://doi.org/10.5281/zenodo.25523784) | The version containing version 1.1 of the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, and the document on companies and organizations, together with the glossary, the one-page summary, the open questions, and the CHANGELOG |
 
 The numbers of the archived versions (v1.0, v1.1, v1.2) are distinct from the versions of the individual documents (version 1.1 of the Overview, version 5 of the prompt, and so on). The correspondence between document versions and archived versions is given in [CHANGELOG.md](CHANGELOG.md).
 
@@ -120,7 +120,7 @@ The numbers of the archived versions (v1.0, v1.1, v1.2) are distinct from the ve
 
 To cite a document, use the forms below, which follow APA Style (7th edition). Each DOI is that of the archived version in which the document was first included (10.5281/zenodo.25514335 for documents in v1.0; 10.5281/zenodo.25519304 for documents added in v1.1); the DOI referring to all versions is added. The first form cites the Japanese original, which is authoritative; the second cites the English translation.
 
-The forms below cite version 1 of each document (the version contained in v1.0 or v1.1). Version 1.1 (22 December 2026) of the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, and the document on companies and organizations is to be included in archived version v1.2, whose DOI will be added after its release. Until then, to cite version 1.1, give the version and date as "Version 1.1, December 22, 2026" and use the DOI referring to all versions (10.5281/zenodo.25514334).
+The forms below cite version 1 of each document (the version contained in v1.0 or v1.1). Version 1.1 (22 December 2026) of the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, and the document on companies and organizations is contained in archived version v1.2. To cite version 1.1, give the version and date as "Version 1.1, December 22, 2026" and use the DOI of v1.2 (10.5281/zenodo.25523784).
 
 **Overview** (v1.0)
 
