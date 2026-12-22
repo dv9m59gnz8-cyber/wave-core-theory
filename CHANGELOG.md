@@ -110,6 +110,7 @@ Earlier revisions of md documents (such as the first-round corrections of 22 Dec
 | Sitemap (sitemap.xml; new) | 23 December 2026 | Lists the pages and PDFs for search engines |
 | README (ja, en) | 23 December 2026 | Gave the location of the website at the top and updated the date of last update |
 | GitHub Issues (#1–#8; new) | 23 December 2026 | Listed Studies 1 to 4 of the preregistration, prototypes in existing conversational AI, the comparison of the lay-to-expert path (L1–L4), review of the English translations, and proposals of applications to other fields, as tasks open to third parties. The author has no plan to carry out any of them |
+| Harness for carrying out Study 1 (experiments/study1-harness/; new, version 1) | 23 December 2026 | Implemented the schemes, simulated user, randomisation, fixing of thresholds, and measures of Study 1 of the preregistration using the Python standard library only, with 12 tests. Run only with a mock, whose numbers are stated not to test the predictions. Running it showed that under the rule of one tag per utterance (Section 3.2) scheme R cannot complete the task, and that δ1 may be fixed near its maximum by step (1) of Section 3.6 |
 
 ## 4. Revision of this document
 
