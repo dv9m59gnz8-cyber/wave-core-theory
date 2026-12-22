@@ -98,6 +98,7 @@
 | 時点つきの核の組み込みの手引き（docs/implementation-guide.ja.md，.md。新規，第1版） | 2026年12月23日 | 対話型AIの開発者のために，『NBIES』4節，6節，付録C と『応用と可能性』2章の設計仮説を一つにまとめた。新しい主張は含まない |
 | 参照実装（implementation/。新規） | 2026年12月23日 | 組み込みの手引きの手続きを Python の標準の機能だけで書き，『NBIES』表8の値を再現する検査を加えた。MIT License |
 | 対話型AIが作成した設計の図の記録（grok-build-thread/figures.ja.md，.md，images/。新規） | 2026年12月23日 | X 上の返信で対話型AI（Grok）が作成した図五枚を，出どころ，現行の文書との関係，権利の扱いとともに記録として置いた。画像は CC BY 4.0 の許諾に含めない。grok-build-thread/README.md の表に二行と，冒頭の注記の範囲を示す段落を加えた。README の読む順序に「対話型AIの開発者」の行を，3節の表に二行を，8節に画像の許諾の扱いを加えた |
+| 非専門家が専門家の助けになる経路（docs/wave-core-lay-to-expert-v1.ja.pdf，.en.pdf。新規，第1版），図8，図9（figures/fig8-lay-to-expert-path，fig9-contribution-condition。新規） | 2026年12月23日 | 非専門家の問いが専門家の検証の入口に届く経路の手順と条件を，『NBIES』の事例をもとに提案した。README の3節の表に一行を，読む順序の「追試や応用を提案したい人」の行にこの文書を加えた |
 
 ## 4. 本書の改訂
 
