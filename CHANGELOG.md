@@ -19,6 +19,7 @@ The two are separate numbers. For example, the *Overview* contained in release v
 | v1.0 | 22 December 2026, 14:34 | 5d2f806 | [10.5281/zenodo.25514335](https://doi.org/10.5281/zenodo.25514335) | Version 1 of the *Overview*, the *Definitions*, *Applications and Possibilities*, and *NBIES*; the errata; the operating norms; and others |
 | v1.1 | 22 December 2026, 17:39 | 097887e | [10.5281/zenodo.25519304](https://doi.org/10.5281/zenodo.25519304) | The content of v1.0 with version 1 of the *Introduction for General Readers* and *Companies and Organizations*, version 1 of the preregistration (preregistration-nbies/), and the guide to proposing applications added, and with revisions to the README and other texts |
 | v1.2 | 22 December 2026, 20:10 | b423cfd | [10.5281/zenodo.25523784](https://doi.org/10.5281/zenodo.25523784) | Version 1.1 of the *Introduction for General Readers*, the *Overview*, the *Definitions*, *Applications and Possibilities*, *NBIES*, and *Companies and Organizations*; version 1 of the glossary; the one-page summary; the open questions; this document; the addendum to the errata; and revisions to the README and other texts (Section 3 below) |
+| v1.3 | 23 December 2026 | 5698084 | [10.5281/zenodo.25542672](https://doi.org/10.5281/zenodo.25542672) | *A Path by Which Non-Experts Can Help Experts*, version 1 (ja, en; Figures 8 and 9); *A Guide to Building In the Time-Stamped Core*, version 1 (ja, en) with a reference implementation; the record of design figures produced by a conversational AI; .zenodo.json; the changes of Section 3.9. Through .zenodo.json the resource type was registered as Report (publication-report) from the start |
 
 The DOI referring to all versions is [10.5281/zenodo.25514334](https://doi.org/10.5281/zenodo.25514334); it resolves to the latest release. The PDFs in releases v1.0 and v1.1 are identical, except that the *Introduction* and *Companies and Organizations* are absent from v1.0 (checked by SHA-256). v1.2 was released on 22 December 2026, and its resource type on Zenodo was set to Report (publication-report).
 
@@ -86,7 +87,7 @@ Version 1 (22 December 2026). Not revised, so that it remains identical to the t
 
 Earlier revisions of md documents (such as the first-round corrections of 22 December 2026) are recorded in the GitHub commit history.
 
-### 3.9 Changes after v1.2 (to be included in the next release)
+### 3.9 Changes after v1.2 (included in v1.3)
 
 | Document | Date | Changes |
 |---|---|---|
