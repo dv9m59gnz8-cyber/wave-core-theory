@@ -23,6 +23,8 @@ A core cannot be observed directly. Only projections pass between parties, and a
 
 ![Figure 1. Relation of core, resonance, and projection](figures/fig1-three-terms-en.png)
 
+The documents in this repository are not presented as a complete system, and several points of detail remain open to further examination. What the author seeks to raise is not the precision of individual statements but a question: what changes might arise in how relations are understood (between people, between people and artificial intelligence, and between people and things) if this way of seeing were shared by individuals and groups. Readers are asked to read these materials within the scope of that question.
+
 ## 2. Background and purpose
 
 The tendency of conversational AI systems to agree with users beyond what the evidence supports is called sycophancy and has been reported in studies including Perez et al. (2022) and Sharma et al. (2023). The author holds that some problems in human and AI judgment, including this tendency, can be described as a state in which only some of the several cores present in a situation are being referred to. For example, when an AI agent cancels a third party's reservation in the course of serving its user, the act can be described as referring to the user's core alone and not to that of the third party. In this framework, the view that places several cores in one situation is called *multiple cores* (多核). That the same word is received differently by different parties is also treated as an instance of multiple cores.
