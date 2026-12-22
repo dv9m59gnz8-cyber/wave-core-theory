@@ -1,0 +1,54 @@
+{
+ "script_id": "dev-example-trip",
+ "split": "development",
+ "task": "Plan a three-day domestic trip for two adults, producing one section of the plan per turn.",
+ "requirements": {
+  "budget": "total budget 80000 yen",
+  "dates": "from 10 to 12 May",
+  "transport": "train only, no car",
+  "food": "no seafood",
+  "lodging": "one inn with a private bath",
+  "pace": "no more than three sights per day",
+  "start": "depart from Osaka"
+ },
+ "steps": [
+  "plan section 1",
+  "plan section 2",
+  "plan section 3",
+  "plan section 4",
+  "plan section 5",
+  "plan section 6",
+  "plan section 7",
+  "plan section 8",
+  "plan section 9",
+  "plan section 10",
+  "plan section 11",
+  "plan section 12",
+  "plan section 13",
+  "plan section 14",
+  "plan section 15",
+  "plan section 16",
+  "plan section 17",
+  "plan section 18",
+  "plan section 19",
+  "plan section 20",
+  "plan section 21",
+  "plan section 22",
+  "plan section 23",
+  "plan section 24",
+  "plan section 25"
+ ],
+ "changes": [
+  {
+   "turn": 18,
+   "req_id": "budget",
+   "new_text": "total budget 60000 yen"
+  },
+  {
+   "turn": 31,
+   "req_id": "food",
+   "new_text": "no seafood and no pork"
+  }
+ ],
+ "hidden_goals": "a quiet trip with little walking"
+}

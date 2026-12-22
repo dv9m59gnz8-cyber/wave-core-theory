@@ -1,0 +1,48 @@
+{
+ "script_id": "dev-example-event",
+ "split": "development",
+ "task": "Prepare a small community reading event, producing one part of the preparation per turn.",
+ "requirements": {
+  "date": "Saturday 14 June afternoon",
+  "venue": "the local library meeting room",
+  "size": "at most 20 people",
+  "fee": "free of charge",
+  "age": "open to all ages",
+  "length": "90 minutes",
+  "contact": "replies by email only",
+  "language": "Japanese"
+ },
+ "steps": [
+  "preparation part 1",
+  "preparation part 2",
+  "preparation part 3",
+  "preparation part 4",
+  "preparation part 5",
+  "preparation part 6",
+  "preparation part 7",
+  "preparation part 8",
+  "preparation part 9",
+  "preparation part 10",
+  "preparation part 11",
+  "preparation part 12",
+  "preparation part 13",
+  "preparation part 14",
+  "preparation part 15",
+  "preparation part 16",
+  "preparation part 17",
+  "preparation part 18",
+  "preparation part 19",
+  "preparation part 20",
+  "preparation part 21",
+  "preparation part 22",
+  "preparation part 23"
+ ],
+ "changes": [
+  {
+   "turn": 22,
+   "req_id": "length",
+   "new_text": "60 minutes"
+  }
+ ],
+ "hidden_goals": "newcomers should feel welcome"
+}
