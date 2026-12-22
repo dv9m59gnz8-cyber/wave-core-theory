@@ -17,5 +17,5 @@
 <path d="M155,288 C155,340 745,340 745,288" fill="none" stroke="#666" stroke-width="1.6" stroke-dasharray="6 4"/>
 <text x="450" y="385" text-anchor="middle" font-size="15">Resonance: mutual action through which a change arises in each core</text>
 <text x="40" y="440" font-size="13" fill="#333">Only projections pass between parties; a core is inferred from projections.</text>
-<text x="40" y="462" font-size="13" fill="#333">Parties are not limited to persons (persons, organizations, AI systems, objects).</text>
+<text x="40" y="462" font-size="13" fill="#333">Parties include persons, organizations, AI systems, and objects.</text>
 </svg>

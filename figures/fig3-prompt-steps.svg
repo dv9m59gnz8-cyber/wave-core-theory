@@ -10,7 +10,7 @@
 <line x1="450" y1="136" x2="450" y2="150" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
 <rect x="150" y="152" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
 <text x="172" y="181" font-size="18" font-weight="700">2</text>
-<text x="205" y="173" font-size="14.5">核を推定する（「推定」と明記，候補は二つ以上）</text>
+<text x="205" y="173" font-size="14.5">核を推定する（「推定」と明記，候補は可能なら二つ以上）</text>
 <text x="205" y="190" font-size="11.5" fill="#555">Infer cores, marked as inferred</text>
 <line x1="450" y1="198" x2="450" y2="212" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
 <rect x="150" y="214" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
@@ -37,5 +37,5 @@
 <text x="172" y="491" font-size="18" font-weight="700">7</text>
 <text x="205" y="483" font-size="14.5">次に確認できる事項を記す（責任の所在は判定しない）</text>
 <text x="205" y="500" font-size="11.5" fill="#555">What can be checked next</text>
-<text x="150" y="540" font-size="11.5" fill="#444">手順5は著者の発案による。退けられなかった不一致は統合せず，不一致のまま記述する。</text>
+<text x="150" y="540" font-size="11.5" fill="#444">手順5は著者の発案による。解消されなかった不一致は統合せず，不一致のまま記述する。</text>
 </svg>
