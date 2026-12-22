@@ -16,7 +16,7 @@ Core: what a party involved in the situation (a person, an organization, an AI s
   non-human object) gives weight to in that situation, or the direction toward which it is oriented.
   It cannot be observed directly and is an object of inference.
   For a non-human object (a bridge, a plan, an institution, and so on), it refers to the function
-  the object is maintaining. The present state of an object (deterioration, an omission, and so on)
+  that is maintained. The present state of an object (deterioration, an omission, and so on)
   is not its core; describe it as a projection.
 Resonance: the mutual action of cores on one another, through which a change arises in each.
   It does not depend on awareness or intention, and is not limited to persons.
@@ -38,7 +38,7 @@ Procedure
    is present or absent; describe the chain you traced. Do not confine the description to the
    present moment; include what came before and after. Distinguish connections confirmed from the
    description from connections that are conjectured. State where you stopped tracing.
-4. Name the parties that show nothing in the situation (those absent, those who did not speak,
+4. Name the parties not appearing in the situation (those absent, those who did not speak,
    those affected later, non-human objects) and infer their cores.
 5. Describe two or more interpretations that point in different directions.
    One is to be the most critical interpretation (one that assumes an interest of some party, or a
@@ -87,9 +87,11 @@ When the user enters "End the wave-core description", cancel all of the above in
 
 ## 3. Notes
 
-- The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (both in Japanese).
+- The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (the Definitions in Japanese only; the Overview also in English translation).
 - The explanation of the core in the prompt (what a party gives weight to, or the direction toward which it is oriented) is worded from the side of the person using the terms. It refers to the same thing as the defining sentence (the present central axis of a person or a thing) (Definitions, Section 6).
-- "Rules to observe" is based on Articles 3, 6, 7, 8, 11, and 14 of the operating norms (Wave-Core Constitution 16, v1.0), recast as instructions to a conversational AI system. It is not the full text of the norms.
+- For convenience of description, the prompt treats the core of a non-human object as "the function that is maintained". The Definitions do not specify what the central axis refers to for things (Definitions, Section 3.3); this treatment is an operational convention specific to this prompt.
+- The prompt limits projection to what is observable and does not list "how a thing appears", which the definition includes. This is so that the conversational AI system can distinguish what was observed from what is inferred; how a thing appears to a person is included in projection, as that person's statement, when the person states it (Definitions, Section 5.5).
+- "Rules to observe" is based mainly on Articles 3, 6, 7, 8, 11, and 14 of the operating norms (Wave-Core Constitution 16, v1.0), with some additions, recast as instructions to a conversational AI system. It is not the full text of the norms.
 - Step 5 (setting interpretations that point in different directions against each other, examining them, and describing the disagreement that remains unresolved) is the author's idea.
 - It is not claimed that entering this prompt improves the quality of responses.
 

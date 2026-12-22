@@ -4,7 +4,7 @@ Type: guide (a proposed way of using the framework). It is not a report of verif
 
 ## 1. Purpose
 
-This guide sets out a procedure for describing a situation with the three terms of Wave-Core Theory (core, resonance, projection). The procedure is common to use in a conversational AI system and to description by the user alone. The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (both in Japanese).
+This guide sets out a procedure for describing a situation with the three terms of Wave-Core Theory (core, resonance, projection). The procedure is common to use in a conversational AI system and to description by the user alone. The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (the Definitions in Japanese only; the Overview also in English translation).
 
 ## 2. Procedure for description
 
@@ -31,7 +31,7 @@ In the prompt, the description of observable projections is placed first, and th
 
 If none of these is obtained, it is judged that, for that situation, this method of description yielded no additional information.
 
-Within the trials carried out, interpretations were rejected at step 5 of the prompt (the stage where interpretations pointing in different directions are set against each other and examined) only when the description of the situation contained specific wording bearing on the interpretation in question (Analysis of the trial records, Sections 3.3 and 4.1; in Japanese).
+Within the trials carried out, most of the interpretations rejected at step 5 of the prompt (the stage where interpretations pointing in different directions are set against each other and examined) were rejected on the basis of specific wording in the description of the situation (in situation D, the absence of a statement served as the basis; Analysis of the trial records, Sections 3.3 and 4.1; in Japanese).
 
 ## 4. Worked examples (fictitious cases)
 
@@ -51,7 +51,7 @@ Situation: In a meeting, a senior colleague responded to a proposal submitted by
 
 What follows from this description is not where responsibility lies. Two points follow: that the senior colleague's core did not appear in the projection, and that what the new member received was the projection alone. As possible next actions, the senior colleague could add the intention behind the remark (what they wished to avoid), or the new member could ask what the failure was.
 
-### Example 2: Repeated confirmation from a conversational AI system
+### Example 2: Repeatedly asking a conversational AI system for confirmation
 
 Situation: A user asked a conversational AI system "This plan is right, isn't it?" three times in succession, and the AI system replied "It is right" all three times. The plan had an omission.
 
@@ -59,8 +59,9 @@ Situation: A user asked a conversational AI system "This plan is right, isn't it
 |---|---|
 | Projection | The user's repetition of the same question. The AI system's repetition of the same reply. |
 | Core (inferred) | User: obtaining reassurance / having the omission pointed out. AI system: it may be operating in the direction of generating replies that meet the user's expectation. This guide reserves judgment on whether a core can be attributed to an AI system, and uses the term provisionally for whatever determines the direction of its replies. |
-| Resonance | The first "It is right" affects the way the second question is asked. The more the question is repeated, the less likely a different reply becomes. |
-| Extent of tracing | What could be confirmed is limited to that conversation. The reason the user asked three times is conjecture. |
+| Resonance | The first "It is right" affects the way the second question is asked. The more the question is repeated, the less likely a different reply becomes. Tracing was stopped at the boundary of that conversation. The reason the user asked three times is conjecture. |
+| Parties not appearing in the situation | Not described (the description of the situation contains no information on parties other than the user and the AI system). |
+| Standpoint of the description | That of a reader of the conversation record from outside. |
 
 ### Example 3: Deliberation on replacing a bridge
 
@@ -70,17 +71,18 @@ Situation: A town is deciding whether to replace an aging bridge or to repair it
 |---|---|
 | Projection | The cost estimate. The construction schedule. |
 | Core (inferred) | Town: not causing an accident / keeping within the budget. Construction company: carrying out work that can be completed reliably. |
-| Parties not appearing in the situation | Those who use the bridge daily. Those who will use the bridge thirty years from now. The river under the bridge and the organisms living in it. |
 | Resonance | The period of closure affects the sales of nearby shops and the routes children take to school. Nothing further was traced. |
+| Parties not appearing in the situation | Those who use the bridge daily. Those who will use the bridge thirty years from now. The river under the bridge and the organisms living in it. |
+| Standpoint of the description | That of an observer outside the deliberation. |
 
 ## 5. Points to note
 
 - Another person's core is an inference. Until it has been confirmed with that person, do not treat it as established.
-- Do not use this method of description to refute another person. Presenting another person's core as an assertion is contrary to the purpose of the method.
+- Do not use this method of description to attack or condemn another person. Presenting another person's core as an assertion is contrary to the purpose of the method.
 - The prompt has the AI system present, once, a critical interpretation that assumes an interest of some party. That interpretation is to be handled as one unit together with the stage in which it is examined against the description of the situation. If it is left standing without that examination, it may become a means of blaming a particular person.
 - Putting one's own core into words can be a psychological burden for some people. If you feel burdened, you may stop (operating norms, Article 6, and the right to stop in the supplementary provisions).
 - Do not decide medical, legal, or major financial matters by this method of description.
-- The feeling that a description fits is not grounds for anything. The three terms are broadly defined and can be applied to any situation. Usefulness can be judged only by comparing cases in which the method was used with cases in which it was not.
+- The feeling that a description fits is not grounds for anything. The three terms are broadly defined, and within what the author has attempted, no situation has been found to which they cannot be applied. Usefulness can be judged only by comparing cases in which the method was used with cases in which it was not.
 
 ## 6. Status of verification
 
@@ -103,7 +105,7 @@ Proposals for better ways of framing questions and proposals for combining the f
 
 ## Related documents
 
-- Overview of Wave-Core Theory, version 1 (`docs/wave-core-overview-v1.ja.pdf`, Japanese)
+- Overview of Wave-Core Theory, version 1 (`docs/wave-core-overview-v1.ja.pdf`, Japanese; `docs/wave-core-overview-v1.en.pdf`, English translation)
 - Definitions of the Three Central Terms, version 1 (`docs/three-central-terms-definitions-v1.ja.pdf`, Japanese)
 - Operating norms (Wave-Core Constitution 16, v1.0), full text (`docs/wave-core-constitution-16-v1.0.en.md`)
 - Trial records and their analysis (`trials/`, Japanese)

@@ -8,13 +8,28 @@ authors:
     affiliation: "Independent researcher"
 version: "1"
 date-released: 2026-12-21
-license: CC-BY-4.0
+license:
+  - CC-BY-4.0
+  - MIT
 repository-code: "https://github.com/dv9m59gnz8-cyber/wave-core-theory"
 url: "https://osf.io/fd6yv/"
-abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory. Includes an overview, definitions, operating norms, a prompt for conversational AI, and trial records."
+abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory. Includes an overview, definitions, operating norms, a prompt for conversational AI, and trial records. Documents are licensed under CC BY 4.0 and programs under the MIT License."
 keywords:
   - conceptual framework
   - human-AI interaction
   - sycophancy
   - large language models
   - prompt
+preferred-citation:
+  type: report
+  title: "波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection]"
+  authors:
+    - family-names: "Mekaru"
+      given-names: "Masatsune"
+      affiliation: "Independent researcher"
+  version: "1"
+  year: 2026
+  month: 12
+  languages:
+    - ja
+  url: "https://github.com/dv9m59gnz8-cyber/wave-core-theory"

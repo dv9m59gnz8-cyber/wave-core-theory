@@ -20,7 +20,7 @@ The terms are broadly defined, and within what the author has attempted, no situ
 
 ## 5. Did an AI write the documents?
 
-The sentences of the documents were written by a conversational AI system integrating the author's statements. Conversational AI was used in choosing terms, writing, structuring, checking, and reading the conversation records. The division of contributions between the author and AI in forming the framework is recorded, to the extent confirmable from the conversation records, in the Overview (declarations) and the Definitions (Section 6.4). The author has not confirmed strict agreement sentence by sentence (Overview, Section 1).
+The sentences of the documents were written by a conversational AI system integrating the author's statements. Conversational AI was used in choosing terms, writing, structuring, checking, and reading the conversation records. The division of contributions between the author and AI in forming the framework is recorded, to the extent confirmable from the conversation records, in the Overview (declarations) and the Definitions (Section 6.4).
 
 ## 6. How does it differ from existing theories?
 
@@ -28,7 +28,7 @@ In the author's view, its features are that it is not confined to one field and 
 
 ## 7. How does it relate to sycophancy in conversational AI?
 
-The author considers that sycophancy can be described as a state in which only the user's core is referred to and other cores are not. This is a proposal for description and has not been tested. A procedure for testing whether making several cores explicit to an AI reduces unwarranted agreement (Test 2) has been fixed and published before execution, and has not yet been executed (Overview, Section 7.2; `preregistration/`).
+The author considers that sycophancy can be described as a state in which only the user's core is referred to and other cores are not. This is a proposal for description and has not been tested. A procedure for testing whether making several cores explicit to an AI reduces unwarranted agreement without reducing warranted changes of position (Test 2) has been fixed and published before execution, and has not yet been executed (Overview, Section 7.2; `preregistration/`).
 
 ## 8. How should the 2025 documents be treated?
 

@@ -2,7 +2,7 @@
 
 Type: public repository of research materials (a proposed conceptual framework, a prompt for conversational AI, trial records, and a verification plan)  
 Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution)  
-Version: 1 (21 December 2026). Not peer reviewed.  
+Version: 1 (21 December 2026). Last updated: 22 December 2026. Not peer reviewed.  
 日本語: [README.ja.md](README.ja.md)
 
 The Japanese version is authoritative. This English text is a translation produced with an AI system. The author does not read English and has not verified it.
@@ -19,15 +19,15 @@ The three terms are defined as follows (from *Definitions of the Three Central T
 | Resonance (共鳴) | Resonance is the mutual action of cores on one another, through which a change arises in each. |
 | Projection (投影) | Projection is what comes out. It includes words, actions, and how a thing appears. |
 
-A core cannot be observed directly. Only projections pass between parties, and a core can only be inferred from projections. The framework rests on the view that some failures of communication arise from mistaking a projection for the core itself. Its purpose is to increase the opportunities to recognize that confusion.
+A core cannot be observed directly. Only projections pass between parties, and a core can only be inferred from projections. The framework rests on the view that some discrepancies (齟齬) arise from mistaking a projection for the core itself. Its purpose is to increase the opportunities to recognize that confusion.
 
-![Figure 1](figures/fig1-three-terms-en.png)
+![Figure 1. Relation of core, resonance, and projection](figures/fig1-three-terms-en.png)
 
 ## 2. Background and purpose
 
-The tendency of conversational AI systems to agree with users beyond what the evidence supports is called sycophancy and has been reported in several studies (Perez et al., 2022; Sharma et al., 2023). The author holds that some problems in human and AI judgment, including this tendency, can be described as a state in which only some of the several cores present in a situation are being referred to. For example, when an AI agent cancels a third party's reservation in the course of serving its user, the act can be described as referring to the user's core alone and not to that of the third party. In this framework, the view that places several cores in one situation is called *multiple cores* (多核). That the same word is received differently by different parties is also treated as an instance of multiple cores.
+The tendency of conversational AI systems to agree with users beyond what the evidence supports is called sycophancy and has been reported in studies including Perez et al. (2022) and Sharma et al. (2023). The author holds that some problems in human and AI judgment, including this tendency, can be described as a state in which only some of the several cores present in a situation are being referred to. For example, when an AI agent cancels a third party's reservation in the course of serving its user, the act can be described as referring to the user's core alone and not to that of the third party. In this framework, the view that places several cores in one situation is called *multiple cores* (多核). That the same word is received differently by different parties is also treated as an instance of multiple cores.
 
-![Figure 2](figures/fig2-multiple-cores-en.png)
+![Figure 2. Multiple cores](figures/fig2-multiple-cores-en.png)
 
 The author locates the principal significance of the framework in making an ordinarily unnoticed process (what one takes as the central axis when judging) an object of description, and thereby easier to bring to awareness. The author also considers that, if the three terms come to function as a vocabulary shared across fields, the burden of redrawing the boundaries of judgment on each occasion, between people and AI, between people, and between organizations, may be reduced. Both are the author's expectations and have not been tested (Section 5).
 
@@ -48,13 +48,13 @@ The author locates the principal significance of the framework in making an ordi
 
 The design-stage materials contain wording stronger than that of the current documents. Where they differ, the Overview and the Definitions take precedence.
 
-An English version of the Overview is available (translation; the Japanese version is authoritative). An English version of the Definitions has not yet been prepared.
+English versions (translations produced with an AI system) are provided for the README, the Overview, the guide to use, the prompt, the operating norms, the errata, and the anticipated questions and answers. In each case the Japanese version is authoritative. An English version of the Definitions has not yet been prepared.
 
 ## 4. Usage
 
 To apply the framework in a conversational AI system, enter the full text inside the box in the [prompt](wave-core-prompt.md) at the start of a conversation, and then enter the situation to be described. The procedure for description, the points to check in the response, and the points to note are given in the [guide to use](HOW_TO_USE.md).
 
-![Figure 3](figures/fig3-prompt-steps-en.png)
+![Figure 3. Steps of the prompt](figures/fig3-prompt-steps-en.png)
 
 ## 5. Status of verification
 
@@ -73,7 +73,6 @@ The conditions under which the framework will be judged not useful are stated in
 - The three terms are broadly defined, and within what the author has attempted, no situation has been found to which they cannot be applied. The fact that the terms could be applied to a situation is therefore not taken as grounds for the validity of the framework.
 - The materials are based on the records of one person, the author. The author is the originator of the framework and is preparing a book about it. No funding has been received.
 - Conversational AI systems were used in choosing the wording of the three terms and in writing the documents. The division of contributions between the author and AI in the formation of the framework is recorded in the Overview and the Definitions, to the extent that it could be confirmed from the conversation records.
-- The documents in this repository were written by a conversational AI system integrating the author's statements. The author has not confirmed strict agreement sentence by sentence (Overview, Section 1).
 - The author does not read English. The English versions may contain inappropriate renderings and expressions.
 
 ## 7. Contact
@@ -84,7 +83,7 @@ Reports of trial results (including results that do not agree with what is state
 
 Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). No DOI has been obtained. The bibliographic details needed for citation are as follows.
 
-> Mekaru, M. (2026). 波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: a method of describing situations with the three terms core, resonance, and projection], version 1, 21 December 2026. https://github.com/dv9m59gnz8-cyber/wave-core-theory
+> Mekaru, M. (2026). 波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection], version 1, 21 December 2026. https://github.com/dv9m59gnz8-cyber/wave-core-theory
 
 ## References
 
