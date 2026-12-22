@@ -9,7 +9,7 @@ The Japanese version is authoritative. This English text is a translation produc
 
 ## 1. Overview
 
-Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory. This repository contains (1) the documents that define the framework, (2) a prompt for applying the framework in a conversational AI system, (3) records of trials of the prompt, with an analysis, and (4) a plan and a counting program for testing sycophancy in conversational AI.
+Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory. This repository contains (1) the documents that define the framework, (2) a prompt for applying the framework in a conversational AI system, (3) records of trials of the prompt, with an analysis, (4) a plan and a counting program for testing sycophancy in conversational AI, and (5) proposals (hypotheses) for applying the framework to conversational AI and other fields, with design diagrams.
 
 The three terms are defined as follows (from *Definitions of the Three Central Terms*, version 1). The Japanese sentences are the fixed definitions; the English renderings are translations.
 
@@ -39,18 +39,21 @@ The author locates the principal significance of the framework in making an ordi
 |---|---|---|
 | Overview of Wave-Core Theory, version 1 ([Japanese](docs/wave-core-overview-v1.ja.pdf), [English](docs/wave-core-overview-v1.en.pdf)) | Overview | The framework as a whole, its relation to existing ideas, what has been measured, and what has not been tested |
 | [Definitions of the Three Central Terms, version 1](docs/three-central-terms-definitions-v1.ja.pdf) (Japanese) | Definitions | Definitions of the three terms, what the definitions exclude, distinctions from existing academic terms, and open points |
+| [Definitions of the Three Central Terms, version 1](docs/three-central-terms-definitions-v1.en.pdf) (English) | Definitions | English translation of the Definitions (produced with an AI system; the Japanese version is authoritative) |
 | [Operating norms (Wave-Core Constitution 16, v1.0)](docs/wave-core-constitution-16-v1.0.en.md) | Norms | Sixteen articles and supplementary provisions governing the use of the framework. Full text |
 | [Errata for the 2025 documents](docs/errata-2025.en.md) | Errata | Statements withdrawn from the documents published on OSF in 2025 |
 | [Anticipated questions and answers](FAQ.md) | Supplement | Is it physics? Is there evidence? Did an AI write it? |
 | [Prompt, version 5](wave-core-prompt.md) | Procedure | Instructions for applying the framework in a conversational AI system |
 | [Guide to use, version 2](HOW_TO_USE.md) | Guide | Procedure for description, worked examples (fictitious cases), and points to note |
+| Applications and Possibilities of Wave-Core Theory, version 1 ([Japanese](docs/wave-core-applications-v1.ja.pdf), [English](docs/wave-core-applications-v1.en.pdf)) | Application proposal (hypotheses) | Combining the framework with conversational AI (record of the pair core, handling of consent and "no", check before acting based on multiple cores, handling of time, sycophancy); expected changes and items to measure for each layer of implementation; falsifiable predictions; fair comparison; fields of application; entry points for readers. Not implemented or tested |
+| Figures 4 and 5 ([Figure 4](figures/fig4-ai-layer-flow-en.png), [Figure 4, Japanese](figures/fig4-ai-layer-flow.png), [Figure 5](figures/fig5-absent-cores-check-en.png), [Figure 5, Japanese](figures/fig5-absent-cores-check.png)) | Design diagrams (hypotheses) | Overall flow when a Wave-Core layer is added to a conversational AI; check before acting (multiple cores) and the handling of time in the core. Figures of "Applications and Possibilities" |
 | [Trial records](trials/README.ja.md) (Japanese) | Records | Full responses of conversational AI systems to prompt versions 1 to 4, with an analysis |
 | [Verification plan](preregistration/README.md) | Plan | Script and counting program for a test of sycophancy in conversational AI (fixed before execution; not yet executed) |
 | `designs/`, `experiments/`, `grok-build-thread/`, `HISTORY.md` | Records | Materials from the design stage, November to early December 2026 |
 
 The design-stage materials contain wording stronger than that of the current documents. Where they differ, the Overview and the Definitions take precedence.
 
-English versions (translations produced with an AI system) are provided for the README, the Overview, the guide to use, the prompt, the operating norms, the errata, and the anticipated questions and answers. In each case the Japanese version is authoritative. An English version of the Definitions has not yet been prepared.
+English versions (translations produced with an AI system) are provided for the README, the Overview, the Definitions, the Applications and Possibilities, the guide to use, the prompt, the operating norms, the errata, and the anticipated questions and answers. In each case the Japanese version is authoritative.
 
 ## 4. Usage
 
