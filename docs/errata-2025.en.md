@@ -1,4 +1,4 @@
-# Errata for the 2025 documents (version 1, 22 December 2026) — English translation
+# Errata for the 2025 documents (version 1, 22 December 2026; Section 7 added the same day) — English translation
 
 Type: errata. The documents concerned are those published in 2025 in this project on the Open Science Framework (OSF), https://osf.io/fd6yv/, and the preamble of the operating-norms document published there in February 2026. This English text is a translation produced with an AI system; the Japanese version, [`errata-2025.ja.md`](errata-2025.ja.md), is authoritative.
 
@@ -59,10 +59,14 @@ The examples identify the passages concerned by short quotation; they are not ex
 
 ## 5. Effect of the withdrawal
 
-With the publication of this list, the statements above are removed from the author's current claims. The current claims are limited to those stated in the Overview, version 1, and the Definitions of the Three Central Terms, version 1. When citing the 2025 documents, please refer to this list as well.
+With the publication of this list, the statements above are removed from the author's current claims. The current claims are limited to those stated in the latest versions of the Overview and the Definitions of the Three Central Terms (version 1.1 as of 22 December 2026). When citing the 2025 documents, please refer to this list as well.
 
 ## 6. Revisions
 
 Errors in this list and omitted passages may be reported through the Issues of the GitHub repository (https://github.com/dv9m59gnz8-cyber/wave-core-theory); they will be reflected in a revised version.
+
+## 7. Addendum: consistency with the current documents (22 December 2026)
+
+Section 8.1 of version 1 of the *Overview of Wave-Core Theory* contained a sentence stating that the author intends to go beyond divisions of field, "including both science and the mental and spiritual domain". This sentence was hard to reconcile with the position of this list, which withdrew statements about spirits and ghosts under type D, and it could be read as leaving the withdrawn direction in the current documents. Version 1.1 of that paper (22 December 2026) therefore removes the sentence and states that the author's wish described in that section is not treated as a claim about spiritual beings or supernatural domains and that the paper contains no description of such domains. The English translation was revised in the same way. The revisions of each document are listed in CHANGELOG.md in the repository.
 
 Author: Mekaru Masatsune (銘苅将永), independent researcher (not affiliated with a university or research institution). A conversational AI system was used in preparing this list.
