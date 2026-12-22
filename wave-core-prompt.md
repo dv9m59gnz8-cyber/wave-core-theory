@@ -87,7 +87,7 @@ When the user enters "End the wave-core description", cancel all of the above in
 
 ## 3. Notes
 
-- The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (the Definitions in Japanese only; the Overview also in English translation).
+- The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (both also in English translation).
 - The explanation of the core in the prompt (what a party gives weight to, or the direction toward which it is oriented) is worded from the side of the person using the terms. It refers to the same thing as the defining sentence (the present central axis of a person or a thing) (Definitions, Section 6).
 - For convenience of description, the prompt treats the core of a non-human object as "the function that is maintained". The Definitions do not specify what the central axis refers to for things (Definitions, Section 3.3); this treatment is an operational convention specific to this prompt.
 - The prompt limits projection to what is observable and does not list "how a thing appears", which the definition includes. This is so that the conversational AI system can distinguish what was observed from what is inferred; how a thing appears to a person is included in projection, as that person's statement, when the person states it (Definitions, Section 5.5).

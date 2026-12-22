@@ -40,7 +40,7 @@ It is the name of the operating norms set by the author (a preamble, sixteen art
 
 ## 10. May I use it, and how should I cite it?
 
-Documents are provided under CC BY 4.0 and programs under the MIT License. Bibliographic details for citation are given in README, Section 8, and in `CITATION.cff`. No DOI has been obtained.
+Documents are provided under CC BY 4.0 and programs under the MIT License. Bibliographic details for citation, including the DOI, are given in README, Section 8, and in `CITATION.cff`.
 
 ## 11. Where should results or opinions be sent?
 

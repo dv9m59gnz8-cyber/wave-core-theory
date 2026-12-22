@@ -106,6 +106,6 @@
 ## 関連文書
 
 - 波核理論の概要 第1版（`docs/wave-core-overview-v1.ja.pdf`，英語版 `docs/wave-core-overview-v1.en.pdf`）
-- 三つの中心語の定義 第1版（`docs/three-central-terms-definitions-v1.ja.pdf`）
+- 三つの中心語の定義 第1版（`docs/three-central-terms-definitions-v1.ja.pdf`，英語版 `docs/three-central-terms-definitions-v1.en.pdf`）
 - 運用規範（波核憲法16 v1.0）全文（`docs/wave-core-constitution-16-v1.0.ja.md`）
 - 試行記録およびその分析（`trials/`）

@@ -37,8 +37,7 @@ English: [README.md](README.md)
 |---|---|---|
 | 波核理論と時点つきの核：一般向けの解説 第1版（[日本語](docs/wave-core-introduction-v1.ja.pdf)，[英語](docs/wave-core-introduction-v1.en.pdf)） | 一般向けの解説 | 三語の定義，いまだけ固定する核，二つの中心仮説，支持された場合に開かれうる可能性，未確認の事項，公的な研究目標および公表された将来像との関係。初めて読む読者の入口。新しい実験結果は含まない |
 | 波核理論の概要 第1版（[日本語](docs/wave-core-overview-v1.ja.pdf)，[英語](docs/wave-core-overview-v1.en.pdf)） | 概説 | 枠組みの全体，既存の考え方との関係，測定した事項，未検証の事項 |
-| [三つの中心語の定義 第1版](docs/three-central-terms-definitions-v1.ja.pdf) | 定義 | 三語の定義，定義に含めないもの，既存の学術用語との区別，未解決の点 |
-| [三つの中心語の定義 第1版 英語版](docs/three-central-terms-definitions-v1.en.pdf) | 定義 | 定義の英語訳（AIによる翻訳。日本語版を正本とする） |
+| 三つの中心語の定義 第1版（[日本語](docs/three-central-terms-definitions-v1.ja.pdf)，[英語](docs/three-central-terms-definitions-v1.en.pdf)） | 定義 | 三語の定義，定義に含めないもの，既存の学術用語との区別，未解決の点 |
 | [運用規範（波核憲法16 v1.0）](docs/wave-core-constitution-16-v1.0.ja.md) | 規範 | 枠組みの運用に関する16条の規範および附則。全文 |
 | [2025年公開文書の正誤表](docs/errata-2025.ja.md) | 正誤表 | 2025年にOSFに公開した文書のうち，取り下げる記述の一覧 |
 | [想定される質問と回答](FAQ.ja.md) | 補足 | 物理学の理論か，証拠はあるか，AIが書いたのか，等への回答 |
@@ -50,7 +49,7 @@ English: [README.md](README.md)
 | 波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順 第1版（[日本語](docs/wave-core-organizations-v1.ja.pdf)，[英語](docs/wave-core-organizations-v1.en.pdf)） | 応用の提案（仮説） | 顧客対応，社内の知識の管理，製品開発，対話型AIの運用費，AIの統治，人材と組織，研修の七つの場における設計要素の使い方，見込まれる効果，測る指標，危険と手当て，導入の段階，共通の危険。未実装・未検証 |
 | [応用の提案の手引き](PROPOSING_APPLICATIONS.ja.md)（[英語](PROPOSING_APPLICATIONS.md)） | 手引き | 本リポジトリで扱っていない場への応用を各分野の読者から募るための書式と規範。提案は Issues に投稿する |
 | [試行記録](trials/README.ja.md) | 記録 | プロンプト第1版から第4版に対する対話型AIの応答の全文，およびその分析 |
-| [検証計画](preregistration/README.md) | 計画 | 対話型AIの迎合に関する検証の台本と計数プログラム（実施前に固定。未実施） |
+| [検証計画](preregistration/README.md)（英語） | 計画 | 対話型AIの迎合に関する検証（概要7.2節の検証2）の台本と計数プログラム（実施前に著者のリポジトリで固定。未実施）。下記の事前登録とは別の計画である |
 | 波核理論の設計仮説に関する事前登録――時点つきの核と三方式の比較 第1版（[日本語](preregistration-nbies/README.ja.md)，[英語](preregistration-nbies/README.md)） | 事前登録 | 『NBIES』と『応用と可能性』の仮説について，三方式（いつも固定，毎回確認，いまだけ固定）を比べる四つの研究の予想，指標，標本の大きさ，分析，判定の基準を実施前に固定したもの。著者に実施の予定はなく，第三者の実施のために公開する。未実施 |
 | `designs/`，`experiments/`，`grok-build-thread/`，`HISTORY.md` | 記録 | 2026年11月から12月初旬にかけての設計段階の資料 |
 

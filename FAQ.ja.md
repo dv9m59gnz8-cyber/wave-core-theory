@@ -40,7 +40,7 @@
 
 ## 10. 使ってよいか。引用はどうするか。
 
-文書は CC BY 4.0，プログラムは MIT License で提供する。引用の書誌事項は README 8節および `CITATION.cff` に示した。DOIは取得していない。
+文書は CC BY 4.0，プログラムは MIT License で提供する。引用の書誌事項と DOI は README 8節および `CITATION.cff` に示した。
 
 ## 11. 結果や意見はどこに送ればよいか。
 
