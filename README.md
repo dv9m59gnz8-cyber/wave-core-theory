@@ -25,7 +25,7 @@ For every reader, the status of verification is given in Section 5, the limitati
 
 Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory. This repository contains (1) the documents that define the framework, (2) a prompt for applying the framework in a conversational AI system, (3) records of trials of the prompt, with an analysis, (4) a plan and a counting program for testing sycophancy in conversational AI, (5) proposals (hypotheses) for applying the framework to conversational AI and other fields, with design diagrams, and (6) the history and examination of a design draft (NBIES) that arose from dialogue between lay questions and a conversational AI, with a proposed revision (hypotheses), (7) an introduction for general readers, (8) a preregistration of tests of the design hypotheses, (9) a document on combining the design hypotheses with companies and organizations, and (10) a guide to proposing applications.
 
-The three terms are defined as follows (from *Definitions of the Three Central Terms*, version 1). The Japanese sentences are the fixed definitions; the English renderings are translations.
+The three terms are defined as follows (from *Definitions of the Three Central Terms*, version 1.1; the definitions are unchanged since version 1). The Japanese sentences are the fixed definitions; the English renderings are translations.
 
 | Term | Definition |
 |---|---|

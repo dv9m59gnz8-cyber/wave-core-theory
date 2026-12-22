@@ -13,7 +13,7 @@ date-released: 2026-12-22
 license: CC-BY-4.0
 repository-code: "https://github.com/dv9m59gnz8-cyber/wave-core-theory"
 url: "https://osf.io/fd6yv/"
-abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory. Includes an overview, definitions, applications and possibilities (design hypotheses for conversational AI), a document on NBIES (the history and correction of a design draft presented by a conversational AI, and a revised design based on a time-stamped core; hypotheses, not tested), operating norms, a prompt for conversational AI, and trial records. Documents are licensed under CC BY 4.0 and programs under the MIT License."
+abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory; not peer reviewed. Includes an introduction for general readers, an overview, definitions, applications and possibilities, a document on NBIES (a revised design based on a time-stamped core), a document on applications in companies and organizations, a preregistration, a glossary, a one-page summary, open questions, a guide for proposing applications, a changelog, operating norms, a prompt for conversational AI, and trial records. The design hypotheses are neither implemented nor tested. Documents are licensed under CC BY 4.0 and programs under the MIT License."
 keywords:
   - conceptual framework
   - human-AI interaction
@@ -30,8 +30,8 @@ preferred-citation:
       given-names: "Masatsune"
       affiliation: "Independent researcher"
       orcid: "https://orcid.org/0009-0005-9732-0813"
-  doi: 10.5281/zenodo.25514335
-  version: "1"
+  doi: 10.5281/zenodo.25523784
+  version: "1.1"
   year: 2026
   month: 12
   languages:
@@ -58,7 +58,7 @@ references:
       - type: doi
         value: 10.5281/zenodo.25514334
         description: "DOI referring to all versions of the repository"
-    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is archived in v1.2 (10.5281/zenodo.25523784). English translation included."
   - type: report
     title: "波核理論における三つの中心語の定義：核・共鳴・投影 [Definitions of the Three Central Terms in Wave-Core Theory: Core, Resonance, and Projection]"
     authors:
@@ -79,7 +79,7 @@ references:
       - type: doi
         value: 10.5281/zenodo.25514334
         description: "DOI referring to all versions of the repository"
-    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is archived in v1.2 (10.5281/zenodo.25523784). English translation included."
   - type: report
     title: "波核理論の応用と可能性：対話型AIとの掛け合わせを中心に [Applications and Possibilities of Wave-Core Theory: Combining It with Conversational AI]"
     authors:
@@ -100,7 +100,7 @@ references:
       - type: doi
         value: 10.5281/zenodo.25514334
         description: "DOI referring to all versions of the repository"
-    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is archived in v1.2 (10.5281/zenodo.25523784). English translation included."
   - type: report
     title: "NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯 [NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History]"
     authors:
@@ -121,7 +121,7 @@ references:
       - type: doi
         value: 10.5281/zenodo.25514334
         description: "DOI referring to all versions of the repository"
-    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is archived in v1.2 (10.5281/zenodo.25523784). English translation included."
   - type: report
     title: "波核理論と時点つきの核：一般向けの解説 [Wave-Core Theory and the Time-Stamped Core: An Introduction for General Readers]"
     authors:
@@ -142,7 +142,7 @@ references:
       - type: doi
         value: 10.5281/zenodo.25514334
         description: "DOI referring to all versions of the repository"
-    notes: "Version 1 added in v1.1. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+    notes: "Version 1 added in v1.1. Version 1.1 (2026-12-22) is archived in v1.2 (10.5281/zenodo.25523784). English translation included."
   - type: report
     title: "波核理論の設計仮説に関する事前登録――時点つきの核と三方式の比較 [Preregistration of Design Hypotheses from Wave-Core Theory: The Time-Stamped Core and a Comparison of Three Schemes]"
     authors:
@@ -187,7 +187,7 @@ references:
       - type: doi
         value: 10.5281/zenodo.25514334
         description: "DOI referring to all versions of the repository"
-    notes: "Version 1 added in v1.1. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+    notes: "Version 1 added in v1.1. Version 1.1 (2026-12-22) is archived in v1.2 (10.5281/zenodo.25523784). English translation included."
   - type: generic
     title: "応用の提案の手引き――各分野における波核理論の活用法の募集 [A Guide to Proposing Applications: An Invitation to Find Uses of Wave-Core Theory in Each Field]"
     authors:

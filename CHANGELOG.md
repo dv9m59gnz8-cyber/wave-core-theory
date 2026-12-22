@@ -86,6 +86,16 @@ Version 1 (22 December 2026). Not revised, so that it remains identical to the t
 
 Earlier revisions of md documents (such as the first-round corrections of 22 December 2026) are recorded in the GitHub commit history.
 
+### 3.9 Changes after v1.2 (to be included in the next release)
+
+| Document | Date | Changes |
+|---|---|---|
+| .zenodo.json (new) | 22 December 2026 | Added the bibliographic metadata passed to Zenodo: resource type Report (publication, report), description, the author's ORCID iD, and related identifiers for OSF. Later releases are expected not to need the resource type corrected by hand |
+| CITATION.cff | 22 December 2026 | Revised the abstract to match the current list of documents. Changed the per-document notes to state that version 1.1 is archived in v1.2, and set the preferred citation to version 1.1 of the *Overview* with the DOI of v1.2. The type of the repository as a whole remains dataset (the type field of CITATION.cff allows only software and dataset) |
+| README (ja, en) and this document | 22 December 2026 | Recorded the date and time, commit, and DOI (10.5281/zenodo.25523784) of v1.2, and stated that version 1.1 should be cited with the DOI of v1.2 |
+| One-page summary (SUMMARY.ja.md, SUMMARY.md) | 22 December 2026 | Added the DOI of v1.2 under "How to cite" |
+| FAQ, guide to use (HOW_TO_USE), prompt version 5 (wave-core-prompt), README (ja, en), guide to proposing applications | 22 December 2026 | Changed the version cited in in-text references to the *Definitions* and the *Overview* to version 1.1 (matching the table in Section 3 of the README). The list of related documents in HOW_TO_USE keeps "latest version" (Section 3.8). The body of the prompt (the instructions to a conversational AI) is unchanged |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
