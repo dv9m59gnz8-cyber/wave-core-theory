@@ -101,6 +101,16 @@ Earlier revisions of md documents (such as the first-round corrections of 22 Dec
 | Record of design figures produced by a conversational AI (grok-build-thread/figures.ja.md, .md, images/; new) | 23 December 2026 | Placed five figures produced by the conversational AI (Grok) in replies on X as a record, with their sources, their relation to the current documents, and the treatment of rights. The images are not covered by CC BY 4.0. Added two rows to the table of grok-build-thread/README.md and a paragraph stating the scope of its opening note. Added a "developers of conversational AI" row to the reading order of the README, two rows to the table in Section 3, and the treatment of the images' licence to Section 8 |
 | A Path by Which Non-Experts Can Help Experts (docs/wave-core-lay-to-expert-v1.ja.pdf, .en.pdf; new, version 1), Figures 8 and 9 (figures/fig8-lay-to-expert-path, fig9-contribution-condition; new) | 23 December 2026 | Proposed, on the basis of the NBIES case, a procedure and conditions for the path by which a non-expert's question reaches the entry point of expert testing. Added a row to the table in Section 3 of the README, and this document to the reading-order row for people who wish to replicate the studies or propose applications |
 
+### 3.10 Changes after v1.3 (to be included in the next release)
+
+| Document | Date | Change |
+|---|---|---|
+| Website (index.html, index.ja.html; new) | 23 December 2026 | Added Japanese and English entry pages served by GitHub Pages (https://dv9m59gnz8-cyber.github.io/wave-core-theory/), giving the definitions of the three terms, the list of documents, the principal figures, what others are asked to test, archive and citation, and the treatment of the 2025 documents. The content of the documents is unchanged |
+| Landing page for each document (papers/; new, fourteen pages) | 23 December 2026 | Added a Japanese and an English landing page for each of the seven PDF documents, giving title, author, version, date, abstract, keywords, and links to the PDFs, with bibliographic metadata for academic search engines (citation_title, citation_author, citation_pdf_url, and others). The abstracts were copied from each PDF by machine |
+| Sitemap (sitemap.xml; new) | 23 December 2026 | Lists the pages and PDFs for search engines |
+| README (ja, en) | 23 December 2026 | Gave the location of the website at the top and updated the date of last update |
+| GitHub Issues (#1–#8; new) | 23 December 2026 | Listed Studies 1 to 4 of the preregistration, prototypes in existing conversational AI, the comparison of the lay-to-expert path (L1–L4), review of the English translations, and proposals of applications to other fields, as tasks open to third parties. The author has no plan to carry out any of them |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
