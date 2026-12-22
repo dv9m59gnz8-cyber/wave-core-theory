@@ -6,6 +6,7 @@ authors:
   - family-names: "Mekaru"
     given-names: "Masatsune"
     affiliation: "Independent researcher"
+doi: 10.5281/zenodo.25514334
 version: "1"
 date-released: 2026-12-22
 license: CC-BY-4.0
@@ -27,6 +28,7 @@ preferred-citation:
     - family-names: "Mekaru"
       given-names: "Masatsune"
       affiliation: "Independent researcher"
+  doi: 10.5281/zenodo.25514335
   version: "1"
   year: 2026
   month: 12

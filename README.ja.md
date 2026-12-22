@@ -85,9 +85,9 @@ English: [README.md](README.md)
 
 ## 8. ライセンスおよび引用
 
-文書は CC BY 4.0，プログラムは MIT License により提供する（`LICENSE-CC-BY-4.0.txt`，`LICENSE`）。DOIは取得していない。引用に必要な書誌事項は次のとおりである。
+文書は CC BY 4.0，プログラムは MIT License により提供する（`LICENSE-CC-BY-4.0.txt`，`LICENSE`）。本リポジトリは Zenodo に保管されている。DOI 10.5281/zenodo.25514334（https://doi.org/10.5281/zenodo.25514334）はすべての版を指し，最新の版に解決される。第1版（リリース v1.0，2026年12月22日）の DOI は 10.5281/zenodo.25514335 である。引用に必要な書誌事項は次のとおりである。
 
-> 銘苅将永（2026）「波核理論の概要：核・共鳴・投影という三語による場面の記述法」第1版，2026年12月21日．https://github.com/dv9m59gnz8-cyber/wave-core-theory
+> 銘苅将永（2026）「波核理論の概要：核・共鳴・投影という三語による場面の記述法」第1版，2026年12月21日．https://doi.org/10.5281/zenodo.25514335
 
 ## 文献
 

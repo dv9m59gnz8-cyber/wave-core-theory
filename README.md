@@ -87,9 +87,9 @@ Reports of trial results (including results that do not agree with what is state
 
 ## 8. License and citation
 
-Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). No DOI has been obtained. The bibliographic details needed for citation are as follows.
+Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). The repository is archived on Zenodo. The DOI 10.5281/zenodo.25514334 (https://doi.org/10.5281/zenodo.25514334) refers to all versions and resolves to the latest; the DOI of version 1 (release v1.0, 22 December 2026) is 10.5281/zenodo.25514335. The bibliographic details needed for citation are as follows.
 
-> Mekaru, M. (2026). 波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection], version 1, 21 December 2026. https://github.com/dv9m59gnz8-cyber/wave-core-theory
+> Mekaru, M. (2026). 波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection], version 1, 21 December 2026. https://doi.org/10.5281/zenodo.25514335
 
 ## References
 
