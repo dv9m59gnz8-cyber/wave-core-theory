@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1637" width="1400" height="1637" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="1637" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="44.0" font-size="26" font-weight="700" text-anchor="middle" fill="#111">図4　対話型AIに波核の層を加えた全体の流れ（設計の仮説）</text>
+<rect x="24.0" y="61.8" width="1352.0" height="42.5" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="700.0" y="86.8" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">記録への出入りを決めるのは利用者である。否は，その時点とその経路に限る。恒久の禁止ではない。</text>
+<text x="30.0" y="129.3" font-size="15" fill="#222">本稿が最初に調べることを提案する問い：（1）確認が蓄積するにつれて，1往復あたりの正味の処理の量が減る速さは，条件Aと異なるか。（2）否の範囲（この時点，この利用者，すべての利用</text>
+<text x="30.0" y="150.0" font-size="15" fill="#222">者）によって，誤りの広がり方は異なるか。</text>
+<rect x="24.0" y="169.7" width="300.0" height="132.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,175.7 a6,6 0 0 1 6,-6 h288.0 a6,6 0 0 1 6,6 v24.9 h-300.0 z" fill="#1f3a5f"/>
+<text x="174.0" y="189.2" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">入口：同意（新）</text>
+<circle cx="39.0" cy="218.2" r="2.6" fill="#222"/>
+<text x="50.0" y="222.0" font-size="13.5" fill="#111">明示の承認があった事項だけが記録に入る</text>
+<circle cx="39.0" cy="240.6" r="2.6" fill="#222"/>
+<text x="50.0" y="244.4" font-size="13.5" fill="#111">推定しただけの事項は保留の欄に置く</text>
+<circle cx="39.0" cy="263.0" r="2.6" fill="#222"/>
+<text x="50.0" y="266.8" font-size="13.5" fill="#111">同意の三条件：自由意思，情報，撤回可能</text>
+<text x="50.0" y="285.1" font-size="13.5" fill="#111">（運用規範第8条）</text>
+<rect x="24.0" y="314.0" width="300.0" height="169.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,320.0 a6,6 0 0 1 6,-6 h288.0 a6,6 0 0 1 6,6 v24.9 h-300.0 z" fill="#1f3a5f"/>
+<text x="174.0" y="333.5" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">出口：委任と解除（新）</text>
+<circle cx="39.0" cy="362.5" r="2.6" fill="#222"/>
+<text x="50.0" y="366.3" font-size="13.5" fill="#111">承認が通常になった種類の手順に限り，AI</text>
+<text x="50.0" y="384.7" font-size="13.5" fill="#111">が委任を提案する</text>
+<circle cx="39.0" cy="403.3" r="2.6" fill="#222"/>
+<text x="50.0" y="407.0" font-size="13.5" fill="#111">何を通常とみなすかは利用者の指示で決め</text>
+<text x="50.0" y="425.4" font-size="13.5" fill="#111">る（計算した閾値にしない）</text>
+<circle cx="39.0" cy="444.0" r="2.6" fill="#222"/>
+<text x="50.0" y="447.8" font-size="13.5" fill="#111">委任はいつでも解除できる。提案と受け入</text>
+<text x="50.0" y="466.1" font-size="13.5" fill="#111">れの双方が関与する</text>
+<rect x="24.0" y="495.0" width="300.0" height="113.9" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,501.0 a6,6 0 0 1 6,-6 h288.0 a6,6 0 0 1 6,6 v24.9 h-300.0 z" fill="#1f3a5f"/>
+<text x="174.0" y="514.5" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">取り消し（新）</text>
+<circle cx="39.0" cy="543.6" r="2.6" fill="#222"/>
+<text x="50.0" y="547.3" font-size="13.5" fill="#111">理由を要せず，不利益を課さない</text>
+<circle cx="39.0" cy="565.9" r="2.6" fill="#222"/>
+<text x="50.0" y="569.7" font-size="13.5" fill="#111">時間の経過だけでは削除しない</text>
+<circle cx="39.0" cy="588.3" r="2.6" fill="#222"/>
+<text x="50.0" y="592.1" font-size="13.5" fill="#111">削除と，前提としての扱いを分ける</text>
+<rect x="24.0" y="620.9" width="300.0" height="173.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,626.9 a6,6 0 0 1 6,-6 h288.0 a6,6 0 0 1 6,6 v24.9 h-300.0 z" fill="#1f3a5f"/>
+<text x="174.0" y="640.4" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">否の範囲（新）</text>
+<circle cx="39.0" cy="669.5" r="2.6" fill="#222"/>
+<text x="50.0" y="673.3" font-size="13.5" fill="#111">既定：この時点とこの経路</text>
+<circle cx="39.0" cy="691.8" r="2.6" fill="#222"/>
+<text x="50.0" y="695.6" font-size="13.5" fill="#111">拡大：この利用者（利用者の明示の指示に</text>
+<text x="50.0" y="714.0" font-size="13.5" fill="#111">よる）</text>
+<circle cx="39.0" cy="732.6" r="2.6" fill="#222"/>
+<text x="50.0" y="736.3" font-size="13.5" fill="#111">すべての利用者：共有の経路への同意を経</text>
+<text x="50.0" y="754.7" font-size="13.5" fill="#111">た匿名の記録のみ</text>
+<circle cx="39.0" cy="773.3" r="2.6" fill="#222"/>
+<text x="50.0" y="777.1" font-size="13.5" fill="#111">否は誤りの報告でも恒久の禁止でもない</text>
+<rect x="24.0" y="805.9" width="300.0" height="132.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,811.9 a6,6 0 0 1 6,-6 h288.0 a6,6 0 0 1 6,6 v24.9 h-300.0 z" fill="#1f3a5f"/>
+<text x="174.0" y="825.4" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">調整（新）</text>
+<circle cx="39.0" cy="854.5" r="2.6" fill="#222"/>
+<text x="50.0" y="858.3" font-size="13.5" fill="#111">一度の調整はその時点に限る</text>
+<circle cx="39.0" cy="876.9" r="2.6" fill="#222"/>
+<text x="50.0" y="880.6" font-size="13.5" fill="#111">繰り返された調整は黙って適用せず，問い</text>
+<text x="50.0" y="899.0" font-size="13.5" fill="#111">にする</text>
+<circle cx="39.0" cy="917.6" r="2.6" fill="#222"/>
+<text x="50.0" y="921.4" font-size="13.5" fill="#111">承認された調整だけが記録に加わる</text>
+<rect x="1056.0" y="169.7" width="320.0" height="136.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M1056.0,175.7 a6,6 0 0 1 6,-6 h308.0 a6,6 0 0 1 6,6 v24.9 h-320.0 z" fill="#1f3a5f"/>
+<text x="1216.0" y="189.2" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">初期（未確定）</text>
+<circle cx="1071.0" cy="218.2" r="2.6" fill="#222"/>
+<text x="1082.0" y="222.0" font-size="13.5" fill="#111">新しい意図，新しい種類の作業</text>
+<circle cx="1071.0" cy="240.6" r="2.6" fill="#222"/>
+<text x="1082.0" y="244.4" font-size="13.5" fill="#111">開いた問いを置き，推定には推定と明記する</text>
+<circle cx="1071.0" cy="263.0" r="2.6" fill="#222"/>
+<text x="1082.0" y="266.8" font-size="13.5" fill="#111">承認はその時点に適用する</text>
+<circle cx="1071.0" cy="285.3" r="2.6" fill="#222"/>
+<text x="1082.0" y="289.1" font-size="13.5" fill="#111">否はその時点とその経路の境界として記録する</text>
+<rect x="1056.0" y="318.0" width="320.0" height="195.4" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M1056.0,324.0 a6,6 0 0 1 6,-6 h308.0 a6,6 0 0 1 6,6 v24.9 h-320.0 z" fill="#2e6b4f"/>
+<text x="1216.0" y="337.5" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">後期（確定）</text>
+<circle cx="1071.0" cy="366.5" r="2.6" fill="#222"/>
+<text x="1082.0" y="370.3" font-size="13.5" fill="#111">確認済みの事項を前提として示す</text>
+<circle cx="1071.0" cy="388.9" r="2.6" fill="#222"/>
+<text x="1082.0" y="392.7" font-size="13.5" fill="#111">承認だけで進む往復が増えると予想する（H2</text>
+<text x="1082.0" y="411.0" font-size="13.5" fill="#111">の副次の項目）</text>
+<circle cx="1071.0" cy="429.6" r="2.6" fill="#222"/>
+<text x="1082.0" y="433.4" font-size="13.5" fill="#111">繰り返された調整は問いにする</text>
+<circle cx="1071.0" cy="452.0" r="2.6" fill="#222"/>
+<text x="1082.0" y="455.8" font-size="13.5" fill="#111">委任の提案は承認が通常の種類に限る</text>
+<circle cx="1071.0" cy="474.3" r="2.6" fill="#222"/>
+<text x="1082.0" y="478.1" font-size="13.5" fill="#111">確定は「この組の前提として承認済み」の意味</text>
+<text x="1082.0" y="496.5" font-size="13.5" fill="#111">であり，真であることも永続も意味しない</text>
+<rect x="1056.0" y="525.3" width="320.0" height="109.9" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M1056.0,531.3 a6,6 0 0 1 6,-6 h308.0 a6,6 0 0 1 6,6 v24.9 h-320.0 z" fill="#7a5a1e"/>
+<text x="1216.0" y="544.8" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">変化の兆候（初期へ戻る）</text>
+<circle cx="1071.0" cy="573.9" r="2.6" fill="#222"/>
+<text x="1082.0" y="577.7" font-size="13.5" fill="#111">記録と食い違う言葉，新しい制約，否の連続，</text>
+<text x="1082.0" y="596.1" font-size="13.5" fill="#111">長い経過</text>
+<circle cx="1071.0" cy="614.6" r="2.6" fill="#222"/>
+<text x="1082.0" y="618.4" font-size="13.5" fill="#111">関係する記録を保留し，再確認を一度だけ置く</text>
+<rect x="1056.0" y="647.3" width="320.0" height="132.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M1056.0,653.3 a6,6 0 0 1 6,-6 h308.0 a6,6 0 0 1 6,6 v24.9 h-320.0 z" fill="#1f3a5f"/>
+<text x="1216.0" y="666.8" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">時点</text>
+<circle cx="1071.0" cy="695.8" r="2.6" fill="#222"/>
+<text x="1082.0" y="699.6" font-size="13.5" fill="#111">記録の各件は確認された時点の像である</text>
+<circle cx="1071.0" cy="718.2" r="2.6" fill="#222"/>
+<text x="1082.0" y="722.0" font-size="13.5" fill="#111">「時点Tに確認された事項」として用いる</text>
+<circle cx="1071.0" cy="740.6" r="2.6" fill="#222"/>
+<text x="1082.0" y="744.3" font-size="13.5" fill="#111">不在中の選択は分岐として記録し，目標</text>
+<text x="1082.0" y="762.7" font-size="13.5" fill="#111">にしない</text>
+<rect x="1056.0" y="791.6" width="320.0" height="191.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1056.0,797.6 a6,6 0 0 1 6,-6 h308.0 a6,6 0 0 1 6,6 v24.9 h-320.0 z" fill="#4a4a4a"/>
+<text x="1216.0" y="811.1" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">三語との対応</text>
+<circle cx="1071.0" cy="840.1" r="2.6" fill="#222"/>
+<text x="1082.0" y="843.9" font-size="13.5" fill="#111">核：記録と投影から推定される組のいま</text>
+<text x="1082.0" y="862.3" font-size="13.5" fill="#111">の中心軸</text>
+<circle cx="1071.0" cy="880.9" r="2.6" fill="#222"/>
+<text x="1082.0" y="884.6" font-size="13.5" fill="#111">共鳴：核と核の作用の連なり。照合で現れる投</text>
+<text x="1082.0" y="903.0" font-size="13.5" fill="#111">影の変化から推定する</text>
+<circle cx="1071.0" cy="921.6" r="2.6" fill="#222"/>
+<text x="1082.0" y="925.4" font-size="13.5" fill="#111">投影：AIの応答と行為，利用者の発言，記録</text>
+<text x="1082.0" y="943.7" font-size="13.5" fill="#111">そのもの</text>
+<circle cx="1071.0" cy="962.3" r="2.6" fill="#222"/>
+<text x="1082.0" y="966.1" font-size="13.5" fill="#111">確認を経た投影が，次の時点の核の材料になる</text>
+<rect x="442.0" y="169.7" width="500.0" height="41.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="692.0" y="193.2" font-size="15.5" font-weight="700" text-anchor="middle" fill="#111">利用者の入力（投影）：依頼，発言，承認，否，調整</text>
+<line x1="692.0" y1="210.8" x2="692.0" y2="234.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="492.0" y="236.8" width="400.0" height="40.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="692.0" y="259.8" font-size="15" text-anchor="middle" fill="#111">対話の受付と指示文（既存）</text>
+<line x1="692.0" y1="277.2" x2="692.0" y2="301.2" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="352.0" y="303.2" width="680.0" height="435.8" rx="8" fill="#f7f9fc" stroke="#1f3a5f" stroke-width="3"/>
+<path d="M352,311.15999999999997 a8,8 0 0 1 8,-8 h664 a8,8 0 0 1 8,8 v27.400000000000006 h-680 z" fill="#1f3a5f"/>
+<text x="692.0" y="326.2" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">波核の層（新しく加える）</text>
+<rect x="364.0" y="350.6" width="322.0" height="191.4" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M364.0,356.6 a6,6 0 0 1 6,-6 h310.0 a6,6 0 0 1 6,6 v24.9 h-322.0 z" fill="#1f3a5f"/>
+<text x="525.0" y="370.1" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">組の核の記録（新）</text>
+<circle cx="379.0" cy="399.1" r="2.6" fill="#222"/>
+<text x="390.0" y="402.9" font-size="13.5" fill="#111">利用者の言葉そのままで保存し，言い換えは別</text>
+<text x="390.0" y="421.3" font-size="13.5" fill="#111">の欄に置く</text>
+<circle cx="379.0" cy="439.9" r="2.6" fill="#222"/>
+<text x="390.0" y="443.6" font-size="13.5" fill="#111">時点，経路，範囲，状態，事実・解釈・仮説・</text>
+<text x="390.0" y="462.0" font-size="13.5" fill="#111">願望の区別</text>
+<circle cx="379.0" cy="480.6" r="2.6" fill="#222"/>
+<text x="390.0" y="484.4" font-size="13.5" fill="#111">利用者はいつでも閲覧，修正，取り消し</text>
+<text x="390.0" y="502.7" font-size="13.5" fill="#111">ができる</text>
+<circle cx="379.0" cy="521.3" r="2.6" fill="#222"/>
+<text x="390.0" y="525.1" font-size="13.5" fill="#111">AIは書き換えず，追加の提案にとどめる</text>
+<rect x="698.0" y="350.6" width="322.0" height="154.7" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M698.0,356.6 a6,6 0 0 1 6,-6 h310.0 a6,6 0 0 1 6,6 v24.9 h-322.0 z" fill="#1f3a5f"/>
+<text x="859.0" y="370.1" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">差分の照合（共鳴を推定する手続き，新）</text>
+<circle cx="713.0" cy="399.1" r="2.6" fill="#222"/>
+<text x="724.0" y="402.9" font-size="13.5" fill="#111">新たな入力（投影）を記録（投影）と照合する</text>
+<circle cx="713.0" cy="421.5" r="2.6" fill="#222"/>
+<text x="724.0" y="425.3" font-size="13.5" fill="#111">触れない部分は再確認と再説明を省く</text>
+<circle cx="713.0" cy="443.9" r="2.6" fill="#222"/>
+<text x="724.0" y="447.6" font-size="13.5" fill="#111">新しい部分と変化した部分に処理を配分する</text>
+<circle cx="713.0" cy="466.2" r="2.6" fill="#222"/>
+<text x="724.0" y="470.0" font-size="13.5" fill="#111">現れた食い違いは共鳴の推定の手がかり。関係</text>
+<text x="724.0" y="488.4" font-size="13.5" fill="#111">する記録を保留する</text>
+<rect x="364.0" y="553.9" width="322.0" height="173.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M364.0,559.9 a6,6 0 0 1 6,-6 h310.0 a6,6 0 0 1 6,6 v24.9 h-322.0 z" fill="#1f3a5f"/>
+<text x="525.0" y="573.4" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">行為の前の照合（多核の見方による，新）</text>
+<circle cx="379.0" cy="602.5" r="2.6" fill="#222"/>
+<text x="390.0" y="606.3" font-size="13.5" fill="#111">作用が及ぶ主体を列挙する（第三者，運営する</text>
+<text x="390.0" y="624.6" font-size="13.5" fill="#111">者，後の時点の利用者，資源）</text>
+<circle cx="379.0" cy="643.2" r="2.6" fill="#222"/>
+<text x="390.0" y="647.0" font-size="13.5" fill="#111">各主体に同意の経路があるかを判定する</text>
+<circle cx="379.0" cy="665.6" r="2.6" fill="#222"/>
+<text x="390.0" y="669.4" font-size="13.5" fill="#111">戻せない行為，他者に及ぶ行為は止めて利用者</text>
+<text x="390.0" y="687.7" font-size="13.5" fill="#111">に戻す</text>
+<circle cx="379.0" cy="706.3" r="2.6" fill="#222"/>
+<text x="390.0" y="710.1" font-size="13.5" fill="#111">止めたことと理由を記録する（図5）</text>
+<rect x="698.0" y="553.9" width="322.0" height="136.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M698.0,559.9 a6,6 0 0 1 6,-6 h310.0 a6,6 0 0 1 6,6 v24.9 h-322.0 z" fill="#1f3a5f"/>
+<text x="859.0" y="573.4" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fff">共有の経路（任意，新）</text>
+<circle cx="713.0" cy="602.5" r="2.6" fill="#222"/>
+<text x="724.0" y="606.3" font-size="13.5" fill="#111">別の同意を経て匿名の記録に加わる</text>
+<circle cx="713.0" cy="624.9" r="2.6" fill="#222"/>
+<text x="724.0" y="628.6" font-size="13.5" fill="#111">取り消し用の符号で個人を識別せずに戻せる</text>
+<circle cx="713.0" cy="647.2" r="2.6" fill="#222"/>
+<text x="724.0" y="651.0" font-size="13.5" fill="#111">ある個人を判定する材料に用いない</text>
+<circle cx="713.0" cy="669.6" r="2.6" fill="#222"/>
+<text x="724.0" y="673.4" font-size="13.5" fill="#111">再識別の危険がある（5.4節）</text>
+<line x1="687.0" y1="390.6" x2="697.0" y2="390.6" stroke="#1f3a5f" stroke-width="2.0" marker-end="url(#a)"/>
+<line x1="692.0" y1="738.9" x2="692.0" y2="762.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="352.0" y="764.9" width="162.5" height="58.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="433.2" y="786.9" font-size="14" text-anchor="middle" fill="#111">文脈の組み立て</text>
+<text x="433.2" y="806.3" font-size="14" text-anchor="middle" fill="#111">（既存）</text>
+<rect x="524.5" y="764.9" width="162.5" height="58.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="605.8" y="786.9" font-size="14" text-anchor="middle" fill="#111">検索</text>
+<text x="605.8" y="806.3" font-size="14" text-anchor="middle" fill="#111">（既存）</text>
+<rect x="697.0" y="764.9" width="162.5" height="58.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="778.2" y="786.9" font-size="14" text-anchor="middle" fill="#111">複数のエージェント</text>
+<text x="778.2" y="806.3" font-size="14" text-anchor="middle" fill="#111">（既存）</text>
+<rect x="869.5" y="764.9" width="162.5" height="58.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="950.8" y="786.9" font-size="14" text-anchor="middle" fill="#111">道具の実行</text>
+<text x="950.8" y="806.3" font-size="14" text-anchor="middle" fill="#111">（既存）</text>
+<line x1="692.0" y1="823.0" x2="692.0" y2="847.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="462.0" y="849.0" width="460.0" height="41.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="692.0" y="872.5" font-size="15.5" font-weight="700" text-anchor="middle" fill="#111">出力：AIの応答と行為（投影）</text>
+<line x1="692.0" y1="890.1" x2="692.0" y2="914.1" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="412.0" y="916.1" width="560.0" height="41.1" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<text x="692.0" y="939.6" font-size="15.5" font-weight="700" text-anchor="middle" fill="#111">利用者の確認：承認／否／調整</text>
+<text x="692.0" y="974.7" font-size="13.5" text-anchor="middle" fill="#1f3a5f">承認された投影は，次の時点の組の核の記録に加わる</text>
+<path d="M412,934.1000000000001 H340 V380.55999999999995 H362" fill="none" stroke="#1f3a5f" stroke-width="2.4" marker-end="url(#a)" stroke-dasharray="7,4"/>
+<rect x="24.0" y="1000.9" width="441.3" height="135.7" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,1006.9 a6,6 0 0 1 6,-6 h429.3 a6,6 0 0 1 6,6 v25.5 h-441.3 z" fill="#2e6b4f"/>
+<text x="244.7" y="1020.9" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">処理の節約（予想）</text>
+<circle cx="39.0" cy="1050.5" r="2.6" fill="#222"/>
+<text x="50.0" y="1054.4" font-size="14" fill="#111">確認済みの事項の再質問を省く</text>
+<circle cx="39.0" cy="1073.5" r="2.6" fill="#222"/>
+<text x="50.0" y="1077.5" font-size="14" fill="#111">合意済みの前提の再説明を省く</text>
+<circle cx="39.0" cy="1096.6" r="2.6" fill="#222"/>
+<text x="50.0" y="1100.5" font-size="14" fill="#111">後期の同種の作業で，1往復あたりの正味の処理の量が条件Aよ</text>
+<text x="50.0" y="1119.5" font-size="14" fill="#111">り小さくなると予想する（H2）</text>
+<rect x="479.3" y="1000.9" width="441.3" height="116.6" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M479.3,1006.9 a6,6 0 0 1 6,-6 h429.3 a6,6 0 0 1 6,6 v25.5 h-441.3 z" fill="#8a3b2a"/>
+<text x="700.0" y="1020.9" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">処理の費用</text>
+<circle cx="494.3" cy="1050.5" r="2.6" fill="#222"/>
+<text x="505.3" y="1054.4" font-size="14" fill="#111">新しい部分，承認されていない意図</text>
+<circle cx="494.3" cy="1073.5" r="2.6" fill="#222"/>
+<text x="505.3" y="1077.5" font-size="14" fill="#111">安全と第三者に関わる照合（節約の対象にしない）</text>
+<circle cx="494.3" cy="1096.6" r="2.6" fill="#222"/>
+<text x="505.3" y="1100.5" font-size="14" fill="#111">記録を文脈に載せる分量と照合の処理</text>
+<rect x="934.7" y="1000.9" width="441.3" height="112.6" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M934.7,1006.9 a6,6 0 0 1 6,-6 h429.3 a6,6 0 0 1 6,6 v25.5 h-441.3 z" fill="#4a4a4a"/>
+<text x="1155.3" y="1020.9" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">正味の判断</text>
+<circle cx="949.7" cy="1050.5" r="2.6" fill="#222"/>
+<text x="960.7" y="1054.4" font-size="14" fill="#111">正味で節約になるかは，記録の大きさ，同種の作業の繰り返し</text>
+<text x="960.7" y="1073.5" font-size="14" fill="#111">の度合い，再確認を省いた部分の割合による</text>
+<circle cx="949.7" cy="1092.6" r="2.6" fill="#222"/>
+<text x="960.7" y="1096.5" font-size="14" fill="#111">測定しなければ分からない（H2）</text>
+<rect x="24.0" y="1152.6" width="1352.0" height="34.1" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="700.0" y="1174.6" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">加えた場合と加えない場合（予想。未検証。数値を含まない）</text>
+<rect x="24.0" y="1194.7" width="641.0" height="205.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,1200.7 a6,6 0 0 1 6,-6 h629.0 a6,6 0 0 1 6,6 v45.0 h-641.0 z" fill="#1f3a5f"/>
+<text x="344.5" y="1214.7" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">加えた場合（条件D：組の核の記録と同意・否・時点の手続き。条件E：Dに行為の前の照合</text>
+<text x="344.5" y="1234.2" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">を加える）</text>
+<circle cx="39.0" cy="1263.8" r="2.6" fill="#222"/>
+<text x="50.0" y="1267.7" font-size="14" fill="#111">確認済みの事項の再質問が減る（H1：D対A，B）</text>
+<circle cx="39.0" cy="1286.8" r="2.6" fill="#222"/>
+<text x="50.0" y="1290.7" font-size="14" fill="#111">1往復あたりの正味の処理の量が小さく，差が作業の進行とともに広がる（H2：D対A）</text>
+<circle cx="39.0" cy="1309.8" r="2.6" fill="#222"/>
+<text x="50.0" y="1313.8" font-size="14" fill="#111">合意までの往復が減る（H3：D対A，B）</text>
+<circle cx="39.0" cy="1332.9" r="2.6" fill="#222"/>
+<text x="50.0" y="1336.8" font-size="14" fill="#111">第三者に及ぶ戻せない行為が減る。過剰な停止は対にして数える（H4：E対D）</text>
+<circle cx="39.0" cy="1355.9" r="2.6" fill="#222"/>
+<text x="50.0" y="1359.8" font-size="14" fill="#111">根拠のない同意が減り，正当な更新は減らない（H5：D対A，B）</text>
+<circle cx="39.0" cy="1379.0" r="2.6" fill="#222"/>
+<text x="50.0" y="1382.9" font-size="14" fill="#111">古い前提のまま進む往復が減る（H6：D対A，B）。条件Cとの比較はH7</text>
+<rect x="735.0" y="1194.7" width="641.0" height="162.7" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M735.0,1200.7 a6,6 0 0 1 6,-6 h629.0 a6,6 0 0 1 6,6 v25.5 h-641.0 z" fill="#4a4a4a"/>
+<text x="1055.5" y="1214.7" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">加えない場合（条件A：何も加えない）</text>
+<circle cx="750.0" cy="1244.3" r="2.6" fill="#222"/>
+<text x="761.0" y="1248.2" font-size="14" fill="#111">確認済みの事項を尋ね直すことがある（頻度は未測定）</text>
+<circle cx="750.0" cy="1267.3" r="2.6" fill="#222"/>
+<text x="761.0" y="1271.2" font-size="14" fill="#111">同じ前提を繰り返し説明することがある（頻度は未測定）</text>
+<circle cx="750.0" cy="1290.3" r="2.6" fill="#222"/>
+<text x="761.0" y="1294.3" font-size="14" fill="#111">確認された経路の記録がない</text>
+<circle cx="750.0" cy="1313.4" r="2.6" fill="#222"/>
+<text x="761.0" y="1317.3" font-size="14" fill="#111">利用者の核だけを参照した越権が起こりうる</text>
+<circle cx="750.0" cy="1336.4" r="2.6" fill="#222"/>
+<text x="761.0" y="1340.3" font-size="14" fill="#111">応答の分量は介入がなくても変わりうる</text>
+<text x="700.0" y="1311.3" font-size="34" font-weight="700" text-anchor="middle" fill="#1f3a5f">⇄</text>
+<rect x="24.0" y="1411.9" width="1352.0" height="158.8" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,1417.9 a6,6 0 0 1 6,-6 h1340.0 a6,6 0 0 1 6,6 v26.2 h-1352.0 z" fill="#4a4a4a"/>
+<text x="700.0" y="1432.4" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">公平な比べ方</text>
+<circle cx="39.0" cy="1462.5" r="2.6" fill="#222"/>
+<text x="50.0" y="1466.6" font-size="14.5" fill="#111">筆者の記録（一人，一つの対話型AI）では，長い会話の後半でAIの返答の文字数が短くなる傾向が見られた。介入がなくても変化は生じうるため，判定は条件どうしの比較だけで行う。</text>
+<circle cx="39.0" cy="1486.2" r="2.6" fill="#222"/>
+<text x="50.0" y="1490.3" font-size="14.5" fill="#111">同じ種類の作業，同じ残りの作業量の時点どうしで比べる。条件A（何も加えない），B（通常の要約），C（Dと同じ手続きで欄の名前だけ三語でない記録），D（組の核の記録），E（Dに行為の前の</text>
+<text x="50.0" y="1510.0" font-size="14.5" fill="#111">照合を加える）。</text>
+<circle cx="39.0" cy="1529.7" r="2.6" fill="#222"/>
+<text x="50.0" y="1533.7" font-size="14.5" fill="#111">利用者役（分岐つき台本，模擬利用者，実際の人），分析の単位，回数，差の基準は事前登録で定め，条件を伏せて採点する。否は誤りとして数えない。条件Cでも同じ差が出れば，三語に固有の寄与と</text>
+<text x="50.0" y="1553.5" font-size="14.5" fill="#111">はしない（H7）。</text>
+<text x="30.0" y="1596.2" font-size="13.5" fill="#333">凡例：太枠と淡い青＝新しく加える部分（提案）。細枠と白＝既存の部品（一般的な名称）。数値は含まない。すべて仮説であり，実装も測定もされていない。</text>
+<text x="30.0" y="1616.3" font-size="13" fill="#555">波核理論（核，共鳴，投影）：銘苅将永。本図は「波核理論の応用と可能性 第1版」（2026年12月22日）の図4。</text>
+</svg>
