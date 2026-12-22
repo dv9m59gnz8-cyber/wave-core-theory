@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順</title>
+<meta name="citation_title" content="波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順">
+<meta name="citation_author" content="Mekaru, Masatsune">
+<meta name="citation_author_orcid" content="0009-0005-9732-0813">
+<meta name="citation_publication_date" content="2026/12/22">
+<meta name="citation_online_date" content="2026/12/22">
+<meta name="citation_language" content="ja">
+<meta name="citation_pdf_url" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-organizations-v1.ja.pdf">
+<meta name="citation_abstract_html_url" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-organizations-v1.ja.html">
+<meta name="citation_keywords" content="波核理論，核，共鳴，投影，対話型AI">
+<meta name="DC.title" content="波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順">
+<meta name="DC.creator" content="Mekaru, Masatsune">
+<meta name="DC.date" content="2026-12-22">
+<meta name="DC.language" content="ja">
+<meta name="DC.rights" content="CC BY 4.0">
+<meta name="DC.relation" content="https://doi.org/10.5281/zenodo.25514334">
+<meta name="description" content="本稿は，波核理論（Wave-Core Theory）について公開済みの文書（『概要』『定義』『応用と可能性』『NBIES』『一般向けの解説』『事前登録』）に示された設計仮説を，企業や組織の業務にどのように掛け合わせうるかを，業務の場ごとに示す。扱う設計要素は，確認の時点と強さをもつ「時点つきの核」，確認が有効なあいだだけ核を固定として扱う「いまだけ固定」，新しい入力と核とのずれを大きさと繰り返しに応じて分ける「ずれの三段の振り分け」，中程度のずれを問いとして残す「問いの帳」，記録を消さずに状態だけを移す「非破壊の更新」の五つである。業務の場として，顧客対応の対話型AI，社内の知識の管理，製品開">
+<link rel="alternate" hreflang="en" href="wave-core-organizations-v1.en.html">
+<link rel="canonical" href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-organizations-v1.ja.html">
+<style>body{margin:0;font-family:"Noto Serif","Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;color:#111;background:#fff;line-height:1.75}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{border-bottom:1px solid #1f3a5f;padding-bottom:14px;margin-bottom:8px}
+h1{font-size:1.9rem;margin:.2em 0 .1em;color:#1f3a5f}
+.sub{font-size:1.05rem;margin:0 0 .6em}
+h2{font-family:"Noto Sans","Noto Sans CJK JP","Hiragino Sans",Arial,sans-serif;font-size:1.15rem;color:#1f3a5f;margin:2em 0 .5em;border-left:4px solid #1f3a5f;padding-left:10px}
+.status{background:#eef3f9;border:1px solid #c9d6e6;padding:10px 14px;font-size:.95rem}
+.lang{float:right;font-family:sans-serif;font-size:.9rem}
+.def{font-weight:700;margin:.3em 0 .3em 1em}
+.note{font-size:.9rem;color:#333}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border-top:1px solid #999;border-bottom:1px solid #999;padding:6px 8px;vertical-align:top;text-align:left}
+th{font-family:sans-serif}
+figure{margin:1.2em 0}
+figure img{width:100%;height:auto;border:1px solid #ddd}
+figcaption{font-family:sans-serif;font-size:.9rem;color:#333;margin-top:.3em}
+a{color:#1f3a5f}
+footer{margin-top:3em;border-top:1px solid #ccc;padding-top:10px;font-size:.9rem}
+code{font-size:.9em}</style>
+</head>
+<body>
+<main>
+<header>
+<a class="lang" href="wave-core-organizations-v1.en.html">English</a>
+<h1 style="font-size:1.5rem">波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順</h1>
+<p class="note">銘苅 将永（Mekaru Masatsune），独立研究者（大学・研究機関には所属していない）. ORCID iD <a href="https://orcid.org/0009-0005-9732-0813">0009-0005-9732-0813</a></p>
+<p class="note">第1.1版，2026-12-22。査読は受けていない。日本語版を正本とする。</p>
+</header>
+<p class="status">設計の仮説はいずれも未実装かつ未検証であり，著者は実験を行っていない。</p>
+<p><a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-organizations-v1.ja.pdf"><strong>PDF（日本語，20頁）</strong></a> ／ <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-organizations-v1.en.pdf">英語版のPDF（24頁）</a></p>
+<h2>要旨</h2><p>本稿は，波核理論（Wave-Core Theory）について公開済みの文書（『概要』『定義』『応用と可能性』『NBIES』『一般向けの解説』『事前登録』）に示された設計仮説を，企業や組織の業務にどのように掛け合わせうるかを，業務の場ごとに示す。扱う設計要素は，確認の時点と強さをもつ「時点つきの核」，確認が有効なあいだだけ核を固定として扱う「いまだけ固定」，新しい入力と核とのずれを大きさと繰り返しに応じて分ける「ずれの三段の振り分け」，中程度のずれを問いとして残す「問いの帳」，記録を消さずに状態だけを移す「非破壊の更新」の五つである。業務の場として，顧客対応の対話型AI，社内の知識の管理，製品開発と新規事業，対話型AIの運用費，AIの統治，人材と組織，教育や研修を提供する事業の七つを取り上げ，場ごとに，現状の課題，設計要素の用い方とデータの形，仮説が支持された場合に見込まれる効果，測る指標，限界と危険を述べる。あわせて，小さな試行から始める導入の順序，事前登録との関係，社内の倫理と法令の確認，および個人情報，同意，監視への転用，価値の押しつけ，指標の操作，責任の所在という共通の危険とその手当てを示す。本稿の設計と仮説は，いずれも未実装かつ未検証であり，効果の大きさを推定するものではない。本稿の強みと限界</p><p>• 公開済みの設計仮説を，業務の場ごとに，データの形，手順の骨子，測る指標の水準まで具体化し，関係する仮説と予想の番号を付す。</p><p>• 効果の見込みと同じ重さで，限界と危険，およびそれらへの手当てを場ごとに示す。</p><p>• 限界：本稿の設計と仮説は，いずれも未実装かつ未検証である。波核理論の効果を調べる実験は一度も行っていない。</p><p>• 限界：業務の場と仮説との対応づけの多くは本稿で新たに行ったものであり，もとの文書の仮説そのものより一段推測を含む。</p><p>• 限界：著者は特定の企業や組織と協力しておらず，実際の業務の資料に基づいていない。業種は一般名でのみ記す。</p>
+<p class="note"><strong>キーワード:</strong> 波核理論，核，共鳴，投影，対話型AI</p>
+<h2>保管と引用</h2>
+<p>この文書を含むすべての版の保管先（Zenodo）：<a href="https://doi.org/10.5281/zenodo.25514334">10.5281/zenodo.25514334</a>. 引用の仕方は README の8節にある。 CC BY 4.0.</p>
+<p><a href="../index.ja.html">サイトの最初のページ</a> ／ <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">検証と提案の課題（GitHub の課題票）</a> ／ <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">GitHub</a></p>
+</main>
+</body>
+</html>

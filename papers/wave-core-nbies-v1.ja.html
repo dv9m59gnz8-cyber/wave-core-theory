@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯</title>
+<meta name="citation_title" content="NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯">
+<meta name="citation_author" content="Mekaru, Masatsune">
+<meta name="citation_author_orcid" content="0009-0005-9732-0813">
+<meta name="citation_publication_date" content="2026/12/22">
+<meta name="citation_online_date" content="2026/12/22">
+<meta name="citation_language" content="ja">
+<meta name="citation_pdf_url" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.ja.pdf">
+<meta name="citation_abstract_html_url" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-nbies-v1.ja.html">
+<meta name="citation_keywords" content="波核理論，NBIES，連続学習，破局的忘却，直交射影，時点つきの核，対話型AI，市民参加型の研究，設計仮説">
+<meta name="DC.title" content="NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯">
+<meta name="DC.creator" content="Mekaru, Masatsune">
+<meta name="DC.date" content="2026-12-22">
+<meta name="DC.language" content="ja">
+<meta name="DC.rights" content="CC BY 4.0">
+<meta name="DC.relation" content="https://doi.org/10.5281/zenodo.25514334">
+<meta name="description" content="本稿は，専門家でない者の問いを対話型AIと波核理論の枠組みとによって掛け合わせると，専門家が検討しうる設計仮説が生じうる，という進め方の一事例として，NBIES（非破壊的内部実行構造）の成立の経緯と内容を記録する。原形は，2026年11月に公開の対話の中で対話型AIが示した構造であり，凍結した核を保ちつつ，核と直交する方向への勾配の射影によって周辺だけを更新する。本稿は原形の数式と数値例をすべて計算し直し，複数の誤りを特定した。著者による核の固定を現在時点に限る修正を受けて，本稿は，核に確認の時点と強さをもたせ，強さの減衰に応じて保護を弱める軟らかい射影，ずれの三段の振り分け，ずれを保持する問">
+<link rel="alternate" hreflang="en" href="wave-core-nbies-v1.en.html">
+<link rel="canonical" href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-nbies-v1.ja.html">
+<style>body{margin:0;font-family:"Noto Serif","Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;color:#111;background:#fff;line-height:1.75}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{border-bottom:1px solid #1f3a5f;padding-bottom:14px;margin-bottom:8px}
+h1{font-size:1.9rem;margin:.2em 0 .1em;color:#1f3a5f}
+.sub{font-size:1.05rem;margin:0 0 .6em}
+h2{font-family:"Noto Sans","Noto Sans CJK JP","Hiragino Sans",Arial,sans-serif;font-size:1.15rem;color:#1f3a5f;margin:2em 0 .5em;border-left:4px solid #1f3a5f;padding-left:10px}
+.status{background:#eef3f9;border:1px solid #c9d6e6;padding:10px 14px;font-size:.95rem}
+.lang{float:right;font-family:sans-serif;font-size:.9rem}
+.def{font-weight:700;margin:.3em 0 .3em 1em}
+.note{font-size:.9rem;color:#333}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border-top:1px solid #999;border-bottom:1px solid #999;padding:6px 8px;vertical-align:top;text-align:left}
+th{font-family:sans-serif}
+figure{margin:1.2em 0}
+figure img{width:100%;height:auto;border:1px solid #ddd}
+figcaption{font-family:sans-serif;font-size:.9rem;color:#333;margin-top:.3em}
+a{color:#1f3a5f}
+footer{margin-top:3em;border-top:1px solid #ccc;padding-top:10px;font-size:.9rem}
+code{font-size:.9em}</style>
+</head>
+<body>
+<main>
+<header>
+<a class="lang" href="wave-core-nbies-v1.en.html">English</a>
+<h1 style="font-size:1.5rem">NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯</h1>
+<p class="note">銘苅 将永（Mekaru Masatsune），独立研究者（大学・研究機関には所属していない）. ORCID iD <a href="https://orcid.org/0009-0005-9732-0813">0009-0005-9732-0813</a></p>
+<p class="note">第1.1版，2026-12-22。査読は受けていない。日本語版を正本とする。</p>
+</header>
+<p class="status">設計の仮説はいずれも未実装かつ未検証であり，著者は実験を行っていない。</p>
+<p><a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.ja.pdf"><strong>PDF（日本語，71頁）</strong></a> ／ <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.en.pdf">英語版のPDF（92頁）</a></p>
+<h2>要旨</h2><p>本稿は，専門家でない者の問いを対話型AIと波核理論の枠組みとによって掛け合わせると，専門家が検討しうる設計仮説が生じうる，という進め方の一事例として，NBIES（非破壊的内部実行構造）の成立の経緯と内容を記録する。原形は，2026年11月に公開の対話の中で対話型AIが示した構造であり，凍結した核を保ちつつ，核と直交する方向への勾配の射影によって周辺だけを更新する。本稿は原形の数式と数値例をすべて計算し直し，複数の誤りを特定した。著者による核の固定を現在時点に限る修正を受けて，本稿は，核に確認の時点と強さをもたせ，強さの減衰に応じて保護を弱める軟らかい射影，ずれの三段の振り分け，ずれを保持する問いの帳，および対話型AIの逸脱と利用者の変化の区別からなる改良版を提案する。中心仮説は二つである。第一は，確認が有効な間は核を固定として扱い，変化の兆候のある部分だけを再確認すれば，費用が，核をいつも固定する方式（方式F）と毎回確認する方式（方式R）の双方より小さくなりうる，というものである。第二は，ずれを問いとして保持すれば，新しい可能性の候補と，利用者が実際に求める事柄への応答とが得やすくなりうる，というものである。あわせて，低ランクの適応と計算の再利用への実装の骨子，ならびに価値の軸，教育，選択の幅への応用を示す。いずれも未実装かつ未検証であり，反証の条件と実験の設計を付す。</p>
+<p class="note"><strong>キーワード:</strong> 波核理論，NBIES，連続学習，破局的忘却，直交射影，時点つきの核，対話型AI，市民参加型の研究，設計仮説</p>
+<h2>保管と引用</h2>
+<p>この文書を含むすべての版の保管先（Zenodo）：<a href="https://doi.org/10.5281/zenodo.25514334">10.5281/zenodo.25514334</a>. 引用の仕方は README の8節にある。 CC BY 4.0.</p>
+<p><a href="../index.ja.html">サイトの最初のページ</a> ／ <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">検証と提案の課題（GitHub の課題票）</a> ／ <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">GitHub</a></p>
+</main>
+</body>
+</html>
