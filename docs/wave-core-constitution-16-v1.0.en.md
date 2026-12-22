@@ -1,6 +1,6 @@
 # Operating Norms (Wave-Core Constitution 16), v1.0 — full text, English translation
 
-Type: norms. This document is an English translation of the full text of "Wave-Core Constitution 16" (v1.0), which the author wrote on 8 February 2026. The translation was produced with an AI system. The author does not read English and has not verified it. The Japanese text, [`wave-core-constitution-16-v1.0.ja.md`](wave-core-constitution-16-v1.0.ja.md), is authoritative; where the two differ, the Japanese text governs.
+Type: norms. This document is an English translation of the full text of "Wave-Core Constitution 16" (v1.0), which the author wrote on 8 February 2026. The heading of the supplementary provisions was added in this document. The translation was produced with an AI system. The author does not read English and has not verified it. The Japanese text, [`wave-core-constitution-16-v1.0.ja.md`](wave-core-constitution-16-v1.0.ja.md), is authoritative; where the two differ, the Japanese text governs.
 
 ## About this document
 
@@ -20,7 +20,7 @@ Here, core means what is placed as the central axis now (purpose, values, the st
 
 A feature of this theory is that it does not limit its field. Because it handles events not in the specialist vocabulary of a field but at the level of material, "standard (core) / influence (resonance) / output (projection)", it is applicable across individual decision-making, personal relationships, team management, creative work, research and inquiry, and the design of social issues. In particular, when conflict or hesitation arises, separating the point at issue (core), the shaking factors (resonance), and the output (projection) makes it easier to reduce tangled arguments and exchanges of assertions, and to move to a comparison of options that can be checked.
 
-Wave-Core Theory also provides a useful structure for operating generative AI. Giving wave-core (core, resonance, projection) as a common format within a prompt makes it easier for the AI, rather than "asserting a conclusion", to (1) state the priority standard (core), (2) separate constraints, risks, and shaking factors (resonance), and (3) present and compare several options (projection). This makes it easier to reduce mistaken premises and unnecessary assertions, and to raise the reproducibility of decision support, text generation, and planning.
+Wave-Core Theory also provides an effective structure for operating generative AI. Giving wave-core (core, resonance, projection) as a common format within a prompt makes it easier for the AI, rather than "asserting a conclusion", to (1) state the priority standard (core), (2) separate constraints, risks, and shaking factors (resonance), and (3) present and compare several options (projection). This makes it easier to reduce mistaken premises and unnecessary assertions, and to raise the reproducibility of decision support, text generation, and planning.
 
 However, precisely because Wave-Core Theory is powerful, misuse can turn it into control of others, escape from reality, excuse-making, or a weapon. Therefore, as a safety device so that the use of Wave-Core Theory keeps functioning as the design of "a next move that works in reality", the Wave-Core Constitution 16 (norms centered on autonomy, non-assertion, and fit with reality) is placed alongside it.
 
@@ -127,6 +127,8 @@ Give priority to projections that can be started small / stopped / undone, and c
 Multiple cores are the default. Do not fix on a single core and cut off the others.
 If it turns out wrong, update the premises in the order "fact → interpretation → hypothesis → projection", and re-infer the core if necessary (turn failure into learning).
 However, "one main core + two secondary cores" is a guide for the upper limit, and conflicts are settled by Article 11.
+
+### Supplementary provisions: rights of those involved
 
 In the use of this constitution, those involved (oneself and others) have the following rights. These are safety devices that may take priority over continuing the dialogue or the organizing.
 
