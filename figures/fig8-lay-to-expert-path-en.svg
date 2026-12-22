@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1485" width="1400" height="1485" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="1485" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="40.0" font-size="22" font-weight="700" text-anchor="middle" fill="#111">Figure 8. A path by which a non-expert's question reaches the entry point of expert testing: four actors, six stages,</text>
+<text x="700.0" y="68.6" font-size="22" font-weight="700" text-anchor="middle" fill="#111">five gates (proposed procedure)</text>
+<text x="30.0" y="101.2" font-size="16" font-weight="700" fill="#222">The actors, and what each brings and does not take on</text>
+<rect x="24.0" y="113.3" width="327.5" height="165.7" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,119.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="187.8" y="133.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Questioner (non-expert)</text>
+<circle cx="39.0" cy="162.5" r="2.6" fill="#222"/>
+<text x="50.0" y="166.3" font-size="13.5" fill="#111">Brings: friction in the setting of use,</text>
+<text x="50.0" y="184.6" font-size="13.5" fill="#111">questions not bound by a field's</text>
+<text x="50.0" y="203.0" font-size="13.5" fill="#111">assumptions, a sense that an output is</text>
+<text x="50.0" y="221.4" font-size="13.5" fill="#111">wrong</text>
+<circle cx="39.0" cy="239.9" r="2.6" fill="#222"/>
+<text x="50.0" y="243.7" font-size="13.5" fill="#111">Does not take on: judging technical</text>
+<text x="50.0" y="262.1" font-size="13.5" fill="#111">correctness</text>
+<rect x="365.5" y="113.3" width="327.5" height="128.9" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M365.5,119.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="529.2" y="133.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Conversational AI</text>
+<circle cx="380.5" cy="162.5" r="2.6" fill="#222"/>
+<text x="391.5" y="166.3" font-size="13.5" fill="#111">Brings: mapping onto existing techniques</text>
+<text x="391.5" y="184.6" font-size="13.5" fill="#111">and terms, formulas, pseudocode</text>
+<circle cx="380.5" cy="203.2" r="2.6" fill="#222"/>
+<text x="391.5" y="207.0" font-size="13.5" fill="#111">Does not take on: guaranteeing that</text>
+<text x="391.5" y="225.4" font-size="13.5" fill="#111">references and provenance are true</text>
+<rect x="707.0" y="113.3" width="327.5" height="148.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M707.0,119.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v45.0 h-327.5 z" fill="#4a4a4a"/>
+<text x="870.8" y="133.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Shared terms (core, resonance,</text>
+<text x="870.8" y="152.8" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">projection)</text>
+<circle cx="722.0" cy="182.0" r="2.6" fill="#222"/>
+<text x="733.0" y="185.8" font-size="13.5" fill="#111">Brings: three questions: what is the central</text>
+<text x="733.0" y="204.1" font-size="13.5" fill="#111">axis, what acts on what, what comes out</text>
+<circle cx="722.0" cy="222.7" r="2.6" fill="#222"/>
+<text x="733.0" y="226.5" font-size="13.5" fill="#111">Does not take on: correctness within each</text>
+<text x="733.0" y="244.9" font-size="13.5" fill="#111">field</text>
+<rect x="1048.5" y="113.3" width="327.5" height="128.9" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1048.5,119.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="1212.2" y="133.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Expert</text>
+<circle cx="1063.5" cy="162.5" r="2.6" fill="#222"/>
+<text x="1074.5" y="166.3" font-size="13.5" fill="#111">Brings: checking the mapping, testing,</text>
+<text x="1074.5" y="184.6" font-size="13.5" fill="#111">better designs</text>
+<circle cx="1063.5" cy="203.2" r="2.6" fill="#222"/>
+<text x="1074.5" y="207.0" font-size="13.5" fill="#111">Does not take on: raising the question and</text>
+<text x="1074.5" y="225.4" font-size="13.5" fill="#111">shaping it first</text>
+<rect x="200.0" y="300.9" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,306.9 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="321.4" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S1  Raising the question (actor: questioner)</text>
+<circle cx="215.0" cy="351.2" r="2.6" fill="#222"/>
+<text x="226.0" y="355.1" font-size="14" fill="#111">Write a friction or unease that arose in the setting of use as one question</text>
+<circle cx="215.0" cy="374.2" r="2.6" fill="#222"/>
+<text x="226.0" y="378.1" font-size="14" fill="#111">Output: the question in the questioner's own words, and the situation in which it arose</text>
+<line x1="700.0" y1="395.2" x2="700.0" y2="411.2" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="413.2" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="433.7" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G1  Is the question tied to a concrete situation?</text>
+<line x1="700.0" y1="448.9" x2="700.0" y2="464.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="466.9" width="1000.0" height="113.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,472.9 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="487.4" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S2  Description by the three terms (questioner, conversational AI)</text>
+<circle cx="215.0" cy="517.1" r="2.6" fill="#222"/>
+<text x="226.0" y="521.0" font-size="14" fill="#111">Write what is held as the central axis (core), what acts on what so that change arises (resonance), and what comes out and can be</text>
+<text x="226.0" y="540.1" font-size="14" fill="#111">observed (projection)</text>
+<circle cx="215.0" cy="559.2" r="2.6" fill="#222"/>
+<text x="226.0" y="563.1" font-size="14" fill="#111">Output: a description containing at least one observable quantity</text>
+<line x1="700.0" y1="580.2" x2="700.0" y2="596.2" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="598.2" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="618.7" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G2  Does it contain at least one observable (projection)?</text>
+<line x1="700.0" y1="633.9" x2="700.0" y2="649.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="651.9" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,657.9 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="672.4" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S3  Mapping (conversational AI)</text>
+<circle cx="215.0" cy="702.1" r="2.6" fill="#222"/>
+<text x="226.0" y="706.0" font-size="14" fill="#111">Map the description onto the existing techniques and terms of the target field. Do not coin new names</text>
+<circle cx="215.0" cy="725.2" r="2.6" fill="#222"/>
+<text x="226.0" y="729.1" font-size="14" fill="#111">Output: a mapping table (element, existing technique, its source)</text>
+<line x1="700.0" y1="746.1" x2="700.0" y2="762.1" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="764.1" width="840.0" height="55.4" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="784.6" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G3  Has the source of each mapped element been confirmed in external sources, and have unconfirmable</text>
+<text x="700.0" y="804.3" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">ones been removed?</text>
+<line x1="700.0" y1="819.6" x2="700.0" y2="835.6" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="837.6" width="1000.0" height="113.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,843.6 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="858.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S4  Checking and correcting (questioner, checker)</text>
+<circle cx="215.0" cy="887.8" r="2.6" fill="#222"/>
+<text x="226.0" y="891.7" font-size="14" fill="#111">Confirm references in external sources, recompute every number, date the first appearance of names from primary records, remove</text>
+<text x="226.0" y="910.7" font-size="14" fill="#111">overgeneralisation</text>
+<circle cx="215.0" cy="929.9" r="2.6" fill="#222"/>
+<text x="226.0" y="933.8" font-size="14" fill="#111">Output: a list of errors and a corrected version</text>
+<line x1="700.0" y1="950.8" x2="700.0" y2="966.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="968.8" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="989.3" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G4  Is every remaining claim either confirmed or explicitly marked as a hypothesis?</text>
+<line x1="700.0" y1="1004.5" x2="700.0" y2="1020.5" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="1022.5" width="1000.0" height="113.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,1028.5 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="1043.0" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S5  Formulation (checker)</text>
+<circle cx="215.0" cy="1072.8" r="2.6" fill="#222"/>
+<text x="226.0" y="1076.7" font-size="14" fill="#111">Write the proposal as predictions, refutation conditions, comparators, and items to measure. Attach a reference implementation if</text>
+<text x="226.0" y="1095.7" font-size="14" fill="#111">needed</text>
+<circle cx="215.0" cy="1114.9" r="2.6" fill="#222"/>
+<text x="226.0" y="1118.8" font-size="14" fill="#111">Output: hypotheses in a testable form</text>
+<line x1="700.0" y1="1135.8" x2="700.0" y2="1151.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="1153.8" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="1174.3" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G5  Is there a one-page summary, and are the claims an expert must check enumerated?</text>
+<line x1="700.0" y1="1189.5" x2="700.0" y2="1205.5" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="1207.5" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,1213.5 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="1228.0" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S6  Handing over (questioner)</text>
+<circle cx="215.0" cy="1257.8" r="2.6" fill="#222"/>
+<text x="226.0" y="1261.7" font-size="14" fill="#111">Place it in a public venue (repository, preregistration) and pass it along a route that reaches experts</text>
+<circle cx="215.0" cy="1280.8" r="2.6" fill="#222"/>
+<text x="226.0" y="1284.7" font-size="14" fill="#111">Output: a record of the hand-over (date, recipient, who did what)</text>
+<line x1="700.0" y1="1301.8" x2="700.0" y2="1325.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="260.0" y="1327.8" width="880.0" height="41.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="700.0" y="1351.3" font-size="15.5" font-weight="700" text-anchor="middle" fill="#111">Expert testing: checking the mapping, testing the predictions, proposing better designs</text>
+<path d="M1140.0,1348.3 H1240.0 V322.9 H1206.0" fill="none" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="7,5"/>
+<text x="700.0" y="1394.8" font-size="14" text-anchor="middle" fill="#1f3a5f">The expert's response returns to S1 as a new question (the path is not one-way)</text>
+<text x="30.0" y="1425.7" font-size="13.5" fill="#333">Legend: thick border, pale blue = procedure proposed in this paper; dotted = gates between stages (if not met, return to the previous stage); thin border = existing actors. The checker role can be</text>
+<text x="30.0" y="1444.3" font-size="13.5" fill="#333">taken by the questioner or by a conversational AI acting on the questioner's instructions. The effectiveness of the path has not been tested.</text>
+<text x="30.0" y="1464.4" font-size="13" fill="#555">Wave-Core Theory (core, resonance, projection): Mekaru Masatsune. Figure 8 of "A Path by Which Non-Experts Can Help Experts, version 1" (23 December 2026).</text>
+</svg>

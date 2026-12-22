@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 633" width="1400" height="633" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="633" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="42.0" font-size="24" font-weight="700" text-anchor="middle" fill="#111">図9　寄与が成り立つ条件と，手順の三つの効き所（概念のモデル）</text>
+<rect x="320.0" y="63.2" width="760.0" height="84.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.4"/>
+<text x="700.0" y="119.2" font-size="34" font-weight="700" text-anchor="middle" fill="#1f3a5f">q（1 − φ）B　＞　a ＋ b·u</text>
+<text x="700.0" y="169.7" font-size="14.5" text-anchor="middle" fill="#111">専門家の側から見た，受け渡された一つの案の期待の正味の値が正である条件（3.3節，式(1)）</text>
+<text x="30.0" y="201.7" font-size="14.5" fill="#111">q：問いが，検討に値する問題を指している確率</text>
+<text x="30.0" y="225.7" font-size="14.5" fill="#111">φ：検出されずに残った作り話や誤りが，検討の結論を損なう確率</text>
+<text x="30.0" y="249.7" font-size="14.5" fill="#111">B：有用であった場合に専門家の側に生じる便益</text>
+<text x="716.0" y="201.7" font-size="14.5" fill="#111">a：受け渡された案を読む費用</text>
+<text x="716.0" y="225.7" font-size="14.5" fill="#111">u：専門家が自ら確認しなければならない未確認の主張の数</text>
+<text x="716.0" y="249.7" font-size="14.5" fill="#111">b：未確認の主張一つあたりの確認の費用</text>
+<line x1="244.0" y1="307.2" x2="244.0" y2="279.2" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="24.0" y="309.2" width="440.0" height="117.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M24.0,315.2 a6,6 0 0 1 6,-6 h428.0 a6,6 0 0 1 6,6 v26.2 h-440.0 z" fill="#1f3a5f"/>
+<text x="244.0" y="329.7" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">問いの所在：q を上げる（S1，S2）</text>
+<circle cx="39.0" cy="359.5" r="2.6" fill="#222"/>
+<text x="50.0" y="363.4" font-size="14" fill="#111">摩擦は利用の場にある（先導的な利用者）</text>
+<circle cx="39.0" cy="382.5" r="2.6" fill="#222"/>
+<text x="50.0" y="386.4" font-size="14" fill="#111">分野の前提の外にある見落とし（周辺性）</text>
+<circle cx="39.0" cy="405.6" r="2.6" fill="#222"/>
+<text x="50.0" y="409.5" font-size="14" fill="#111">三語によって観察できる量に結びつける</text>
+<line x1="700.0" y1="307.2" x2="700.0" y2="279.2" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="480.0" y="309.2" width="440.0" height="117.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M480.0,315.2 a6,6 0 0 1 6,-6 h428.0 a6,6 0 0 1 6,6 v26.2 h-440.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="329.7" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">作り話の除去：φ と u を下げる（S3，S4）</text>
+<circle cx="495.0" cy="359.5" r="2.6" fill="#222"/>
+<text x="506.0" y="363.4" font-size="14" fill="#111">文献は外部の資料で確認する</text>
+<circle cx="495.0" cy="382.5" r="2.6" fill="#222"/>
+<text x="506.0" y="386.4" font-size="14" fill="#111">数値をすべて計算し直す</text>
+<circle cx="495.0" cy="405.6" r="2.6" fill="#222"/>
+<text x="506.0" y="409.5" font-size="14" fill="#111">名の初出を一次の記録で定める</text>
+<line x1="1156.0" y1="307.2" x2="1156.0" y2="279.2" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="936.0" y="309.2" width="440.0" height="117.3" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M936.0,315.2 a6,6 0 0 1 6,-6 h428.0 a6,6 0 0 1 6,6 v26.2 h-440.0 z" fill="#1f3a5f"/>
+<text x="1156.0" y="329.7" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">受け渡しの形：a と u を下げる（S5，S6）</text>
+<circle cx="951.0" cy="359.5" r="2.6" fill="#222"/>
+<text x="962.0" y="363.4" font-size="14" fill="#111">一頁の要旨を付す</text>
+<circle cx="951.0" cy="382.5" r="2.6" fill="#222"/>
+<text x="962.0" y="386.4" font-size="14" fill="#111">予想と反証の条件を先に書く</text>
+<circle cx="951.0" cy="405.6" r="2.6" fill="#222"/>
+<text x="962.0" y="409.5" font-size="14" fill="#111">確認すべき主張を数え上げる</text>
+<rect x="24.0" y="444.5" width="1352.0" height="120.0" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,450.5 a6,6 0 0 1 6,-6 h1340.0 a6,6 0 0 1 6,6 v26.8 h-1352.0 z" fill="#8a3b2a"/>
+<text x="700.0" y="465.5" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">点検のない写しの危険</text>
+<circle cx="39.0" cy="495.8" r="2.6" fill="#222"/>
+<text x="50.0" y="499.8" font-size="14.5" fill="#111">対話型AIの写しは，体裁を整えると同時に，未確認の主張を増やしうる（u が増える）</text>
+<circle cx="39.0" cy="519.5" r="2.6" fill="#222"/>
+<text x="50.0" y="523.5" font-size="14.5" fill="#111">q が高くても，φ と u が大きければ不等式が成り立たないことがある</text>
+<circle cx="39.0" cy="543.2" r="2.6" fill="#222"/>
+<text x="50.0" y="547.2" font-size="14.5" fill="#111">案の数 N が増えると，専門家の負担の総和 N（a ＋ b·u）が増える</text>
+<text x="30.0" y="592.0" font-size="13.5" fill="#333">凡例：記号の値は測っていない。本図は概念のモデルであり，量の推定ではない。太枠と淡い青＝本稿が提案する手順の効き所，赤＝危険。</text>
+<text x="30.0" y="612.1" font-size="13" fill="#555">波核理論（核，共鳴，投影）：銘苅将永。本図は「非専門家が専門家の助けになる経路 第1版」（2026年12月23日）の図9。</text>
+</svg>

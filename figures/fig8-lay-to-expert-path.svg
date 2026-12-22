@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1327" width="1400" height="1327" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="1327" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="42.0" font-size="24" font-weight="700" text-anchor="middle" fill="#111">図8　非専門家の問いが専門家の検証の入口に届く経路：四つの担い手，六つの段，五つの関門（手順の提案）</text>
+<text x="30.0" y="75.2" font-size="16" font-weight="700" fill="#222">担い手と，それぞれが持ち込むもの・担わないもの</text>
+<rect x="24.0" y="87.3" width="327.5" height="110.6" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M24.0,93.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="187.8" y="107.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">問う者（非専門家）</text>
+<circle cx="39.0" cy="136.5" r="2.6" fill="#222"/>
+<text x="50.0" y="140.3" font-size="13.5" fill="#111">持ち込むもの：利用の場の摩擦，分野の前提に</text>
+<text x="50.0" y="158.6" font-size="13.5" fill="#111">縛られない問い，出力への違和感</text>
+<circle cx="39.0" cy="177.2" r="2.6" fill="#222"/>
+<text x="50.0" y="181.0" font-size="13.5" fill="#111">担わないもの：技術的な正しさの判定</text>
+<rect x="365.5" y="87.3" width="327.5" height="110.6" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M365.5,93.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="529.2" y="107.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">対話型AI</text>
+<circle cx="380.5" cy="136.5" r="2.6" fill="#222"/>
+<text x="391.5" y="140.3" font-size="13.5" fill="#111">持ち込むもの：既存の技術と用語への写し，数</text>
+<text x="391.5" y="158.6" font-size="13.5" fill="#111">式，疑似コード</text>
+<circle cx="380.5" cy="177.2" r="2.6" fill="#222"/>
+<text x="391.5" y="181.0" font-size="13.5" fill="#111">担わないもの：文献と来歴の真偽の保証</text>
+<rect x="707.0" y="87.3" width="327.5" height="110.6" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M707.0,93.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="870.8" y="107.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">共通の語（核，共鳴，投影）</text>
+<circle cx="722.0" cy="136.5" r="2.6" fill="#222"/>
+<text x="733.0" y="140.3" font-size="13.5" fill="#111">持ち込むもの：何が中心軸か，何と何が作用す</text>
+<text x="733.0" y="158.6" font-size="13.5" fill="#111">るか，何が外に出るか，という三つの問い</text>
+<circle cx="722.0" cy="177.2" r="2.6" fill="#222"/>
+<text x="733.0" y="181.0" font-size="13.5" fill="#111">担わないもの：分野ごとの正しさ</text>
+<rect x="1048.5" y="87.3" width="327.5" height="110.6" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1048.5,93.3 a6,6 0 0 1 6,-6 h315.5 a6,6 0 0 1 6,6 v25.5 h-327.5 z" fill="#4a4a4a"/>
+<text x="1212.2" y="107.3" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">専門家</text>
+<circle cx="1063.5" cy="136.5" r="2.6" fill="#222"/>
+<text x="1074.5" y="140.3" font-size="13.5" fill="#111">持ち込むもの：対応づけの点検，検証，よりよ</text>
+<text x="1074.5" y="158.6" font-size="13.5" fill="#111">い設計</text>
+<circle cx="1063.5" cy="177.2" r="2.6" fill="#222"/>
+<text x="1074.5" y="181.0" font-size="13.5" fill="#111">担わないもの：問いの発生と最初の整形</text>
+<rect x="200.0" y="219.9" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,225.9 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="240.4" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S1　問いの発生（担い手：問う者）</text>
+<circle cx="215.0" cy="270.1" r="2.6" fill="#222"/>
+<text x="226.0" y="274.0" font-size="14" fill="#111">利用の場で生じた摩擦や違和感を，一つの問いとして書く</text>
+<circle cx="215.0" cy="293.1" r="2.6" fill="#222"/>
+<text x="226.0" y="297.1" font-size="14" fill="#111">出すもの：問う者の言葉のままの問いと，それが生じた場面</text>
+<line x1="700.0" y1="314.1" x2="700.0" y2="330.1" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="332.1" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="352.6" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G1　問いは具体の場面に結びついているか</text>
+<line x1="700.0" y1="367.8" x2="700.0" y2="383.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="385.8" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,391.8 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="406.3" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S2　三語による記述（問う者，対話型AI）</text>
+<circle cx="215.0" cy="436.0" r="2.6" fill="#222"/>
+<text x="226.0" y="440.0" font-size="14" fill="#111">何が中心軸として固定されているか（核），何と何が作用して変化が生じているか（共鳴），何が外に出て観察できるか（投影）を書く</text>
+<circle cx="215.0" cy="459.1" r="2.6" fill="#222"/>
+<text x="226.0" y="463.0" font-size="14" fill="#111">出すもの：観察できる量を一つ以上含む記述</text>
+<line x1="700.0" y1="480.0" x2="700.0" y2="496.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="498.0" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="518.5" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G2　観察できるもの（投影）を一つ以上含むか</text>
+<line x1="700.0" y1="533.8" x2="700.0" y2="549.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="551.8" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,557.8 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="572.3" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S3　写し（対話型AI）</text>
+<circle cx="215.0" cy="602.0" r="2.6" fill="#222"/>
+<text x="226.0" y="605.9" font-size="14" fill="#111">記述を，対象の分野の既存の技術と用語に写す。新しい名前は付けない</text>
+<circle cx="215.0" cy="625.0" r="2.6" fill="#222"/>
+<text x="226.0" y="629.0" font-size="14" fill="#111">出すもの：写しの表（要素，既存の技術，その出典）</text>
+<line x1="700.0" y1="646.0" x2="700.0" y2="662.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="664.0" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="684.5" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G3　写しの各要素の出典を外部の資料で確認したか。確認できないものを除いたか</text>
+<line x1="700.0" y1="699.7" x2="700.0" y2="715.7" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="717.7" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,723.7 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="738.2" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S4　点検と修正（問う者，点検の役）</text>
+<circle cx="215.0" cy="767.9" r="2.6" fill="#222"/>
+<text x="226.0" y="771.9" font-size="14" fill="#111">文献を外部の資料で確認し，数値をすべて計算し直し，名の初出を一次の記録で定め，過剰な一般化を除く</text>
+<circle cx="215.0" cy="791.0" r="2.6" fill="#222"/>
+<text x="226.0" y="794.9" font-size="14" fill="#111">出すもの：誤りの一覧と，直した版</text>
+<line x1="700.0" y1="811.9" x2="700.0" y2="827.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="829.9" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="850.4" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G4　残った主張のすべてが，確認済みであるか，仮説と明記されているか</text>
+<line x1="700.0" y1="865.7" x2="700.0" y2="881.7" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="883.7" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,889.7 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="904.2" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S5　定式化（点検の役）</text>
+<circle cx="215.0" cy="933.9" r="2.6" fill="#222"/>
+<text x="226.0" y="937.8" font-size="14" fill="#111">案を，予想，反証の条件，比較の相手，測る項目の形に書く。必要なら参照実装を付す</text>
+<circle cx="215.0" cy="956.9" r="2.6" fill="#222"/>
+<text x="226.0" y="960.9" font-size="14" fill="#111">出すもの：検証できる形の仮説</text>
+<line x1="700.0" y1="977.9" x2="700.0" y2="993.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="280.0" y="995.9" width="840.0" height="35.7" rx="6" fill="#fff" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="700.0" y="1016.4" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1f3a5f">G5　一頁の要旨があり，専門家が確認すべき主張が数え上げられているか</text>
+<line x1="700.0" y1="1031.6" x2="700.0" y2="1047.6" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="200.0" y="1049.6" width="1000.0" height="94.2" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M200.0,1055.6 a6,6 0 0 1 6,-6 h988.0 a6,6 0 0 1 6,6 v26.2 h-1000.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="1070.1" font-size="15.5" font-weight="700" text-anchor="middle" fill="#fff">S6　受け渡し（問う者）</text>
+<circle cx="215.0" cy="1099.8" r="2.6" fill="#222"/>
+<text x="226.0" y="1103.8" font-size="14" fill="#111">公開の場（リポジトリ，事前登録）に置き，専門家に届く経路に渡す</text>
+<circle cx="215.0" cy="1122.9" r="2.6" fill="#222"/>
+<text x="226.0" y="1126.8" font-size="14" fill="#111">出すもの：受け渡しの記録（日時，宛先，だれが何をしたか）</text>
+<line x1="700.0" y1="1143.8" x2="700.0" y2="1167.8" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="260.0" y="1169.8" width="880.0" height="41.1" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="700.0" y="1193.3" font-size="15.5" font-weight="700" text-anchor="middle" fill="#111">専門家の検証：対応づけの点検，予想の検証，よりよい設計の提案</text>
+<path d="M1140.0,1190.4 H1240.0 V241.9 H1206.0" fill="none" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="7,5"/>
+<text x="700.0" y="1236.9" font-size="14" text-anchor="middle" fill="#1f3a5f">専門家の応答は，新しい問いとして S1 に戻る（経路は一方向ではない）</text>
+<text x="30.0" y="1267.7" font-size="13.5" fill="#333">凡例：太枠と淡い青＝本稿が提案する手順，点線＝段の間に置く関門（満たさなければ前の段に戻る），細枠＝既存の担い手。点検の役は，問う者自身，または問う者の指示を受けた対話型AIが担いうる。経路の有効性は</text>
+<text x="30.0" y="1286.4" font-size="13.5" fill="#333">検証されていない。</text>
+<text x="30.0" y="1306.5" font-size="13" fill="#555">波核理論（核，共鳴，投影）：銘苅将永。本図は「非専門家が専門家の助けになる経路 第1版」（2026年12月23日）の図8。</text>
+</svg>
