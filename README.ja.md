@@ -2,7 +2,8 @@
 
 種別：研究資料の公開リポジトリ（概念枠組みの提案，対話型AI用プロンプト，試行記録，検証計画）  
 著者：銘苅 将永（Mekaru Masatsune），独立研究者（大学・研究機関には所属していない）。ORCID iD：[0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)  
-版：第1版（2026年12月21日）。最終更新：2026年12月22日。査読は受けていない。  
+版：第1版（2026年12月21日）。最終更新：2026年12月23日。査読は受けていない。  
+ウェブの版：https://dv9m59gnz8-cyber.github.io/wave-core-theory/index.ja.html  
 English: [README.md](README.md)  
 一頁の要約：[SUMMARY.ja.md](SUMMARY.ja.md)
 

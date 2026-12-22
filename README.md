@@ -2,7 +2,8 @@
 
 Type: public repository of research materials (a proposed conceptual framework, a prompt for conversational AI, trial records, and a verification plan)  
 Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution). ORCID iD: [0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)  
-Version: 1 (21 December 2026). Last updated: 22 December 2026. Not peer reviewed.  
+Version: 1 (21 December 2026). Last updated: 23 December 2026. Not peer reviewed.  
+Website: https://dv9m59gnz8-cyber.github.io/wave-core-theory/  
 日本語: [README.ja.md](README.ja.md)  
 One-page summary: [SUMMARY.md](SUMMARY.md)
 
