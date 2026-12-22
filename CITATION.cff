@@ -6,6 +6,7 @@ authors:
   - family-names: "Mekaru"
     given-names: "Masatsune"
     affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0005-9732-0813"
 doi: 10.5281/zenodo.25514334
 version: "1"
 date-released: 2026-12-22
@@ -28,6 +29,7 @@ preferred-citation:
     - family-names: "Mekaru"
       given-names: "Masatsune"
       affiliation: "Independent researcher"
+      orcid: "https://orcid.org/0009-0005-9732-0813"
   doi: 10.5281/zenodo.25514335
   version: "1"
   year: 2026
@@ -35,3 +37,175 @@ preferred-citation:
   languages:
     - ja
   url: "https://github.com/dv9m59gnz8-cyber/wave-core-theory"
+references:
+  - type: report
+    title: "波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25514335
+    version: "1"
+    date-published: 2026-12-21
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+  - type: report
+    title: "波核理論における三つの中心語の定義：核・共鳴・投影 [Definitions of the Three Central Terms in Wave-Core Theory: Core, Resonance, and Projection]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25514335
+    version: "1"
+    date-published: 2026-12-21
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+  - type: report
+    title: "波核理論の応用と可能性：対話型AIとの掛け合わせを中心に [Applications and Possibilities of Wave-Core Theory: Combining It with Conversational AI]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25514335
+    version: "1"
+    date-published: 2026-12-22
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+  - type: report
+    title: "NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯 [NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25514335
+    version: "1"
+    date-published: 2026-12-22
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Version 1 archived in v1.0. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+  - type: report
+    title: "波核理論と時点つきの核：一般向けの解説 [Wave-Core Theory and the Time-Stamped Core: An Introduction for General Readers]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25519304
+    version: "1"
+    date-published: 2026-12-22
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Version 1 added in v1.1. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+  - type: report
+    title: "波核理論の設計仮説に関する事前登録――時点つきの核と三方式の比較 [Preregistration of Design Hypotheses from Wave-Core Theory: The Time-Stamped Core and a Comparison of Three Schemes]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25519304
+    version: "1"
+    date-published: 2026-12-22
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+      - type: url
+        value: "https://osf.io/rzmg9"
+        description: "OSF registration (awaiting approval)"
+    notes: "Preregistration. Added in v1.1. English translation included. OSF registration: https://osf.io/rzmg9 (awaiting approval)."
+  - type: report
+    title: "波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順 [Combining the Design Hypotheses of Wave-Core Theory with Companies and Organizations: Proposals by Area of Work and Steps for Introduction]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25519304
+    version: "1"
+    date-published: 2026-12-22
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Version 1 added in v1.1. Version 1.1 (2026-12-22) is to be included in v1.2. English translation included."
+  - type: generic
+    title: "応用の提案の手引き――各分野における波核理論の活用法の募集 [A Guide to Proposing Applications: An Invitation to Find Uses of Wave-Core Theory in Each Field]"
+    authors:
+      - family-names: "Mekaru"
+        given-names: "Masatsune"
+        affiliation: "Independent researcher"
+        orcid: "https://orcid.org/0009-0005-9732-0813"
+    doi: 10.5281/zenodo.25519304
+    version: "1"
+    date-published: 2026-12-22
+    year: 2026
+    month: 12
+    languages:
+      - ja
+    publisher:
+      name: "Zenodo"
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.25514334
+        description: "DOI referring to all versions of the repository"
+    notes: "Guide. Added in v1.1. English translation included."

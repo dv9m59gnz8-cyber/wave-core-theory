@@ -1,0 +1,91 @@
+# Record of revisions (CHANGELOG)
+
+This document records, for each document in the repository, its versions, dates, and changes, and the correspondence with the GitHub releases (the versions archived on Zenodo). This English text is a translation produced with an AI system; the Japanese version, [CHANGELOG.ja.md](CHANGELOG.ja.md), is authoritative. Terms and symbols follow the [glossary](docs/glossary.md).
+
+## 1. Two kinds of version number
+
+The document set has two kinds of version number.
+
+- Document version: the version of an individual document (version 1, version 1.1, and so on), shown on the cover and in the running head. It is raised whenever the text is revised, including corrections that do not change the meaning.
+- Release version: the name of a GitHub release (v1.0, v1.1, and so on). A release archives the whole repository at that time on Zenodo, and each release has a DOI.
+
+The two are separate numbers. For example, the *Overview* contained in release v1.1 is version 1. The PDF file names (…-v1.en.pdf and so on) are not changed when a document version is raised, so that links are preserved.
+
+## 2. Releases
+
+| Release | Date and time (JST) | Commit | DOI | Document versions contained |
+|---|---|---|---|---|
+| v1.0.0 (tag only) | 22 December 2026, 14:21 | ab3cb05 | None | Version 1 of the *Overview*, the *Definitions*, *Applications and Possibilities*, and *NBIES*. Not archived on Zenodo |
+| v1.0 | 22 December 2026, 14:34 | 5d2f806 | [10.5281/zenodo.25514335](https://doi.org/10.5281/zenodo.25514335) | Version 1 of the *Overview*, the *Definitions*, *Applications and Possibilities*, and *NBIES*; the errata; the operating norms; and others |
+| v1.1 | 22 December 2026, 17:39 | 097887e | [10.5281/zenodo.25519304](https://doi.org/10.5281/zenodo.25519304) | The content of v1.0 with version 1 of the *Introduction for General Readers* and *Companies and Organizations*, version 1 of the preregistration (preregistration-nbies/), and the guide to proposing applications added, and with revisions to the README and other texts |
+| v1.2 (planned tag; not yet released) | Not yet set | Not yet set |  | Version 1.1 of the *Introduction for General Readers*, the *Overview*, the *Definitions*, *Applications and Possibilities*, *NBIES*, and *Companies and Organizations*; version 1 of the glossary; the one-page summary; the open questions; this document; the addendum to the errata; and revisions to the README and other texts (Section 3 below) |
+
+The DOI referring to all versions is [10.5281/zenodo.25514334](https://doi.org/10.5281/zenodo.25514334); it resolves to the latest release. The PDFs in releases v1.0 and v1.1 are identical, except that the *Introduction* and *Companies and Organizations* are absent from v1.0 (checked by SHA-256). When v1.2 is made, its date and time, commit, and DOI will be entered in its row. The DOI is left blank until v1.2 is released.
+
+## 3. Versions and changes by document
+
+### 3.1 Overview of Wave-Core Theory (docs/wave-core-overview-v1.ja.pdf; English translation .en.pdf)
+
+| Version | Date | Changes |
+|---|---|---|
+| Version 1 | Cover date 21 December 2026 | First placed in the repository on 22 December 2026 at 02:01. Replaced the same day at 03:03, 03:13, and 09:57 with versions containing revised wording, cross-references added on publication of the English translation, and corrections following an independent review, without changing the version number or the date. Releases v1.0 and v1.1 contain version 1 as so replaced. 17 pages (English 22) |
+| Version 1.1 | 22 December 2026 | (1) Section 8.1: a sentence referring to the spiritual domain was removed; the paper now states that it contains no claim about spiritual beings or supernatural domains, together with the relation to type D of the errata (errata, Section 7). (2) In the Japanese original, 筆者 and 著者 ("the author") were unified as 著者 (writers of another paper are written as "the authors of that paper"). (3) In the Japanese original, 今だけ in reports of the author's statements was written as いまだけ. (4) Section 10 now states how the published documents correspond to the groups. (5) The *Definitions* in the references is given as version 1.1. (6) The cover version and date were revised and a revision-history section was added at the end. (7) Body text is set in 11-point and tables in 10-point type. 20 pages (English 26) |
+
+### 3.2 Definitions of the Three Central Terms (docs/three-central-terms-definitions-v1.ja.pdf; English translation .en.pdf)
+
+| Version | Date | Changes |
+|---|---|---|
+| Version 1 | Cover date 21 December 2026 | First placed in the repository on 22 December 2026 at 02:01. Replaced the same day at 03:03, 03:13, 09:57, and 13:13 (including the revision of one sentence in the declarations) without changing the version number or the date. The English translation was first placed the same day at 13:13. 19 pages (English 26) |
+| Version 1.1 | 22 December 2026 | (1) In the Japanese original, 筆者 and 著者 were unified as 著者. (2) The *Overview* in the references is given as version 1.1. (3) The cover version and date were revised and a revision-history section was added. (4) Body text is set in 11-point and tables in 10-point type. The three defining sentences, the exclusions, and the account of the grounds are unchanged. 21 pages (English 30) |
+
+### 3.3 Applications and Possibilities of Wave-Core Theory (docs/wave-core-applications-v1.ja.pdf; English translation .en.pdf)
+
+| Version | Date | Changes |
+|---|---|---|
+| Version 1 | 22 December 2026 | First placed the same day at 13:13. Contained in v1.0 and v1.1. 24 pages (English 32) |
+| Version 1.1 | 22 December 2026 | (1) In the Japanese original, 筆者 and 著者 were unified as 著者, and the contact point was written as 課題票（Issue）. (2) Section 2.11 now states that the symbol H of the predictions is distinct from scheme H and that other documents cite the predictions as App-H1 to App-H7. (3) The author's own documents in the references, and the version in the source lines of Figures 4 and 5, are given as version 1.1. (4) Cover, revision history, and type size (body 11-point; tables and captions 10-point) were revised. The predictions and conditions are unchanged. 27 pages (English 37) |
+
+### 3.4 NBIES (docs/wave-core-nbies-v1.ja.pdf; English translation .en.pdf; Figure 6)
+
+| Version | Date | Changes |
+|---|---|---|
+| Version 1 | 22 December 2026 | First placed the same day at 14:14. Contained in v1.0 and v1.1. 62 pages (English 78) |
+| Version 1.1 | 22 December 2026 | (1) The names of the three schemes follow the preregistration: scheme F (always fixed), scheme R (confirmed every turn), and scheme H (fixed only for now) (Abstract, Sections 5, 6, 7, and 9, Overview Tables 1 and 2, Tables 9 and 15, Figure 6; formerly the fully fixed, re-confirm-every-turn, and time-stamped schemes). Section 5.1 notes the correspondence with the preregistration and the spelling. (2) Predictions of *Applications and Possibilities* are cited as App-H1 to App-H7 (Sections 5.1, 5.2, and 9.1, Table 15). (3) Section 9.1 states how the symbols of schemes and conditions are used. (4) In the Japanese original, the contact point was written as 課題票（Issue）. (5) The author's own documents in the references, and the version in the source line of Figure 7, are given as version 1.1, and the version number was removed where Section 1.2 cites *Applications and Possibilities*. (6) Cover, revision history, and type size (body and contents 11-point; tables, captions, and program listings in the appendix at least 10-point) were revised. The hypotheses, equations, values, and predictions are unchanged. 71 pages (English 92) |
+
+### 3.5 Introduction for General Readers (docs/wave-core-introduction-v1.ja.pdf; English translation .en.pdf)
+
+| Version | Date | Changes |
+|---|---|---|
+| Version 1 | 22 December 2026 | First placed the same day at 15:32. Contained in v1.1, not in v1.0. 8 pages (English 10) |
+| Version 1.1 | 22 December 2026 | (1) The names of the three schemes are the official names (Sections 3.1 and 3.2). (2) Predictions of *Applications and Possibilities* are cited as App-H1 to App-H7 (Sections 4, 5, and 7). (3) In the Japanese original, 筆者 and 著者 were unified as 著者. (4) Section 7 distinguishes document versions from release versions and adds the DOI of release v1.1; Table 1 gives version 1.1. (5) Cover and revision history were revised (the type size has been 11-point for body text and 10-point for tables since version 1). 9 pages (English 10) |
+
+### 3.6 Companies and Organizations (docs/wave-core-organizations-v1.ja.pdf; English translation .en.pdf)
+
+| Version | Date | Changes |
+|---|---|---|
+| Version 1 | 22 December 2026 | First placed the same day at 17:10. Contained in v1.1, not in v1.0. 20 pages (English 24) |
+| Version 1.1 | 22 December 2026 | (1) The names of the three schemes are the official names, and Section 2.2 states the relation between fixing only for now and scheme H (Sections 2.2, 3, 4, and 6). (2) Predictions of *Applications and Possibilities* are cited as App-H1 to App-H7 (Sections 3, 4, and 6, Table 2). (3) Section 7 distinguishes document versions from release versions and adds the DOI of release v1.1; the versions in Table 7 and the references were revised. (4) Cover and revision history were revised (type size unchanged since version 1). 20 pages (English 24) |
+
+### 3.7 Preregistration (preregistration-nbies/)
+
+Version 1 (22 December 2026). Not revised, so that it remains identical to the text submitted to OSF (https://osf.io/rzmg9, awaiting approval). The spelling 今だけ固定 for scheme H refers to the same thing as いまだけ固定 in the other documents (glossary, Section 8.1).
+
+### 3.8 md documents
+
+| Document | Date | Changes |
+|---|---|---|
+| Glossary (docs/glossary.ja.md, docs/glossary.md) | 22 December 2026 | Version 1 added. The correspondence table of terms and symbols (docs/terminology.ja.md, docs/terminology.md) is included as Section 7 of the glossary; the original files now point to the glossary |
+| Errata (docs/errata-2025.ja.md, .en.md) | 22 December 2026 | Section 7 (addendum on the revision of *Overview* Section 8.1) added. In Section 5, the "current claims" now refer to the latest versions of the *Overview* and the *Definitions* |
+| Guide to proposing applications (PROPOSING_APPLICATIONS.ja.md, .md) | 22 December 2026 | The names of the schemes in item 5 of Section 3 and in the example are the official names; a pointer to the glossary was added |
+| One-page summary (SUMMARY.ja.md, SUMMARY.md); open questions (OPEN_QUESTIONS.ja.md, OPEN_QUESTIONS.md) | 22 December 2026 | Added. Version 1 of the open questions contains open questions OQ-01 to OQ-38 and closed questions CQ-01 to CQ-07 |
+| README (ja, en) | 22 December 2026 | Added a reading-order section, rows for the one-page summary and the open questions, the type "design-stage record", a table of archived versions in Section 8 (including the planned v1.2), forms for citing each document (Section 8.1), the author's ORCID iD, and pointers to the glossary and this document. The six documents in the table of Section 3 are given as version 1.1 |
+| designs/README.md and grok-build-thread/README.md (both new), HISTORY.md, experiments/README.md, preregistration/README.md | 22 December 2026 | A note in Japanese and English was placed at the top, stating that these are design-stage records and not current claims, and listing the principal divergences from the current documents. The original texts are unchanged. Pointers to the glossary were added |
+| designs/kit-spec-v0.4.md | 22 December 2026 | The original wording of a private statement of the author quoted in Section 1-2 was replaced with a summary (commit 25632e7; already on GitHub, after v1.1) |
+| CITATION.cff | 22 December 2026 | The author's ORCID iD and bibliographic entries for each document (references) were added |
+| Guide to use (HOW_TO_USE.ja.md, .md) | 22 December 2026 | In the list of related documents, the versions of the *Overview* and the *Definitions* are given as "latest version". The procedure and points to note are unchanged |
+
+Earlier revisions of md documents (such as the first-round corrections of 22 December 2026) are recorded in the GitHub commit history.
+
+## 4. Revision of this document
+
+This document is updated whenever a document version is raised and whenever a release is made.

@@ -105,7 +105,7 @@ Proposals for better ways of framing questions and proposals for combining the f
 
 ## Related documents
 
-- Overview of Wave-Core Theory, version 1 (`docs/wave-core-overview-v1.ja.pdf`, Japanese; `docs/wave-core-overview-v1.en.pdf`, English translation)
-- Definitions of the Three Central Terms, version 1 (`docs/three-central-terms-definitions-v1.ja.pdf`, Japanese; `docs/three-central-terms-definitions-v1.en.pdf`, English translation)
+- Overview of Wave-Core Theory, latest version (`docs/wave-core-overview-v1.ja.pdf`, Japanese; `docs/wave-core-overview-v1.en.pdf`, English translation)
+- Definitions of the Three Central Terms, latest version (`docs/three-central-terms-definitions-v1.ja.pdf`, Japanese; `docs/three-central-terms-definitions-v1.en.pdf`, English translation)
 - Operating norms (Wave-Core Constitution 16, v1.0), full text (`docs/wave-core-constitution-16-v1.0.en.md`)
 - Trial records and their analysis (`trials/`, Japanese)

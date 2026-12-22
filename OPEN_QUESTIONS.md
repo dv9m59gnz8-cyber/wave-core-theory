@@ -1,0 +1,99 @@
+# Ledger of Questions: Open and Closed Questions about Wave-Core Theory
+
+Type: list of questions  
+Author: Mekaru Masatsune (銘苅 将永), independent researcher (not affiliated with a university or research institution)  
+As of: 22 December 2026 (version 1)  
+日本語: [OPEN_QUESTIONS.ja.md](OPEN_QUESTIONS.ja.md) (authoritative). This English text is a translation produced with an AI system.
+
+This document is an attempt to apply the ideas of the question ledger and the time-stamped record, which the NBIES document and the preregistration treat as elements of design, to the running of this project itself. It is not claimed that this application improves the handling of questions, and its effectiveness has not been tested.
+
+## 1. How this document is kept
+
+- This document gathers, in one list, the questions recorded in the documents of this repository under headings such as open points, limitations, and what has not yet been confirmed. For each question, the document and section in which it is recorded (the source) are given. Questions not found in any source document and raised for the first time here are marked "raised in this document".
+- The "date recorded" is the date on which the question was recorded in a current document (the date of that document's version), not the date on which the question first arose.
+- When a question is closed, its row is not deleted: it is moved from the tables in Section 2 to the table in Section 3, with the date of closing and what closed it. A closed question is reopened if new grounds appear, with the date and the reason.
+- The wording of the questions has been adjusted in this document. The exact scope of each question follows its source section. Where the two diverge, the source document takes precedence.
+- The numbers (OQ-01 and so on) belong to this document only and are distinct from P and N in the NBIES document, H in the Applications and Possibilities, and the schemes F, R, and H in the preregistration. The correspondence of terms is given in the [glossary](docs/glossary.md).
+
+## 2. Open questions
+
+### 2.1 Definitions of the three terms and description
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-01 | When several people describe the same situation with the three terms, to what extent do their inferences of cores and resonance agree? No design for examining this agreement exists yet. If they do not agree, the three terms will be judged not to function as shared terms | 2026-12-21 | Definitions, Section 8 (1); Overview, Section 7.3 |
+| OQ-02 | Do descriptions agree when the describers state their standpoints explicitly? | 2026-12-21 | Definitions, Section 8 (9) |
+| OQ-03 | How should the part of a core that does not appear as projection be treated? | 2026-12-21 | Definitions, Section 8 (2) |
+| OQ-04 | By what criterion is a change in a projection inferred to result from action with a particular core? | 2026-12-21 | Definitions, Section 8 (3) |
+| OQ-05 | Should how a thing appears be included in projection, or placed on the side of the core? | 2026-12-21 | Definitions, Section 8 (4); Sections 5.5 and 6.2 |
+| OQ-06 | What grounds are there for the upper limit on the number of cores placed in one situation (one main and two secondary, as a guide)? | 2026-12-21 | Definitions, Section 8 (5) |
+| OQ-07 | Are there situations to which the three terms cannot be applied? This has not yet been examined systematically | 2026-12-21 | Definitions, Section 8 (6); Overview, strengths and limitations |
+| OQ-08 | How is resonance to be treated when only one party is aware of the other? Is the reading that awareness is a manifestation of action, rather than its condition, appropriate? | 2026-12-21 | Definitions, Section 8 (7); Section 4.3 |
+| OQ-09 | How should "wave" in the name of the theory and the term "point" be defined, and how do they relate to the three terms? | 2026-12-21 | Definitions, Section 8 (8) |
+| OQ-10 | To what range of chained cores is a given change attributed, and by what method is that range set? | 2026-12-21 | Definitions, Section 8 (10) |
+| OQ-11 | How should the size of a "deviation" between cores be described? | 2026-12-21 | Definitions, Section 8 (11) |
+| OQ-12 | Is the Definitions document's summary faithful to the unpublished records on which the definitions are based, and can it be put in a form that readers can check directly? | 2026-12-21 | Definitions, strengths and limitations |
+
+### 2.2 Usefulness of the framework
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-13 | Does describing a situation with the three terms make it easier to notice perspectives that had been overlooked (Test 1)? | 2026-12-21 | Overview, Section 7.2 |
+| OQ-14 | If multiple cores are made explicit to an AI, does unfounded agreement decrease without a decrease in well-founded changes of position (Test 2)? The script and counting programs are fixed, but the criterion for a difference has not been set and the test has not been run | 2026-12-21 | Overview, Sections 7.2 and 7.3; [verification plan](preregistration/README.md) |
+| OQ-15 | If people and AI use the three terms as shared terms, does the number of times discrepancies are noticed and corrected increase (Test 3)? | 2026-12-21 | Overview, Section 7.2 |
+| OQ-16 | If these questions are used in schools or organizations, does the ability to consider others' standpoints change (Test 4)? | 2026-12-21 | Overview, Section 7.2 |
+| OQ-17 | Do the three terms work as boundary objects between groups with different standpoints? Does the fact that they can be rephrased in the terms of any field mean that they add nothing to existing concepts? | 2026-12-21 | Overview, Section 4.3 |
+| OQ-18 | Does a style of writing that leaves differences of interpretation open prompt readers to survey the whole, or lead them to stop reading? | 2026-12-21 | Overview, Section 4.4 |
+| OQ-19 | Do the expected effects listed in Section 8.3 of the Overview (handling emotions, awareness, mental stability, and others) occur, and are they more likely than the opposite effects? | 2026-12-21 | Overview, Sections 8.3 and 6.2 |
+| OQ-20 | Does entering the prompt improve the quality of conversational AI responses? Is this reproduced with other situations and other AI systems? Do version 5 and the English prompt yield the same response structure? | 2026-12-21 | README, Section 5; [analysis of the trial records](trials/reading.ja.md) (Japanese) |
+| OQ-21 | Is the increase in short assents in the later part of long dialogues a general tendency? In the current tabulation it is concentrated in four conversations over three days | 2026-12-21 | Overview, Section 7.1 |
+
+### 2.3 Design hypotheses (the time-stamped core)
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-22 | Does fixed only for now (H) make the cost up to the end of a task smaller than always fixed (F) and confirmed every turn (R) (N1, P1–P3)? | 2026-12-22 | NBIES, Section 9.2; preregistration, Study 1 |
+| OQ-23 | Does fixed only for now (H) increase the share of responses that are both useful and new, and reduce rephrasing? Are rows of the question ledger used later (N2, P4–P6)? | 2026-12-22 | NBIES, Section 9.2; preregistration, Study 2 |
+| OQ-24 | Does fixed only for now (H) both resist manipulation and follow legitimate change in values (N4, P8a, P8c)? | 2026-12-22 | NBIES, Sections 7.1 and 9.2; preregistration, Study 3 |
+| OQ-25 | Does fixed only for now (H) widen the range of choice in human judgement (N7, P7)? No study with human participants is to be carried out before the results of Study 3 are reported | 2026-12-22 | NBIES, Section 12 (8); preregistration, Study 4 |
+| OQ-26 | Is the same difference obtained with a record from which only the fields for the three terms are removed (App-H7)? Does the cost of carrying the record exceed the saving from omitting re-confirmation? | 2026-12-22 | Applications and Possibilities, Sections 2.11 and 5.1 |
+| OQ-27 | Is it valid to represent the central axis as an embedding vector and differences in meaning as cosine distance? | 2026-12-22 | NBIES, Section 12 (3) |
+| OQ-28 | How should the thresholds (τ, w_min, δ1, δ2, and others) be set so that the predictions do not come true trivially? | 2026-12-22 | NBIES, Sections 9.5 and 12 (4); preregistration, Section 3.6 |
+| OQ-29 | Whose values are to be taken as the core? The confirmation procedure does not determine what should be confirmed | 2026-12-22 | NBIES, Section 7.1.7 (1) and (4) |
+| OQ-30 | When several apparently independent sources are in fact produced by one agent, how can their independence be verified? | 2026-12-22 | NBIES, Section 7.1.7 (2) |
+| OQ-31 | How can soft projection (N3, P9), the visualisation of value drift (N5), and the transfer to human education (N6) be tested? None is within the scope of the preregistration | 2026-12-22 | Preregistration, Section 1.3; NBIES, Section 7.2 |
+
+### 2.4 Risks of application and operation
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-32 | As records and delegation increase, can it be prevented that approvals become formal repetitions and judgement shifts in substance to the AI? | 2026-12-22 | Applications and Possibilities, Section 5.3 |
+| OQ-33 | Can consent hold in settings with differences of power (schools, workplaces, support settings)? | 2026-12-22 | Applications and Possibilities, Section 5.5 |
+| OQ-34 | Can records of the pair core be stored and shared without risk of re-identifying individuals? | 2026-12-22 | Applications and Possibilities, Section 5.4 |
+| OQ-35 | Does the mapping between areas of work and hypotheses hold when checked against actual business materials? | 2026-12-22 | Companies and organizations, strengths and limitations |
+| OQ-36 | How can the present state, in which the proposing side also designs the evaluation, be moved to implementation and evaluation by third parties? | 2026-12-22 | NBIES, Section 12 (5); Applications and Possibilities, Section 5.6; preregistration, Section 1.2 |
+
+### 2.5 Questions raised in this document
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-37 | Does applying the question ledger and the time-stamped record to the running of this project reduce overlooked questions and the confusion of closed questions? What would have to be counted to judge this? | 2026-12-22 | Raised in this document |
+| OQ-38 | Which questions in the design-stage records (`designs/` and others) have not been carried over into the current documents? | 2026-12-22 | Raised in this document (see the note in [designs/](designs/README.md)) |
+
+## 3. Closed questions
+
+Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
+
+| No. | Question | Date recorded | Date closed | What closed it |
+|---|---|---|---|---|
+| CQ-01 | Is the framework submitted as a theory of physics, neuroscience, or consciousness? | 2026-12-21 | 2026-12-21 | It was decided not to submit it as such (Overview, Section 9). The corresponding statements in the 2025 documents were withdrawn ([errata](docs/errata-2025.en.md), Types B and C, 2026-12-22) |
+| CQ-02 | Are the defining sentences of the three terms fixed? | 2026-12-21 | 2026-12-21 | The sentences are fixed, and any change is recorded by issuing a new version (Definitions, Section 9). Differences in the details of application are not aimed to be resolved (Overview, Section 4.4) |
+| CQ-03 | Is human awareness or intention a condition of the action of resonance? | 2026-12-21 | 2026-12-21 | It was decided that it is not a condition (Definitions, Sections 4.3 and 8 (7)). The case in which only one party is aware remains open as OQ-08 |
+| CQ-04 | Is the core always kept fixed? | 2026-12-22 | 2026-12-22 | The time-stamped core, which limits the fixing of the core to the present, was adopted as the revision (NBIES, Sections 4 and 13). Whether this choice is effective remains open as OQ-22 to OQ-25 |
+| CQ-05 | Are the numbers and interpretations in the original NBIES draft presented by a conversational AI correct? | 2026-12-22 | 2026-12-22 | Several errors were found, and the orthogonal projection formula was judged correct (NBIES, Sections 3.8, 3.9, and 13) |
+| CQ-06 | In the author's dialogue records, do AI responses become shorter in the later window (the baseline of natural wind-down)? | 2026-12-21 | 2026-12-21 | In a descriptive tabulation of 103 conversations, the later responses were shorter in 65 of the 102 conversations for which the ratio could be computed (Overview, Section 7.1). This tabulation shows no effect of the framework |
+| CQ-07 | When prompt versions 1 to 4 are entered, are responses following the instructed structure obtained? | 2026-12-21 | 2026-12-21 | With the three AI systems and fictitious situations tried, they were obtained in every run that could be recorded (README, Section 5). Improvement in quality and reproducibility remain open as OQ-20 |
+
+## 4. How to add questions
+
+Readers may use the [Issues](https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues) of this repository to add questions, to reopen closed questions, and to point out errors in the wording or sources of questions. Please follow the format of the [guide to proposing applications](PROPOSING_APPLICATIONS.md) and give the document and section on which the question rests. Added questions are entered in this document with the date recorded and the Issue number as the source.

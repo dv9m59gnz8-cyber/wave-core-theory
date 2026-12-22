@@ -1,3 +1,35 @@
+> **設計段階の記録（現行の主張ではない）**
+>
+> 本書は，2026年12月10日までの経緯を設計段階に記した年表である。本リポジトリの現行の主張は，[README](README.ja.md) 3節に挙げた文書，とくに『波核理論の概要』と『三つの中心語の定義』の最新の版に示す。本書は，公開に際して個人に関わる情報などを除く手直しを2026年12月11日までに行ったほかは，経緯の記録として内容を変更せずに残している。
+>
+> このため，本書には現行の文書と食い違う記述がある。主なものは次のとおりである。
+>
+> 1. 2025年の OSF のプロジェクトの題は，意識を含む統合的な模型を掲げていた。2025年に公開した文書の記述のうち，検証されていない主張，物理学の理論としての主張，意識を含む全体の説明の主張などは，[正誤表](docs/errata-2025.ja.md)で取り下げた。現行の文書は，本枠組みを物理学，脳科学，意識についての理論として提出していない（『概要』9節）。
+> 2. 2026年12月5日の項は，本枠組みをシミュレーション仮説および量子計算と掛け合わせた返信の連なりを記す。これは X 上の対話の記録であり，現行の文書はこの種の主張をしない。
+> 3. 対話の記録の読み返しから得たとする約12,300件の発見と91件の可能性は，対話型AIによる読み返しの数え上げであり，数え方も一定でない。現行の文書は，これらを根拠として用いていない。
+> 4. 作業に用いた対話型AIの呼び名（Riku は ChatGPT，Eve は Claude を指す。Muse は作業を補助したAIエージェントである）と，X 上の返信を対話型AIに委ねた運用の記録を含む。これらは作業の経緯であり，現行の主張ではない。
+> 5. 2026年11月28日の項は OSF を置き場から外したと記すが，現在は OSF のプロジェクト（https://osf.io/fd6yv/）も用いており，事前登録を OSF に提出している（https://osf.io/rzmg9 ，承認待ち）。
+> 6. 末尾の「Ahead」は基準線の測定を計画として挙げるが，この測定は2026年12月9日までに実施した（[experiments/](experiments/README.md) の注記を参照）。
+>
+> 2026年12月11日以後の経緯（プロンプトの試行，第1版の文書，Zenodo への保管，事前登録）は本書に含まれない。それらは README と各文書に記す。記述が食い違う場合は，現行の文書を優先する。
+>
+> **Design-stage record (not a current claim)**
+>
+> This document is a chronology, written at the design stage, of events up to 10 December 2026. The current claims of this repository are set out in the documents listed in Section 3 of the [README](README.md), in particular the latest versions of the *Overview of Wave-Core Theory* and the *Definitions of the Three Central Terms*. Apart from edits made up to 11 December 2026 to remove personal details and similar information for publication, this document is kept unchanged as a record of the history.
+>
+> It therefore contains statements that diverge from the current documents. The principal divergences are as follows.
+>
+> 1. The title of the 2025 OSF project announced an integrative model including consciousness. Among the statements in the documents published in 2025, claims of untested verification, claims as a theory of physics, and claims to explain everything including consciousness have been withdrawn in the [errata](docs/errata-2025.en.md). The current documents do not submit the framework as a theory of physics, neuroscience, or consciousness (Overview, Section 9).
+> 2. The entry for 5 December 2026 records a reply thread that crossed the framework with the simulation hypothesis and quantum computing. This is a record of a dialogue on X; the current documents make no such claims.
+> 3. The roughly 12,300 findings and 91 possibilities said to have been obtained from re-reading the dialogue records are counts produced in re-readings by conversational AI, with counting methods that differed between passes. The current documents do not use them as grounds.
+> 4. The document contains names given to the conversational AI systems used in the work (Riku refers to ChatGPT and Eve to Claude; Muse is an AI agent that assisted the work) and records of the practice of delegating replies on X to a conversational AI. These belong to the history of the work and are not current claims.
+> 5. The entry for 28 November 2026 states that OSF was ruled out as the home of the materials; at present the OSF project (https://osf.io/fd6yv/) is also used, and a preregistration has been submitted to OSF (https://osf.io/rzmg9, awaiting approval).
+> 6. The closing section "Ahead" lists the baseline measurement as planned; this measurement was carried out by 9 December 2026 (see the note in [experiments/](experiments/README.md)).
+>
+> Events from 11 December 2026 onward (the trials of the prompt, the version 1 documents, archiving on Zenodo, and the preregistration) are not included in this document; they are recorded in the README and in the individual documents. Where the statements diverge, the current documents take precedence.
+
+---
+
 # History — the tree rings
 
 The chronology of Wave-Core Theory and of this project. Dates are taken from the records (conversation exports, the OSF project page, dated documents, and a full read-back of the X threads); where a date is only approximately known from the records, it is written as a range.

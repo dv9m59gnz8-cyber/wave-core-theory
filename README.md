@@ -1,11 +1,25 @@
 # Wave-Core Theory (波核理論)
 
 Type: public repository of research materials (a proposed conceptual framework, a prompt for conversational AI, trial records, and a verification plan)  
-Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution)  
+Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution). ORCID iD: [0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)  
 Version: 1 (21 December 2026). Last updated: 22 December 2026. Not peer reviewed.  
-日本語: [README.ja.md](README.ja.md)
+日本語: [README.ja.md](README.ja.md)  
+One-page summary: [SUMMARY.md](SUMMARY.md)
 
 The Japanese version is authoritative. This English text is a translation produced with an AI system. The author does not read English and has not verified it.
+
+## Reading order
+
+Depending on the reader's purpose, the following order is recommended. The location of each document is given in the table in Section 3.
+
+| Reader | Read first | Read next |
+|---|---|---|
+| First-time readers | The [one-page summary](SUMMARY.md); the Introduction for General Readers | The Overview; [anticipated questions and answers](FAQ.md); the [guide to use](HOW_TO_USE.md) and the [prompt](wave-core-prompt.md) |
+| Researchers | The Overview; the Definitions | The NBIES document; the [preregistration](preregistration-nbies/README.md); the [errata](docs/errata-2025.en.md); the [analysis of the trial records](trials/reading.ja.md) (Japanese); the [open questions](OPEN_QUESTIONS.md) |
+| People in companies and organizations | The Introduction for General Readers; the document on companies and organizations | The Applications and Possibilities; Section 7 of the Overview (what has been measured and what has not been checked); Sections 5 and 6 of this README |
+| People who wish to replicate the studies or propose applications | The [preregistration](preregistration-nbies/README.md); the [guide to proposing applications](PROPOSING_APPLICATIONS.md) | Section 9.2 of the NBIES document (falsifiable predictions); Sections 2.11 and 2.12 of the Applications and Possibilities (predictions and fair comparison); the [open questions](OPEN_QUESTIONS.md); the [trial records](trials/README.ja.md) (Japanese); the [prompt](wave-core-prompt.md) |
+
+For every reader, the status of verification is given in Section 5, the limitations in Section 6, and how to cite each document in Section 8. The names of the three schemes, the numbering of predictions, and other terms and symbols are set out in the [glossary](docs/glossary.md) (Section 7 for the correspondence of terms and symbols), and the versions and revisions of each document in [CHANGELOG.md](CHANGELOG.md). `designs/`, `experiments/`, `grok-build-thread/`, `preregistration/`, and `HISTORY.md` are design-stage records; they are recommended only for readers who need the history.
 
 ## 1. Overview
 
@@ -37,27 +51,29 @@ The author locates the principal significance of the framework in making an ordi
 
 | Document | Type | Content |
 |---|---|---|
-| Wave-Core Theory and the Time-Stamped Core: An Introduction for General Readers, version 1 ([Japanese](docs/wave-core-introduction-v1.ja.pdf), [English](docs/wave-core-introduction-v1.en.pdf)) | Introduction for general readers | The definitions of the three terms, the core fixed only for now, the two central hypotheses, possibilities that may open if they are supported, what remains unconfirmed, and relations to public research goals and published visions. An entry point for first-time readers; contains no new experimental results |
-| Overview of Wave-Core Theory, version 1 ([Japanese](docs/wave-core-overview-v1.ja.pdf), [English](docs/wave-core-overview-v1.en.pdf)) | Overview | The framework as a whole, its relation to existing ideas, what has been measured, and what has not been tested |
-| Definitions of the Three Central Terms, version 1 ([Japanese](docs/three-central-terms-definitions-v1.ja.pdf), [English](docs/three-central-terms-definitions-v1.en.pdf)) | Definitions | Definitions of the three terms, what the definitions exclude, distinctions from existing academic terms, and open points |
+| One-page summary ([English](SUMMARY.md), [Japanese](SUMMARY.ja.md)) | Summary | What the framework is, what is and is not claimed, the main hypotheses, the status of verification, a map of the documents, and how to cite. One A4 page |
+| Open questions ([English](OPEN_QUESTIONS.md), [Japanese](OPEN_QUESTIONS.ja.md)) | List of questions | Open and closed questions about the framework, with dates and the sections they come from. Readers may add questions through Issues |
+| Wave-Core Theory and the Time-Stamped Core: An Introduction for General Readers, version 1.1 ([Japanese](docs/wave-core-introduction-v1.ja.pdf), [English](docs/wave-core-introduction-v1.en.pdf)) | Introduction for general readers | The definitions of the three terms, the core fixed only for now, the two central hypotheses, possibilities that may open if they are supported, what remains unconfirmed, and relations to public research goals and published visions. An entry point for first-time readers; contains no new experimental results |
+| Overview of Wave-Core Theory, version 1.1 ([Japanese](docs/wave-core-overview-v1.ja.pdf), [English](docs/wave-core-overview-v1.en.pdf)) | Overview | The framework as a whole, its relation to existing ideas, what has been measured, and what has not been tested |
+| Definitions of the Three Central Terms, version 1.1 ([Japanese](docs/three-central-terms-definitions-v1.ja.pdf), [English](docs/three-central-terms-definitions-v1.en.pdf)) | Definitions | Definitions of the three terms, what the definitions exclude, distinctions from existing academic terms, and open points |
 | [Operating norms (Wave-Core Constitution 16, v1.0)](docs/wave-core-constitution-16-v1.0.en.md) | Norms | Sixteen articles and supplementary provisions governing the use of the framework. Full text |
 | [Errata for the 2025 documents](docs/errata-2025.en.md) | Errata | Statements withdrawn from the documents published on OSF in 2025 |
 | [Anticipated questions and answers](FAQ.md) | Supplement | Is it physics? Is there evidence? Did an AI write it? |
 | [Prompt, version 5](wave-core-prompt.md) | Procedure | Instructions for applying the framework in a conversational AI system |
 | [Guide to use, version 2](HOW_TO_USE.md) | Guide | Procedure for description, worked examples (fictitious cases), and points to note |
-| Applications and Possibilities of Wave-Core Theory, version 1 ([Japanese](docs/wave-core-applications-v1.ja.pdf), [English](docs/wave-core-applications-v1.en.pdf)) | Application proposal (hypotheses) | Combining the framework with conversational AI (record of the pair core, handling of consent and "no", check before acting based on multiple cores, handling of time, sycophancy); expected changes and items to measure for each layer of implementation; falsifiable predictions; fair comparison; fields of application; entry points for readers. Not implemented or tested |
+| Applications and Possibilities of Wave-Core Theory, version 1.1 ([Japanese](docs/wave-core-applications-v1.ja.pdf), [English](docs/wave-core-applications-v1.en.pdf)) | Application proposal (hypotheses) | Combining the framework with conversational AI (record of the pair core, handling of consent and "no", check before acting based on multiple cores, handling of time, sycophancy); expected changes and items to measure for each layer of implementation; falsifiable predictions; fair comparison; fields of application; entry points for readers. Not implemented or tested |
 | Figures 4 and 5 ([Figure 4](figures/fig4-ai-layer-flow-en.png), [Figure 4, Japanese](figures/fig4-ai-layer-flow.png), [Figure 5](figures/fig5-absent-cores-check-en.png), [Figure 5, Japanese](figures/fig5-absent-cores-check.png)) | Design diagrams (hypotheses) | Overall flow when a Wave-Core layer is added to a conversational AI; check before acting (multiple cores) and the handling of time in the core. Figures of "Applications and Possibilities" |
-| NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History, version 1 ([Japanese](docs/wave-core-nbies-v1.ja.pdf), [English](docs/wave-core-nbies-v1.en.pdf); Figures 6 and 7: [Figure 6](figures/fig6-nbies-timed-core-en.png), [Figure 6, Japanese](figures/fig6-nbies-timed-core.png), [Figure 7](figures/fig7-nbies-flow-and-process-en.png), [Figure 7, Japanese](figures/fig7-nbies-flow-and-process.png)) | Record of design hypotheses and their history | History of a design draft (NBIES) presented by a conversational AI; reconstruction of its definitions and correction of errors; a revision based on a time-stamped core (definitions, axioms, formulas, numerical examples, pseudocode); two central hypotheses (cost; new possibilities and responses to questions); implementation design; applications to value axes, education, and the range of choice; falsifiable predictions and experimental designs. Not implemented or tested |
-| Combining the Design Hypotheses of Wave-Core Theory with Companies and Organizations: Proposals by Area of Work and Steps for Introduction, version 1 ([Japanese](docs/wave-core-organizations-v1.ja.pdf), [English](docs/wave-core-organizations-v1.en.pdf)) | Application proposals (hypotheses) | Use of the design elements, expected effects, measures, risks and safeguards in seven settings (customer support, internal knowledge management, product development, operating costs of conversational AI, AI governance, people and organization, training), stages of introduction, and common risks. Not implemented or tested |
+| NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History, version 1.1 ([Japanese](docs/wave-core-nbies-v1.ja.pdf), [English](docs/wave-core-nbies-v1.en.pdf); Figures 6 and 7: [Figure 6](figures/fig6-nbies-timed-core-en.png), [Figure 6, Japanese](figures/fig6-nbies-timed-core.png), [Figure 7](figures/fig7-nbies-flow-and-process-en.png), [Figure 7, Japanese](figures/fig7-nbies-flow-and-process.png)) | Record of design hypotheses and their history | History of a design draft (NBIES) presented by a conversational AI; reconstruction of its definitions and correction of errors; a revision based on a time-stamped core (definitions, axioms, formulas, numerical examples, pseudocode); two central hypotheses (cost; new possibilities and responses to questions); implementation design; applications to value axes, education, and the range of choice; falsifiable predictions and experimental designs. Not implemented or tested |
+| Combining the Design Hypotheses of Wave-Core Theory with Companies and Organizations: Proposals by Area of Work and Steps for Introduction, version 1.1 ([Japanese](docs/wave-core-organizations-v1.ja.pdf), [English](docs/wave-core-organizations-v1.en.pdf)) | Application proposals (hypotheses) | Use of the design elements, expected effects, measures, risks and safeguards in seven settings (customer support, internal knowledge management, product development, operating costs of conversational AI, AI governance, people and organization, training), stages of introduction, and common risks. Not implemented or tested |
 | [A guide to proposing applications](PROPOSING_APPLICATIONS.md) ([Japanese](PROPOSING_APPLICATIONS.ja.md)) | Guide | Format and norms for inviting readers in each field to propose applications to settings not treated in this repository. Proposals are posted to Issues |
 | [Trial records](trials/README.ja.md) (Japanese) | Records | Full responses of conversational AI systems to prompt versions 1 to 4, with an analysis |
-| [Verification plan](preregistration/README.md) | Plan | Script and counting program for a test of sycophancy in conversational AI (Test 2 in the Overview, Section 7.2; fixed in the author's repository before execution; not yet executed). This is a separate plan from the preregistration below |
+| [Verification plan](preregistration/README.md) (description in English; script mainly in Japanese) | Design-stage record (not a current claim) | Script and counting program for a test of sycophancy in conversational AI (Test 2 in the Overview, Section 7.2; fixed in the author's repository on 10 December 2026; not yet executed; criterion for a difference not yet set). This is a separate plan from the preregistration below. A note in Japanese and English is placed at the top |
 | Preregistration of Design Hypotheses from Wave-Core Theory: The Time-Stamped Core and a Comparison of Three Schemes, version 1 ([Japanese](preregistration-nbies/README.ja.md), [English](preregistration-nbies/README.md)) | Preregistration | Predictions, measures, sample sizes, analyses, and decision criteria, fixed before execution, for four studies comparing three schemes (always fixed, confirmed every turn, fixed only for now) on hypotheses from the NBIES document and the Applications and Possibilities. The author has no plan to conduct the studies; the plan is published for third parties. Not yet executed |
-| `designs/`, `experiments/`, `grok-build-thread/`, `HISTORY.md` | Records | Materials from the design stage, November to early December 2026 |
+| [`designs/`](designs/README.md), [`experiments/`](experiments/README.md), [`grok-build-thread/`](grok-build-thread/README.md), [`HISTORY.md`](HISTORY.md) | Design-stage records (not current claims) | Design blueprints, records of a measurement, a record of a dialogue on X, and a chronology, from November to early December 2026 (mainly Japanese; the chronology, the thread record, and the description of `experiments/` are in English). Apart from edits to remove personal details and similar information for publication, kept unchanged as records (the extent of the edits is stated in each note). A note in Japanese and English is placed at the top of each folder's README and of HISTORY.md |
 
-The design-stage materials contain wording stronger than that of the current documents. Where they differ, the Overview and the Definitions take precedence.
+The materials whose type is given as a design-stage record are kept as records of the history and are not current claims. They contain statements that diverge from the current documents, such as untested claims and references to physics or consciousness; the principal divergences are listed in each note. Where the statements diverge, the current documents (in particular the Overview and the Definitions) take precedence.
 
-English versions (translations produced with an AI system) are provided for the README, the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, the preregistration, the document on companies and organizations, the guide to proposing applications, the guide to use, the prompt, the operating norms, the errata, and the anticipated questions and answers. In each case the Japanese version is authoritative.
+English versions (translations produced with an AI system) are provided for the README, the one-page summary, the open questions, the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, the preregistration, the document on companies and organizations, the guide to proposing applications, the guide to use, the prompt, the operating norms, the errata, and the anticipated questions and answers. In each case the Japanese version is authoritative.
 
 ## 4. Usage
 
@@ -90,9 +106,75 @@ Reports of trial results (including results that do not agree with what is state
 
 ## 8. License and citation
 
-Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). The repository is archived on Zenodo. The DOI 10.5281/zenodo.25514334 (https://doi.org/10.5281/zenodo.25514334) refers to all versions and resolves to the latest; the DOI of version 1 (release v1.0, 22 December 2026) is 10.5281/zenodo.25514335. The bibliographic details needed for citation are as follows.
+Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). The repository is archived on Zenodo. The DOI 10.5281/zenodo.25514334 (https://doi.org/10.5281/zenodo.25514334) refers to all versions and resolves to the latest. The DOIs of the archived versions are as follows.
 
-> Mekaru, M. (2026). 波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection], version 1, 21 December 2026. https://doi.org/10.5281/zenodo.25514335
+| Archived version (GitHub release) | Date | DOI | Content |
+|---|---|---|---|
+| v1.0 | 22 December 2026 | [10.5281/zenodo.25514335](https://doi.org/10.5281/zenodo.25514335) | The first archived version: the Overview, the Definitions, the Applications and Possibilities, the NBIES document, the operating norms, the errata, the anticipated questions and answers, the prompt, the guide to use, the trial records, the verification plan, and the design-stage records |
+| v1.1 | 22 December 2026 | [10.5281/zenodo.25519304](https://doi.org/10.5281/zenodo.25519304) | The content of v1.0 with the Introduction for General Readers, the preregistration (`preregistration-nbies/`), the document on companies and organizations, and the guide to proposing applications added, and with revisions to the README and other texts |
+| v1.2 (planned tag; not yet released) | Not yet set | (to be added after release) | The version planned to contain version 1.1 of the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, and the document on companies and organizations, together with the glossary, the one-page summary, the open questions, and the CHANGELOG |
+
+The numbers of the archived versions (v1.0, v1.1, v1.2) are distinct from the versions of the individual documents (version 1.1 of the Overview, version 5 of the prompt, and so on). The correspondence between document versions and archived versions is given in [CHANGELOG.md](CHANGELOG.md).
+
+### 8.1 How to cite each document
+
+To cite a document, use the forms below, which follow APA Style (7th edition). Each DOI is that of the archived version in which the document was first included (10.5281/zenodo.25514335 for documents in v1.0; 10.5281/zenodo.25519304 for documents added in v1.1); the DOI referring to all versions is added. The first form cites the Japanese original, which is authoritative; the second cites the English translation.
+
+The forms below cite version 1 of each document (the version contained in v1.0 or v1.1). Version 1.1 (22 December 2026) of the Introduction for General Readers, the Overview, the Definitions, the Applications and Possibilities, the NBIES document, and the document on companies and organizations is to be included in archived version v1.2, whose DOI will be added after its release. Until then, to cite version 1.1, give the version and date as "Version 1.1, December 22, 2026" and use the DOI referring to all versions (10.5281/zenodo.25514334).
+
+**Overview** (v1.0)
+
+> Mekaru, M. (2026). *波核理論の概要：核・共鳴・投影という三語による場面の記述法* [Overview of Wave-Core Theory: A method of describing situations with three terms—Core, resonance, and projection] (Version 1, December 21, 2026) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *Overview of Wave-Core Theory: A method of describing situations with three terms—Core, resonance, and projection* (Version 1, December 21, 2026; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+**Definitions** (v1.0)
+
+> Mekaru, M. (2026). *波核理論における三つの中心語の定義：核・共鳴・投影* [Definitions of the three central terms in Wave-Core Theory: Core, resonance, and projection] (Version 1, December 21, 2026) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *Definitions of the three central terms in Wave-Core Theory: Core, resonance, and projection* (Version 1, December 21, 2026; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+**Applications and Possibilities** (v1.0)
+
+> Mekaru, M. (2026). *波核理論の応用と可能性：対話型AIとの掛け合わせを中心に* [Applications and possibilities of Wave-Core Theory: Combining it with conversational AI] (Version 1, December 22, 2026) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *Applications and possibilities of Wave-Core Theory: Combining it with conversational AI* (Version 1, December 22, 2026; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+**NBIES** (v1.0)
+
+> Mekaru, M. (2026). *NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯* [NBIES: Design hypotheses arising from combining lay questions, conversational AI, and Wave-Core Theory, and their history] (Version 1, December 22, 2026) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *NBIES: Design hypotheses arising from combining lay questions, conversational AI, and Wave-Core Theory, and their history* (Version 1, December 22, 2026; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+**Introduction for General Readers** (v1.1)
+
+> Mekaru, M. (2026). *波核理論と時点つきの核：一般向けの解説* [Wave-Core Theory and the time-stamped core: An introduction for general readers] (Version 1, December 22, 2026) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *Wave-Core Theory and the time-stamped core: An introduction for general readers* (Version 1, December 22, 2026; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+**Preregistration** (v1.1)
+
+> Mekaru, M. (2026). *波核理論の設計仮説に関する事前登録――時点つきの核と三方式の比較* [Preregistration of design hypotheses from Wave-Core Theory: The time-stamped core and a comparison of three schemes] (Version 1, December 22, 2026) [Preregistration]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334) OSF registration: https://osf.io/rzmg9 (awaiting approval)
+>
+> Mekaru, M. (2026). *Preregistration of design hypotheses from Wave-Core Theory: The time-stamped core and a comparison of three schemes* (Version 1, December 22, 2026; English translation) [Preregistration]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334) OSF registration: https://osf.io/rzmg9 (awaiting approval)
+
+**Companies and organizations** (v1.1)
+
+> Mekaru, M. (2026). *波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順* [Combining the design hypotheses of Wave-Core Theory with companies and organizations: Proposals by area of work and steps for introduction] (Version 1, December 22, 2026) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *Combining the design hypotheses of Wave-Core Theory with companies and organizations: Proposals by area of work and steps for introduction* (Version 1, December 22, 2026; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+**Guide to proposing applications** (v1.1)
+
+> Mekaru, M. (2026). *応用の提案の手引き――各分野における波核理論の活用法の募集* [A guide to proposing applications: An invitation to find uses of Wave-Core Theory in each field] (Version 1, December 22, 2026) [Guide]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334)
+>
+> Mekaru, M. (2026). *A guide to proposing applications: An invitation to find uses of Wave-Core Theory in each field* (Version 1, December 22, 2026; English translation) [Guide]. Zenodo. https://doi.org/10.5281/zenodo.25519304 (All versions: https://doi.org/10.5281/zenodo.25514334)
+
+To cite the repository as a whole rather than a particular document, use the DOI referring to all versions.
+
+> Mekaru, M. (2026). *Wave-Core Theory (波核理論): Research materials* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25514334
+
+The same bibliographic details are given in machine-readable form in `CITATION.cff`.
 
 ## References
 
