@@ -28,6 +28,6 @@ Mekaru Masatsune (銘苅 将永), independent researcher (not affiliated with a 
 
 Design-stage records such as `designs/` are not current claims. A reading order is in the [README](README.md).
 
-**How to cite.** All versions: 10.5281/zenodo.25514334. v1.0 (Overview, Definitions, Applications and Possibilities, NBIES, and others): 10.5281/zenodo.25514335. v1.1 (adds the Introduction, the preregistration, companies and organizations, and the guide to proposing applications): 10.5281/zenodo.25519304. Version 1.1 of each document is to be included in v1.2 (not yet released); its DOI will be added to the README after release. Forms for each document are in Section 8 of the README.
+**How to cite.** All versions: 10.5281/zenodo.25514334. v1.0 (Overview, Definitions, Applications and Possibilities, NBIES, and others): 10.5281/zenodo.25514335. v1.1 (adds the Introduction, the preregistration, companies and organizations, and the guide to proposing applications): 10.5281/zenodo.25519304. v1.2 (version 1.1 of the six PDF documents): 10.5281/zenodo.25523784. Forms for each document are in Section 8 of the README.
 
 > Mekaru, M. (2026). *Overview of Wave-Core Theory: A method of describing situations with three terms—Core, resonance, and projection* (Version 1; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335

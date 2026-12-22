@@ -4,7 +4,7 @@ Type: guide (a proposed way of using the framework). It is not a report of verif
 
 ## 1. Purpose
 
-This guide sets out a procedure for describing a situation with the three terms of Wave-Core Theory (core, resonance, projection). The procedure is common to use in a conversational AI system and to description by the user alone. The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1 (both also in English translation).
+This guide sets out a procedure for describing a situation with the three terms of Wave-Core Theory (core, resonance, projection). The procedure is common to use in a conversational AI system and to description by the user alone. The definitions of the three terms are given in *Definitions of the Three Central Terms*, version 1.1, and the framework as a whole in *Overview of Wave-Core Theory*, version 1.1 (both also in English translation).
 
 ## 2. Procedure for description
 

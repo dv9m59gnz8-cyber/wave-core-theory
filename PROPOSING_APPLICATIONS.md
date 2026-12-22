@@ -19,7 +19,7 @@ Proposals follow the definitions below. The Japanese sentences are authoritative
 | Resonance (共鳴) | 共鳴とは，核と核が互いに作用し，それぞれに変化が生じることである。 Resonance is the mutual action of cores on one another, through which a change arises in each. |
 | Projection (投影) | 投影とは，外に出るものである。言葉，行い，そして，ものがどう見えるか（見え方）を含む。 Projection is what comes out. It includes words, actions, and how a thing appears. |
 
-The core cannot be observed directly and is inferred from projection. What the definitions exclude, and how the terms differ from existing academic terms, are set out in *Definitions of the Three Central Terms in Wave-Core Theory, Version 1*.
+The core cannot be observed directly and is inferred from projection. What the definitions exclude, and how the terms differ from existing academic terms, are set out in *Definitions of the Three Central Terms in Wave-Core Theory, Version 1.1*.
 
 ## 3. Elements of a proposal
 

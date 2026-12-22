@@ -8,7 +8,7 @@ It is not submitted as a theory of physics. It is not claimed that terms such as
 
 ## 2. What does it claim?
 
-It proposes a method: describing a situation with three terms, core, resonance, and projection. The definitions are given in *Definitions of the Three Central Terms*, version 1. Nothing is claimed about the existence of what the terms refer to (Definitions, abstract).
+It proposes a method: describing a situation with three terms, core, resonance, and projection. The definitions are given in *Definitions of the Three Central Terms*, version 1.1. Nothing is claimed about the existence of what the terms refer to (Definitions, abstract).
 
 ## 3. Is there evidence of an effect?
 

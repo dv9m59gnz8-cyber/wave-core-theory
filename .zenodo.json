@@ -1,0 +1,40 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Wave-Core Theory (波核理論): A Conceptual Framework for Describing Situations with Three Terms — Core, Resonance, and Projection",
+  "creators": [
+    {
+      "name": "Mekaru, Masatsune",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0005-9732-0813"
+    }
+  ],
+  "description": "<p>Wave-Core Theory (波核理論) is a conceptual framework for describing a situation with three terms: core (核), resonance (共鳴), and projection (投影). It is proposed as a method of description and has not been validated as a scientific theory.</p><p>This archive contains the documents of the repository: an introduction for general readers, an overview, definitions of the three terms, applications and possibilities, a document on NBIES (a revised design based on a time-stamped core), a document on applications in companies and organizations, a preregistration, a glossary, a one-page summary, open questions, a guide for proposing applications, a changelog, operating norms, a prompt for conversational AI, and trial records. Japanese versions are authoritative; English versions are translations produced with an AI system.</p><p>Status: not peer reviewed. The design hypotheses are neither implemented nor tested; no experiment has been carried out by the author. The conditions under which each hypothesis would count as failed are stated in advance.</p><p>Documents are licensed under CC BY 4.0 and programs under the MIT License. Files written in 2025 are retained unchanged as a historical record; see docs/errata-2025.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "jpn",
+  "keywords": [
+    "conceptual framework",
+    "human-AI interaction",
+    "conversational AI",
+    "sycophancy",
+    "large language models",
+    "prompt",
+    "continual learning",
+    "value alignment",
+    "preregistration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://osf.io/fd6yv/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://osf.io/rzmg9",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Version numbers of archived releases (v1.0, v1.1, v1.2, ...) are distinct from the version numbers of individual documents. See CHANGELOG.md."
+}
