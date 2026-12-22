@@ -14,6 +14,8 @@
 >
 > 記述が食い違う場合は，現行の文書を優先する。
 >
+> 上の注記は [thread-a-grok-build.md](thread-a-grok-build.md) についてのものである。[figures.ja.md](figures.ja.md) と [figures.md](figures.md) は，2026年11月26日と12月7日の図を収める記録として2026年12月23日に新しく書いたものであり，その扱いは各文書の冒頭と4節による。
+>
 > **Design-stage record (not a current claim)**
 >
 > The document in this folder is a design-stage record, written on 8 December 2026, summarising a public reply thread between the author and a conversational AI system (Grok) on X (formerly Twitter) from 1 to 7 December 2026. The current claims of this repository are set out in the documents listed in Section 3 of the [README](../README.md), in particular the latest versions of the *Overview of Wave-Core Theory* and the *Definitions of the Three Central Terms*. Apart from edits made up to 11 December 2026 to remove personal details and similar information for publication, the document is kept unchanged as a record of the history.
@@ -29,6 +31,8 @@
 > Of the smallest comparison designed in the thread, the baseline measurement on existing dialogue records was later carried out in [experiments/](../experiments/README.md). The other half of the comparison (the condition with the design added) has not been carried out.
 >
 > Where the statements diverge, the current documents take precedence.
+>
+> The note above concerns [thread-a-grok-build.md](thread-a-grok-build.md). [figures.ja.md](figures.ja.md) and [figures.md](figures.md) were newly written on 23 December 2026 as a record holding the figures of 26 November and 7 December 2026; their treatment is set out at the head and in Section 4 of each document.
 
 ---
 
@@ -37,3 +41,5 @@
 | ファイル（File） | 内容（Content） |
 |---|---|
 | [thread-a-grok-build.md](thread-a-grok-build.md) | 返信の連なりの経過，最終の設計の要約，返信の中で挙げられた未解決の点，元の投稿の一覧（英語） / Chronology of the thread, summary of the final design, open points named in the thread, and the list of original posts (English) |
+| [figures.ja.md](figures.ja.md)，[figures.md](figures.md) | 対話型AI（Grok）が返信の中で作成した設計の図五枚の記録と，現行の文書との関係（2026年12月23日に追加。日本語が正本） / Record of five design figures produced by the conversational AI (Grok) in the replies, and their relation to the current documents (added on 23 December 2026; the Japanese version is authoritative) |
+| [images/](images/) | 上の記録の図の画像。対話型AIの出力であり，本リポジトリの CC BY 4.0 の許諾に含めない / Images of the figures in the record above. They are outputs of a conversational AI and are not covered by this repository's CC BY 4.0 licence |
