@@ -28,6 +28,8 @@ What is not claimed: it is not a theory of physics, neuroscience, or consciousne
 - [Prompt for trying the framework with a conversational AI](https://dv9m59gnz8-cyber.github.io/wave-core-theory/wave-core-prompt.md)
 - [Open questions](https://dv9m59gnz8-cyber.github.io/wave-core-theory/OPEN_QUESTIONS.md)
 - [Study 1 test harness (mock-only, no evidential value)](https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/experiments/study1-harness)
+- [Kit for carrying out the cross-field comparison (protocol and tools; never used with human participants)](https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/experiments/cross-field-kit)
+- [Catalogue of situations in which the three terms do not help or may do harm (28 hypotheses, not based on observation)](https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/limits-catalogue.md)
 - [Full text of abstracts for language models](https://dv9m59gnz8-cyber.github.io/wave-core-theory/llms-full.txt)
 
 ## Archives and identifiers
