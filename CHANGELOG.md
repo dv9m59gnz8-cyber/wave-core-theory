@@ -132,6 +132,20 @@ Earlier revisions of md documents (such as the first-round corrections of 22 Dec
 | Ledger of questions | 23 December 2026 | Added a reference to the catalogue under OQ-07 (the question remains open) |
 | README.md, README.ja.md | 23 December 2026 | Added rows for the kit and the catalogue to the list of documents |
 
+### 3.12 Changes after v1.5 (included in v1.6)
+
+The DOI referring to all versions is 10.5281/zenodo.25514334.
+
+| Document | Date | Change |
+|---|---|---|
+| How far do three-term descriptions of the same situation agree across describers? A design for measuring agreement between independent descriptions by people and conversational AI systems, version 1 (docs/wave-core-describer-agreement-v1.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 (cover date 23 December 2026) | A proposal of a measurement design; the measurement has not been carried out. Sets out a design for measuring how far descriptions agree when several describers describe the same situation independently with the three terms. It includes five levels of agreement (actors, cores, resonance, projection, and where disagreements are located), rules for unitizing and a draft coding manual, a chance-corrected coefficient for each level, comparison with a neutral three-term condition and a free-description condition, four kinds of agreement (person–person, AI–AI, person–AI, and repeated runs of the same AI system), the stating of the describer's standpoint as a factor, predictions and conditions of failure, and the values to be fixed before registration. Reports no data and has not been preregistered. Claims neither that three-term descriptions agree nor that they do not. No figures. 22 pages in Japanese, 30 in English |
+| Landing pages for the document (papers/wave-core-describer-agreement-v1.ja.html, .en.html; new), sitemap (sitemap.xml) | 24 December 2026 | Added a Japanese and an English landing page for the document above, giving title, author, version, date, abstract, keywords, and links to the PDFs. The status line states that the document is a proposal of a measurement design and that the measurement has not been carried out. The keywords were assigned for the landing pages and do not appear in the document itself. Added the landing pages and the PDFs to the sitemap |
+| Website home page (index.html, index.ja.html) | 24 December 2026 | Added a row for the document above to the list of documents, and an item on measuring agreement between descriptions to the list of what others are asked to test and propose |
+| Ledger of questions | 24 December 2026 | Added references to the document above under OQ-01 and OQ-02 (the measurement has not been carried out, and the questions remain open) |
+| README.md, README.ja.md | 24 December 2026 | Added one row each to the table of reading order and the list of documents, and a paragraph on how to cite the document above to Section 8.1 |
+| Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added a link to the document above, and its abstract to llms-full.txt |
+| .zenodo.json, CITATION.cff | 24 December 2026 | Added the document above to the description and abstract, and set the version to 1.6 |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.

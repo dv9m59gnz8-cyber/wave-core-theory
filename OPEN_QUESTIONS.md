@@ -21,8 +21,8 @@ This document is an attempt to apply the ideas of the question ledger and the ti
 
 | No. | Question | Date recorded | Source |
 |---|---|---|---|
-| OQ-01 | When several people describe the same situation with the three terms, to what extent do their inferences of cores and resonance agree? No design for examining this agreement exists yet. If they do not agree, the three terms will be judged not to function as shared terms | 2026-12-21 | Definitions, Section 8 (1); Overview, Section 7.3 |
-| OQ-02 | Do descriptions agree when the describers state their standpoints explicitly? | 2026-12-21 | Definitions, Section 8 (9) |
+| OQ-01 | When several people describe the same situation with the three terms, to what extent do their inferences of cores and resonance agree? If they do not agree, the three terms will be judged not to function as shared terms. On 2026-12-24 a document setting out a design for measuring this agreement was placed at [docs/wave-core-describer-agreement-v1.en.pdf](docs/wave-core-describer-agreement-v1.en.pdf). It is a proposal of a measurement design; the measurement has not been carried out, and the question remains open | 2026-12-21 | Definitions, Section 8 (1); Overview, Section 7.3 |
+| OQ-02 | Do descriptions agree when the describers state their standpoints explicitly? The document on a design for measuring agreement between descriptions, placed on 2026-12-24 ([docs/wave-core-describer-agreement-v1.en.pdf](docs/wave-core-describer-agreement-v1.en.pdf)), includes the stating of standpoints as a factor (Section 4.11 of that document). The measurement has not been carried out, and the question remains open | 2026-12-21 | Definitions, Section 8 (9) |
 | OQ-03 | How should the part of a core that does not appear as projection be treated? | 2026-12-21 | Definitions, Section 8 (2) |
 | OQ-04 | By what criterion is a change in a projection inferred to result from action with a particular core? | 2026-12-21 | Definitions, Section 8 (3) |
 | OQ-05 | Should how a thing appears be included in projection, or placed on the side of the core? | 2026-12-21 | Definitions, Section 8 (4); Sections 5.5 and 6.2 |
