@@ -1,0 +1,229 @@
+# Wave-Core Theory (波核理論)
+
+> A proposed framework for describing situations with three terms: core (核), resonance (共鳴), and projection (投影). Author: Mekaru Masatsune (銘苅将永), independent researcher, ORCID 0009-0005-9732-0813. All claims are untested hypotheses; no experiment on the effects of the framework has been carried out. Not peer reviewed. The Japanese texts are authoritative.
+
+Fixed definitions (Japanese originals, with translations):
+
+- 核とは，その人やそのものの，いまの中心軸である。 (The core is the present central axis of a person or a thing.)
+- 共鳴とは，核と核が互いに作用し，それぞれに変化が生じることである。 (Resonance is the mutual action of cores on one another, through which a change arises in each.)
+- 投影とは，外に出るものである。言葉，行い，そして，ものがどう見えるか（見え方）を含む。 (Projection is what comes out. It includes words, actions, and how a thing appears.)
+
+What is not claimed: it is not a theory of physics, neuroscience, or consciousness. Being applicable to many cases is not taken as evidence of validity. Corrections, counter-results, and better proposals are welcome via GitHub Issues.
+
+## Documents (each with Japanese and English versions)
+
+- [Wave-Core Theory and the Time-Stamped Core: An Introduction for General Readers](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-introduction-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-introduction-v1.en.pdf ; Japanese (波核理論と時点つきの核：一般向けの解説) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-introduction-v1.ja.pdf
+- [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-overview-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-overview-v1.en.pdf ; Japanese (波核理論の概要：核・共鳴・投影という三語による場面の記述法) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-overview-v1.ja.pdf
+- [Definitions of the Three Central Terms in Wave-Core Theory: Core, Resonance, and Projection](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/three-central-terms-definitions-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/three-central-terms-definitions-v1.en.pdf ; Japanese (波核理論における三つの中心語の定義) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/three-central-terms-definitions-v1.ja.pdf
+- [Applications and Possibilities of Wave-Core Theory: Combining It with Conversational AI](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-applications-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-applications-v1.en.pdf ; Japanese (波核理論の応用と可能性：対話型AIとの掛け合わせを中心に) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-applications-v1.ja.pdf
+- [NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-nbies-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.en.pdf ; Japanese (NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.ja.pdf
+- [Combining the Design Hypotheses of Wave-Core Theory with Companies and Organizations: Proposals by Area of Work and Steps for Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-organizations-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-organizations-v1.en.pdf ; Japanese (波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-organizations-v1.ja.pdf
+- [A Path by Which Non-Experts Can Help Experts: Procedure and Conditions for Handing Over Hypotheses through Questions, Conversational AI, and Three Shared Terms](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-lay-to-expert-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-lay-to-expert-v1.en.pdf ; Japanese (非専門家が専門家の助けになる経路：問い，対話型AI，共通の三語による仮説の受け渡しの手順と条件) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-lay-to-expert-v1.ja.pdf
+- [Three Terms as a Common Descriptive Scheme Across Fields: Comparison with Existing Frameworks, Distinctive Features and Limitations, and a Design for Testing](https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-cross-field-v1.en.html): English PDF https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-cross-field-v1.en.pdf ; Japanese (分野をまたぐ共通の記述の型としての三語：既存の枠組みとの比較，独自の点と限界，検証の設計) https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-cross-field-v1.ja.pdf
+
+## Summary and use
+
+- [One-page summary (English)](https://dv9m59gnz8-cyber.github.io/wave-core-theory/SUMMARY.md)
+- [One-page summary (Japanese)](https://dv9m59gnz8-cyber.github.io/wave-core-theory/SUMMARY.ja.md)
+- [Prompt for trying the framework with a conversational AI](https://dv9m59gnz8-cyber.github.io/wave-core-theory/wave-core-prompt.md)
+- [Open questions](https://dv9m59gnz8-cyber.github.io/wave-core-theory/OPEN_QUESTIONS.md)
+- [Study 1 test harness (mock-only, no evidential value)](https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/experiments/study1-harness)
+- [Full text of abstracts for language models](https://dv9m59gnz8-cyber.github.io/wave-core-theory/llms-full.txt)
+
+## Archives and identifiers
+
+- Zenodo, all versions: https://doi.org/10.5281/zenodo.25514334
+- OSF project: https://osf.io/fd6yv/
+- Source repository: https://github.com/dv9m59gnz8-cyber/wave-core-theory
+- Issues (corrections and results): https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues
+
+---
+
+# Wave-Core Theory: One-Page Summary
+
+Mekaru Masatsune (銘苅 将永), independent researcher (not affiliated with a university or research institution). ORCID iD: [0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813). 22 December 2026. Not peer reviewed. AI-produced translation; the Japanese version, [SUMMARY.ja.md](SUMMARY.ja.md), is authoritative.
+
+**What it is.** Wave-Core Theory is a conceptual framework for describing any situation with three terms. It is proposed as a method of description and has not been validated as a scientific theory. The fixed definitions are the Japanese sentences.
+
+> Core (核): The core is the present central axis of a person or a thing.  
+> Resonance (共鳴): Resonance is the mutual action of cores on one another, through which a change arises in each.  
+> Projection (投影): Projection is what comes out. It includes words, actions, and how a thing appears.
+
+**What is claimed.** A core cannot be observed directly; only projections pass between parties. The framework proposes the view that some discrepancies in communication arise from mistaking a projection for the core itself. Placing several cores in one situation (*multiple cores*) is considered to make it possible to describe cores that are not being referred to in a judgement.
+
+**What is not claimed.** It is not a theory of physics, neuroscience, or consciousness, and it is not claimed that terms such as "wave" or "resonance" correspond to physical mechanisms. Because the terms are broadly defined, the fact that they can be applied is not taken as grounds for validity. Such statements in the 2025 documents were withdrawn in the errata.
+
+**Main hypotheses.** For the design of conversational AI, three schemes for handling a record of the core are compared: always fixed (F), confirmed every turn (R), and fixed only for now (H). Scheme H keeps the core fixed only while its confirmation remains valid and re-confirms only the parts showing signs of change. The predictions are that H, compared with F and R, reduces the cost up to the end of a task (N1), increases responses that are both useful and new (N2), and both resists manipulation and follows legitimate change in values (N4).
+
+**Status of verification.** All designs and hypotheses are unimplemented and untested. No experiment on the effects of the framework has been carried out. Only a descriptive tabulation of the author's dialogue records and small trials of a prompt can be reported. A plan for testing the hypotheses above was fixed before execution, published as a preregistration, and submitted to OSF (https://osf.io/rzmg9, awaiting approval). It is published for third parties to conduct; the author has no plan to conduct it.
+
+**Map of the documents.**
+
+| Purpose | Documents |
+|---|---|
+| The whole picture | [Introduction for General Readers](docs/wave-core-introduction-v1.en.pdf); [Overview](docs/wave-core-overview-v1.en.pdf) |
+| Meaning of the terms | [Definitions](docs/three-central-terms-definitions-v1.en.pdf), [glossary](docs/glossary.md) |
+| Design hypotheses | [Applications and Possibilities](docs/wave-core-applications-v1.en.pdf); [NBIES](docs/wave-core-nbies-v1.en.pdf); [Companies and organizations](docs/wave-core-organizations-v1.en.pdf) |
+| Testing and proposing | [Preregistration](preregistration-nbies/README.md); [Guide to proposing applications](PROPOSING_APPLICATIONS.md); [Open questions](OPEN_QUESTIONS.md) |
+| Trying it out | [Prompt](wave-core-prompt.md); [Guide to use](HOW_TO_USE.md) |
+
+Design-stage records such as `designs/` are not current claims. A reading order is in the [README](README.md).
+
+**How to cite.** All versions: 10.5281/zenodo.25514334. v1.0 (Overview, Definitions, Applications and Possibilities, NBIES, and others): 10.5281/zenodo.25514335. v1.1 (adds the Introduction, the preregistration, companies and organizations, and the guide to proposing applications): 10.5281/zenodo.25519304. v1.2 (version 1.1 of the six PDF documents): 10.5281/zenodo.25523784. Forms for each document are in Section 8 of the README.
+
+> Mekaru, M. (2026). *Overview of Wave-Core Theory: A method of describing situations with three terms—Core, resonance, and projection* (Version 1; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335
+
+
+---
+
+# 波核理論：一頁の要約
+
+銘苅 将永（Mekaru Masatsune），独立研究者（大学・研究機関には所属していない）。ORCID iD：[0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)。2026年12月22日。査読は受けていない。English: [SUMMARY.md](SUMMARY.md)
+
+**何か。** 波核理論は，任意の場面を三語で記述するための概念枠組みである。記述法の提案であり，科学理論としての検証は経ていない。
+
+> 核とは，その人やそのものの，いまの中心軸である。  
+> 共鳴とは，核と核が互いに作用し，それぞれに変化が生じることである。  
+> 投影とは，外に出るものである。言葉，行い，そして，ものがどう見えるか（見え方）を含む。
+
+**主張すること。** 核は直接には観察できず，主体の間で授受されるのは投影のみである。意思疎通上の齟齬の一部は，投影を核そのものと混同することに起因する，という見方を提案する。一つの場面に複数の核を置く見方（多核）によって，判断の際に参照されていない核を記述できる，と考える。
+
+**主張しないこと。** 物理学，脳科学，意識についての理論ではない。「波」「共鳴」等の語が物理的な機構に当たるとは主張しない。三語は定義が広いため，当てはまったこと自体は妥当性の根拠としない。2025年の文書の該当する記述は，正誤表で取り下げた。
+
+**主な仮説。** 対話型AIの設計について，核の記録の扱い方を三つの方式で比べる。いつも固定（F），毎回確認（R），いまだけ固定（H）である。いまだけ固定（H）は，確認が有効な間だけ核を固定し，変化の兆候のある部分だけを再確認する。予想は，H が F と R より，課題の終了までの費用を小さくし（N1），役に立ちかつ新しい応答を増やし（N2），誘導に耐えつつ正当な価値の変化に追従する（N4），というものである。
+
+**検証の状況。** 設計と仮説は，いずれも未実装かつ未検証である。枠組みの効果を調べた実験は行っていない。報告できるのは，著者の対話記録の記述的な集計と，プロンプトの小規模な試行に限られる。上の仮説の検証計画は，実施前に固定して事前登録として公開し，OSF に提出した（https://osf.io/rzmg9 ，承認待ち）。著者に実施の予定はなく，第三者による実施と追試のために公開する。
+
+**文書の地図。**
+
+| 目的 | 文書 |
+|---|---|
+| 全体を知る | [一般向けの解説](docs/wave-core-introduction-v1.ja.pdf)，[概要](docs/wave-core-overview-v1.ja.pdf) |
+| 語の意味を知る | [定義](docs/three-central-terms-definitions-v1.ja.pdf)，[用語集](docs/glossary.ja.md) |
+| 設計仮説を知る | [応用と可能性](docs/wave-core-applications-v1.ja.pdf)，[NBIES](docs/wave-core-nbies-v1.ja.pdf)，[企業・組織](docs/wave-core-organizations-v1.ja.pdf) |
+| 検証する，提案する | [事前登録](preregistration-nbies/README.ja.md)，[応用の提案の手引き](PROPOSING_APPLICATIONS.ja.md)，[問いの帳](OPEN_QUESTIONS.ja.md) |
+| 使ってみる | [プロンプト](wave-core-prompt.ja.md)，[使用の手引き](HOW_TO_USE.ja.md) |
+
+`designs/` などの設計段階の記録は，現行の主張ではない。読む順序は [README](README.ja.md) に示す。
+
+**引用の仕方。** すべての版を指す DOI は 10.5281/zenodo.25514334 である。v1.0（概要，定義，応用と可能性，NBIES など）は 10.5281/zenodo.25514335，v1.1（一般向けの解説，事前登録，企業・組織，応用の提案の手引きを追加）は 10.5281/zenodo.25519304 である。六つの PDF 文書の第1.1版を収めた v1.2 は 10.5281/zenodo.25523784 である。文書ごとの書き方は README 8節に示す。
+
+> 銘苅将永（2026）．*波核理論の概要：核・共鳴・投影という三語による場面の記述法*（第1版，2026年12月21日）［概説］．Zenodo．https://doi.org/10.5281/zenodo.25514335
+
+
+---
+# Abstracts
+
+
+## Wave-Core Theory and the Time-Stamped Core: An Introduction for General Readers
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-introduction-v1.en.html
+
+This paper is a short summary, for first-time readers, of four documents already published on Wave-Core Theory (波核理論): the Overview, the Definitions, the Applications and Possibilities, and NBIES. Wave-Core Theory is a proposed framework for describing a situation with three terms, "core", "resonance", and "projection"; it is not a validated scientific theory. It states the definitions, the idea of fixing the core "only for now" (the time-stamped core), and two central hypotheses, and sets out conditionally what may become possible if they are supported, in seven areas, together with what has not yet been checked and the relation to public research goals and to visions of the future published by companies. Status: not implemented; not tested. No experiment on the effects of Wave-Core Theory has ever been carried out.
+
+## 波核理論と時点つきの核：一般向けの解説
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-introduction-v1.ja.html
+
+本稿は，波核理論（Wave-Core Theory）についてすでに公開した四つの文書（『概要』『定義』『応用と可能性』『NBIES』）の内容を，初めて読む人に向けて短くまとめたものである。波核理論は，ある場面を「核」「共鳴」「投影」の三語で記述するための枠組みの提案であり，検証された科学理論ではない。本稿は，三語の定義，核を「いまだけ固定する」という考え方（時点つきの核），それにもとづく二つの中心仮説を述べ，仮説が支持された場合に開かれうる可能性を七つの場について条件つきで示す。あわせて，まだ確認されていないことと，公的な研究目標および企業が公表した将来像との関係を述べる。ここに述べる設計と仮説は，いずれも未実装かつ未検証であり，波核理論の効果を調べる実験は一度も行っていない。
+
+
+## Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-overview-v1.en.html
+
+This paper gives an overview of the present form of Wave-Core Theory (波核理論) for first-time readers. Wave-Core Theory is a method of describing a situation with three terms: "core" (the present central axis of a person or a thing), "resonance" (the mutual action of cores on one another, through which a change arises in each), and "projection" (what comes out) (hereafter, the framework). It is not a validated scientific theory but a proposal of a framework for description. This paper presents the definitions of the three terms together with what the definitions exclude, and describes the relations among the three terms, the view that places several cores in one situation (multiple cores), the character of the framework, and its commonalities with and differences from existing ideas. The materials are the author's conversation records with ChatGPT (601 conversations, 27 March 2025 to 15 March 2026), the operating norms set by the author (preamble and 16 articles, v1.0, 8 February 2026), records of use (May to December 2026; the items concerning the definitions date from October onward), and the author's supplementary statements of 20 and 21 December 2026. No experiment has been carried out. The only quantitative results that can be reported at present are a descriptive tabulation of 103 long conversations (10,730 user turns), which does not show any effect of the framework. This paper outlines a procedure for checking whether the framework is useful and the conditions under which it will be judged not useful (Section 7). It also sets out what the author aims at and proposals for application (Section 8), none of which has been checked.
+
+## 波核理論の概要：核・共鳴・投影という三語による場面の記述法
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-overview-v1.ja.html
+
+本稿は，波核理論（Wave-Core Theory）の現在の形を，初めて読む人に向けて概説する。波核理論は，ある場面を「核」（その人やそのものの，いまの中心軸），「共鳴」（核と核が互いに作用し，それぞれに変化が生じること），「投影」（外に出るもの）の三語で記述する方法である（以下，枠組みと呼ぶ）。検証された科学理論ではなく，記述のための枠組みの提案である。本稿は，三語の定義と，定義に含めないものを示し，三語の関係，一つの場面に複数の核を置く見方（多核），枠組みの性格，既存の考え方との共通点と相違点を述べる。材料は，著者とChatGPTとの対話記録（2025年3月27日から2026年3月15日までの601会話），著者が定めた運用規範（前文と16条，v1.0，2026年2月8日），運用の記録（2026年5月から12月。定義に関わるのは10月以降の項），および2026年12月20日と21日の著者の補足である。実験は一度も行っていない。現時点で数量として報告できるのは，長い会話103件（利用者の発言10,730件）の記述的な集計だけであり，これは枠組みの効果を示すものではない。本稿は，枠組みが有用かどうかを確認する手順の概略と，有用でないと判断する条件を示す（7節）。著者がめざすものと応用の提案も記すが（8節），いずれも確認していない。
+
+
+## Definitions of the Three Central Terms in Wave-Core Theory: Core, Resonance, and Projection
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/three-central-terms-definitions-v1.en.html
+
+This paper sets out the definitions of the three terms used in Wave-Core Theory (波核理論): "core" (核), "resonance" (共鳴), and "projection" (投影). Wave-Core Theory is a proposed framework for describing situations and is not a validated scientific theory. What this paper defines is the use of words; it makes no claim about the existence of what the words refer to. The definitions were set from four sources: the operating norms set by the author (preamble and 16 articles; v1.0, 8 February 2026); the records of use concerning how the framework is used (35 items in all, 18 May to 4 December 2026, of which items 2, 3, 4, 5, 13, 18, and 34 were used); the author's supplementary statements of 20 and 21 December 2026; and the reading records of the conversation records. For each term, the general senses, the initial definition, the subsequent revisions, the current definition, and what the definition excludes are given in that order. The main points of the current definitions are that the core is the present central axis and is not fixed; that resonance is the mutual action of cores on one another and is described as a chain, without being cut out to two parties or to one point in time; and that projection is not the core itself, but without projection no next core arises. To this, the paper adds the placement that the core cannot be observed directly and is inferred from projections. This placement is not the author's own statement but this paper's interpretation. The paper also reads the three terms not as three separate kinds of things but as three aspects of one event as seen from each standpoint. This too is this paper's interpretation. What this paper defines is the minimal common part maintained across standpoints and fields. Whether descriptions using the three terms agree regardless of who makes them has not yet been examined. Section 6.4 records what has been confirmed from the conversation records about how the framework and its name came about.
+
+## 波核理論における三つの中心語の定義
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/three-central-terms-definitions-v1.ja.html
+
+本稿は，波核理論で用いる三つの語，「核」「共鳴」「投影」の定義を定める。波核理論は，場面を記述するための枠組みの提案であり，検証された科学理論ではない。本稿が定めるのは語の使い方であり，語が指すものの実在については何も主張しない。定義は，四つの資料から定めた。著者が定めた運用規範（前文と16条。v1.0，2026年2月8日），枠組みの使い方についての運用の記録（全35項，2026年5月18日から12月4日。このうち第2，3，4，5，13，18，34項を用いた），2026年12月20日と21日の著者の補足，および対話記録の読み取り記録である。各語について，一般的な語義，当初の定義，その後の修正，現在の定義，定義に含めないものを順に示す。現在の定義の要点は，核がいまの中心軸であり固定されていないこと，共鳴が核と核の互いの作用であり，二者や一時点に切り取らず連なりとして記述すること，投影は核そのものではないが投影がなければ次の核は生じないこと，である。本稿はこれに，核は直接には観察できず投影から推定される，という位置づけを加えた。この位置づけは著者の発言そのものではなく，本稿の解釈である。また，三語を三種類の別々のものではなく，一つの出来事を立場ごとに見た三つの側面として読む。これも本稿の解釈である。本稿が定めるのは，立場や分野をまたいで保たれる最小限の共通部分である。三語を用いた記述が，記述する人によらず一致するかどうかは，まだ調べていない。6.4節には，枠組みと名の成り立ちについて，対話記録から確認されたことを記す。
+
+
+## Applications and Possibilities of Wave-Core Theory: Combining It with Conversational AI
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-applications-v1.en.html
+
+This paper sets out hypotheses for applying the three terms of Wave-Core Theory (波核理論), namely "core", "resonance", and "projection", to the design and operation of conversational AI systems, and casts them in a form that can be tested. Wave-Core Theory is a proposed framework for describing situations; it is not a validated scientific theory. The centre of this paper is the design of a "record of the pair core": a record, kept for each pair of a user and an AI, of the items both have confirmed. The paper proposes that entry into and exit from this record be governed by the user's consent and retraction; that a user's "no" be treated as applying only to that moment and that path; that the AI behave differently in the early stage, when few items have been confirmed, and in the later stage, when confirmations have accumulated; and that re-confirmation of confirmed parts be omitted so that processing is allocated to new parts. It also describes a procedure that, by counting the cores of stakeholders who are not present, restrains overreaching actions intended for the user's benefit; a handling of time that prevents past confirmations from becoming permanent premises; and a view of sycophancy as a confusion of projection with core. These proposals are mapped onto the layers of instructions, context assembly, retrieval, multi-agent collaboration, tool execution, evaluation, and learning from human evaluation, and for each layer a table states what is added, what is expected to change, and what would have to be measured to test it. Seven predictions are stated, together with the comparison conditions and the conditions under which each prediction will be judged to have failed. Comparisons are made between conditions at matched points in the work, so that changes that can occur without intervention (in the author's records, AI responses tended to be shorter in the later part of long conversations) are not mistaken for effects. The criteria for a difference, the number of runs, and how the user role is set are to be fixed in a preregistration before execution. Applications to education, interpersonal support, workplaces and organizations, and AI design and safety are likewise stated as hypotheses. The paper contains no experimental results, and none of the effects described has been tested.
+
+## 波核理論の応用と可能性：対話型AIとの掛け合わせを中心に
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-applications-v1.ja.html
+
+本稿は，波核理論（Wave-Core Theory）の三語，すなわち「核」「共鳴」「投影」を対話型AIの設計と運用に掛け合わせる場合の応用の仮説を示し，それを検証可能な形に落とし込む。波核理論は場面を記述するための枠組みの提案であり，検証された科学理論ではない。本稿の中心は，利用者とAIの組ごとに，双方が確認した事項を記録する「組の核の記録」の設計である。本稿は，この記録への出入りを利用者の同意と取り消しによって定めること，利用者の「否」をその時点とその経路に限って扱うこと，確認の少ない初期と確認の蓄積した後期とでAIの振る舞いを変えること，確認済みの部分の再確認を省いて処理の量を新しい部分に配分することを提案する。あわせて，その場にいない利害関係者の核を数に入れることで，利用者のためを意図した越権の行為を抑える手続き，過去の確認を永続的な前提としないための時点の扱い，および迎合（sycophancy）を投影と核の混同として記述する見方を述べる。これらを，指示文，文脈の組み立て，検索，複数のエージェントの協働，道具の実行，評価，人の評価による学習の各層に対応づけ，層ごとに，何を入れ，何が変わると予想され，何を測れば検証できるかを表に示す。予想を七つ置き，比較の条件と，予想が外れたと判断する条件を示す。比較は条件どうしを同じ作業の位置でそろえて行い，介入がなくても生じうる変化（著者の記録では，長い会話の後半でAIの返答が短くなる傾向が見られた）を効果と取り違えない手順をとる。差の基準，回数，利用者役の定め方は，実施の前の事前登録で定める。教育，対人支援，職場と組織，AIの設計と安全への応用も，いずれも仮説として述べる。本稿に実験の結果は含まれず，示した効果はいずれも検証されていない。
+
+
+## NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-nbies-v1.en.html
+
+This paper records the origin and content of NBIES (Non-Breaking Internal Execution Structure) as a case of a working method in which a non-specialist's questions, combined with a conversational AI system and the framework of Wave-Core Theory, may yield design hypotheses that specialists can examine. The original structure, presented by a conversational AI in a public dialogue in November 2026, keeps a frozen core and updates only the periphery by projecting gradients onto the direction orthogonal to the core. We recompute all of its formulas and numerical examples and identify several errors. Building on the author's revision that restricts the fixity of the core to the present moment, we propose a revised structure in which each core item carries a time and a strength of confirmation; protection is provided by a soft projection that weakens as that strength decays; deviations are triaged into three tiers; a question ledger retains deviations; and drift of the AI is distinguished from change in the user. We advance two central hypotheses. First, treating the core as fixed while its confirmation is valid and re-confirming only parts that show signs of change may yield a total cost lower than both always fixing the core (scheme F) and re-confirming it at every turn (scheme R). Second, retaining deviations as questions may make candidate new possibilities, and responses to what users actually seek, easier to obtain. We also outline implementation with low-rank adaptation and computation reuse, and applications to value axes, education, and the range of choice. Nothing has been implemented or tested; refutation conditions and experimental designs are provided.
+
+## NBIES：一般の問い，対話型AI，波核理論の掛け合わせから生じた設計仮説とその経緯
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-nbies-v1.ja.html
+
+本稿は，専門家でない者の問いを対話型AIと波核理論の枠組みとによって掛け合わせると，専門家が検討しうる設計仮説が生じうる，という進め方の一事例として，NBIES（非破壊的内部実行構造）の成立の経緯と内容を記録する。原形は，2026年11月に公開の対話の中で対話型AIが示した構造であり，凍結した核を保ちつつ，核と直交する方向への勾配の射影によって周辺だけを更新する。本稿は原形の数式と数値例をすべて計算し直し，複数の誤りを特定した。著者による核の固定を現在時点に限る修正を受けて，本稿は，核に確認の時点と強さをもたせ，強さの減衰に応じて保護を弱める軟らかい射影，ずれの三段の振り分け，ずれを保持する問いの帳，および対話型AIの逸脱と利用者の変化の区別からなる改良版を提案する。中心仮説は二つである。第一は，確認が有効な間は核を固定として扱い，変化の兆候のある部分だけを再確認すれば，費用が，核をいつも固定する方式（方式F）と毎回確認する方式（方式R）の双方より小さくなりうる，というものである。第二は，ずれを問いとして保持すれば，新しい可能性の候補と，利用者が実際に求める事柄への応答とが得やすくなりうる，というものである。あわせて，低ランクの適応と計算の再利用への実装の骨子，ならびに価値の軸，教育，選択の幅への応用を示す。いずれも未実装かつ未検証であり，反証の条件と実験の設計を付す。
+
+
+## Combining the Design Hypotheses of Wave-Core Theory with Companies and Organizations: Proposals by Area of Work and Steps for Introduction
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-organizations-v1.en.html
+
+This paper sets out, area of work by area of work, how the design hypotheses presented in the published documents on Wave-Core Theory (波核理論) — the Overview, the Definitions, the Applications and Possibilities, NBIES, the Introduction for general readers, and the Preregistration — might be combined with the work of companies and organizations. Five design elements are treated: the "time-stamped core", which holds each confirmed item with the time and strength of its confirmation; "fixing only for now", which treats the core as fixed only while a confirmation remains valid; the "three-tier triage of deviations", which sorts deviations between new input and the core by size and repetition; the "question ledger", which keeps moderate deviations as questions; and "nondestructive updating", which never deletes the record but only moves the status of its items. Seven areas of work are considered: conversational AI for customer service, internal knowledge management, product development and new business, the running cost of conversational AI, AI governance, people and organization, and businesses that provide education or training. For each area the paper states the present problem, how the design elements are used and the form of the data, the effects that may be expected if the hypotheses are supported, the measures to be taken, and the limitations and dangers. It also sets out an order of introduction that starts from small trials, the relation to the preregistration, review of internal ethics and of laws, and common dangers and their remedies: personal information, consent, conversion to surveillance, imposition of values, manipulation of measures, and the location of responsibility. The designs and hypotheses in this paper are, without exception, not implemented and not tested, and the paper does not estimate the size of any effect. Strengths and limitations of this paper
+• It makes the published design hypotheses concrete for each area of work, down to the level of data forms, outline procedures, and measures, and attaches the numbers of the related hypotheses and predictions.
+• For each area it gives limitations, dangers, and remedies with the same weight as the expected effects.
+• Limitation: the designs and hypotheses in this paper are, without exception, not implemented and not tested. No experiment examining the effects of Wave-Core Theory has ever been carried out.
+• Limitation: most of the mappings between areas of work and hypotheses are new in this paper and involve one more step of inference than the hypotheses in the source documents.
+• Limitation: the author has not worked with any particular company or organization, and the paper is not based on materials from actual operations. Industries are named only in general terms.
+
+## 波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-organizations-v1.ja.html
+
+本稿は，波核理論（Wave-Core Theory）について公開済みの文書（『概要』『定義』『応用と可能性』『NBIES』『一般向けの解説』『事前登録』）に示された設計仮説を，企業や組織の業務にどのように掛け合わせうるかを，業務の場ごとに示す。扱う設計要素は，確認の時点と強さをもつ「時点つきの核」，確認が有効なあいだだけ核を固定として扱う「いまだけ固定」，新しい入力と核とのずれを大きさと繰り返しに応じて分ける「ずれの三段の振り分け」，中程度のずれを問いとして残す「問いの帳」，記録を消さずに状態だけを移す「非破壊の更新」の五つである。業務の場として，顧客対応の対話型AI，社内の知識の管理，製品開発と新規事業，対話型AIの運用費，AIの統治，人材と組織，教育や研修を提供する事業の七つを取り上げ，場ごとに，現状の課題，設計要素の用い方とデータの形，仮説が支持された場合に見込まれる効果，測る指標，限界と危険を述べる。あわせて，小さな試行から始める導入の順序，事前登録との関係，社内の倫理と法令の確認，および個人情報，同意，監視への転用，価値の押しつけ，指標の操作，責任の所在という共通の危険とその手当てを示す。本稿の設計と仮説は，いずれも未実装かつ未検証であり，効果の大きさを推定するものではない。本稿の強みと限界
+• 公開済みの設計仮説を，業務の場ごとに，データの形，手順の骨子，測る指標の水準まで具体化し，関係する仮説と予想の番号を付す。
+• 効果の見込みと同じ重さで，限界と危険，およびそれらへの手当てを場ごとに示す。
+• 限界：本稿の設計と仮説は，いずれも未実装かつ未検証である。波核理論の効果を調べる実験は一度も行っていない。
+• 限界：業務の場と仮説との対応づけの多くは本稿で新たに行ったものであり，もとの文書の仮説そのものより一段推測を含む。
+• 限界：著者は特定の企業や組織と協力しておらず，実際の業務の資料に基づいていない。業種は一般名でのみ記す。
+
+
+## A Path by Which Non-Experts Can Help Experts: Procedure and Conditions for Handing Over Hypotheses through Questions, Conversational AI, and Three Shared Terms
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-lay-to-expert-v1.en.html
+
+This paper addresses whether a person without specialist knowledge can make a contribution that experts find worth examining, and if so, under what conditions. Taking one case concerning the design of conversational AI (the NBIES document) as material for observation, it formulates the path by which a non-expert's question reaches the entry point of expert testing as four actors (questioner, conversational AI, shared terms, expert), six stages (raising the question, description by the three terms, mapping, checking and correcting, formulation, handing over), and five gates placed between the stages. As the shared terms it uses the three terms of Wave-Core Theory (core, resonance, projection). It then presents, as the conceptual model q(1−φ)B > a + b·u, the condition under which the expected net value of a hand-over is positive from the expert's side, and discusses which term of this inequality each stage of the procedure acts on. From this model it follows that a conversational AI's mapping that has not been checked can, while polishing the form, increase the number of unconfirmed claims the expert must check, and so can add to the expert's burden even when the question is good. The paper further presents a procedure that anyone can reproduce, as the work of each stage, the records to keep, the gates, and example requests to a conversational AI; and it sets out forms of failure and countermeasures, derived applications to education, frontline work, assistive technology, local problems, reports on AI safety, and others, and a comparative design with refutation conditions for testing the effectiveness of the path. Every claim of this paper is a hypothesis, and the effectiveness of the path has not been measured. The case is a single one, and no result of testing by experts has yet been obtained.
+
+## 非専門家が専門家の助けになる経路：問い，対話型AI，共通の三語による仮説の受け渡しの手順と条件
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-lay-to-expert-v1.ja.html
+
+専門の知識をもたない者が，専門家にとって検討に値する寄与をなしうるか，なしうるとすればどのような条件のもとでか，という問いを扱う。本稿は，対話型AIの設計についての一つの事例（『NBIES』）を観察の材料として，非専門家の問いが専門家の検証の入口に届くまでの経路を，四つの担い手（問う者，対話型AI，共通の語，専門家），六つの段（問いの発生，三語による記述，写し，点検と修正，定式化，受け渡し），および段の間に置く五つの関門として定式化する。共通の語には，波核理論の三語（核，共鳴，投影）を用いる。次に，専門家の側から見た受け渡しの期待の正味の値が正となる条件を，概念のモデル q(1−φ)B ＞ a＋b·u として示し，手順の各段がこの不等式のどの項に作用するかを論じる。このモデルから，点検を経ない対話型AIの写しは，体裁を整えると同時に専門家が確認すべき未確認の主張を増やし，問いがよい場合にも専門家の負担を増しうる，という帰結が導かれる。さらに，誰でも再現できる手順を，各段の作業，残す記録，関門，対話型AIへの依頼文の例として示し，失敗の形と対策，教育，現場の業務，支援技術，地域の課題，AIの安全性の報告等への派生の応用，および経路の有効性を検証するための比較の設計と反証の条件を述べる。本稿の主張はすべて仮説であり，経路の有効性は測定されていない。事例は一件であり，専門家による検証の結果はまだ得ていない。
+
+
+## Three Terms as a Common Descriptive Scheme Across Fields: Comparison with Existing Frameworks, Distinctive Features and Limitations, and a Design for Testing
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-cross-field-v1.en.html
+
+When people from different fields discuss the same situation, differences in the meanings of words and in assumptions make it time-consuming to identify what, exactly, they disagree about. Common schemes intended for use across fields have repeatedly been proposed in response to this difficulty. This paper positions the three terms of Wave-Core Theory (core, resonance, projection) as one such scheme, namely a pair consisting of a small number of terms for describing situations and a procedure for applying them (a descriptive scheme), and compares it with existing frameworks. The comparison covers general system theory and cybernetics, boundary objects, trading zones and interactional expertise, shared mental models, common ground in conversation, pattern languages, ontologies, the social-ecological systems framework, and computational thinking, and it also reviews what research on analogy and transfer shows about the difficulty of carrying schemes across fields. The comparison shows that each element of the three terms has precedents, and that what this paper can claim as distinctive is limited to a combination: few terms, explicit time, a symmetry that counts the describer as a core, coupling to a confirmation procedure and a reference implementation, and a testing design that states the form of its failure conditions in advance (values not yet fixed). The paper then defines a formal representation of three-term descriptions and four kinds of disagreement (of core, resonance, projection, and words), and illustrates what the three terms are expected to change in cross-field situations with three fictitious examples: hospital discharge planning, software requirements, and school and family. It posits four mechanisms (decomposition by actor, writing the other's core, cross-checking projections, and meanings specific to the words) and lists failure modes and countermeasures. Finally, it presents a design in which pairs from different fields search for disagreements embedded in cases, comparing a three-term condition with a free-description condition and with a neutral three-term condition (state, interaction, output) matched in number of terms, length of definitions, and form of questions. The comparison with the neutral terms distinguishes effects specific to the three terms from effects of the structure of three questions. The design includes rules for constructing materials, a coding manual, inter-rater agreement, analysis by Comparison and testing design (hypotheses), version 1, 2026-12-23 mixed models with crossed random effects, equivalence testing, the determination of sample size, and ethics, with the description form and the coding manual given as appendices. Five derived studies are proposed, including one in which a conversational AI joins as a third participant. None of the claims of this paper has been tested.
+
+## 分野をまたぐ共通の記述の型としての三語：既存の枠組みとの比較，独自の点と限界，検証の設計
+
+https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-cross-field-v1.ja.html
+
+分野の異なる者が同じ場面について話すとき，語の意味と前提の違いのために，何が食い違っているのかを特定するまでに時間を要する。この困難に対し，分野をまたいで用いる共通の型は，これまでにも繰り返し提案されてきた。本稿は，波核理論の三語（核，共鳴，投影）を，そうした型の一つ，すなわち場面を記述するための少数の語とその当てはめの手順の組（記述の型）として位置づけ，既存の枠組みと比較する。比較の相手は，一般システム理論とサイバネティクス，境界物，交易圏と相互行為的専門性，共有メンタルモデル，会話における共通基盤，パターン言語，オントロジー，社会生態系の枠組み，計算論的思考であり，あわせて，類推と転移の研究が示す，分野をまたぐ転用の難しさを整理する。比較の結果，三語の個々の要素にはいずれも先例があり，本稿が独自の点として主張しうるのは，語の少なさ，時点の明示，記述する者自身を核に数える対称性，確認の手順と参照実装への結合，および外れの条件の形を前もって示す検証の設計（数値は未固定）の組み合わせに限られることを示す。次に，三語による記述の形式と，食い違いの四つの種類（核，共鳴，投影，語）を定義し，三語が分野をまたぐ場面で何を変えると予想されるかを，退院の調整，ソフトウェアの要件，学校と家庭の三つの架空の例で示す。予想を導く機序として，行為者ごとの分解，相手の核を書くこと，投影の照合，語の固有の意味の四つを仮定し，失敗の形と対策を挙げる。最後に，分野の異なる二人組が埋め込まれた食い違いを見つける課題を用い，三語の条件を，自由記述の条件，および語の数と定義の長さと問いの形をそろえた中立の三語（状態，相互作用，出力）の条件と比べる検証の設計を示す。中立の三語との比較により，効果が三語に固有のものか，三つの問いという構造によるものかを区別できる。設計には，材料の作り方，符号化の手引き，評価者の一致，交差した変量効果を持つ混合モデルによる分析，同等性の判定，標本の大きさの決め方，倫理を含め，記入用紙と符号化の手引きを付録として示す。あわせて，対話型AIを第三の参加者とする研究など五つの派生の研究を提案する。本稿の主張はいずれも検証されていない。
