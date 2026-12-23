@@ -117,7 +117,7 @@ Earlier revisions of md documents (such as the first-round corrections of 22 Dec
 | GitHub Discussions (new) | 23 December 2026 | Opened a discussion space in the repository for questions, counter-examples, criticism, results, and better proposals; concrete tasks remain in Issues |
 | .zenodo.json, CITATION.cff | 23 December 2026 | Added the new documents to the description and abstract, added keywords on interdisciplinary communication, and set the version to 1.4 |
 
-### 3.11 Changes after v1.4 (to be included in the next release)
+### 3.11 Changes after v1.4 (included in v1.5)
 
 | Document | Date | Change |
 |---|---|---|
