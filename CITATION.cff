@@ -8,12 +8,12 @@ authors:
     affiliation: "Independent researcher"
     orcid: "https://orcid.org/0009-0005-9732-0813"
 doi: 10.5281/zenodo.25514334
-version: "1.3"
-date-released: 2026-12-22
+version: "1.4"
+date-released: 2026-12-23
 license: CC-BY-4.0
 repository-code: "https://github.com/dv9m59gnz8-cyber/wave-core-theory"
 url: "https://osf.io/fd6yv/"
-abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory; not peer reviewed. Includes an introduction for general readers, an overview, definitions, applications and possibilities, a document on NBIES (a revised design based on a time-stamped core), a document on applications in companies and organizations, a preregistration, a glossary, a one-page summary, open questions, a guide for proposing applications, an implementation guide for engineers with a reference implementation, a paper on a path by which non-experts can help experts, a changelog, operating norms, a prompt for conversational AI, and trial records. The design hypotheses are neither implemented nor tested. Documents are licensed under CC BY 4.0 and programs under the MIT License."
+abstract: "A conceptual framework for describing situations with three terms: core, resonance, and projection. Proposed as a method of description; not validated as a scientific theory; not peer reviewed. Includes an introduction for general readers, an overview, definitions, applications and possibilities, a document on NBIES (a revised design based on a time-stamped core), a document on applications in companies and organizations, a preregistration, a glossary, a one-page summary, open questions, a guide for proposing applications, an implementation guide for engineers with a reference implementation, a paper on a path by which non-experts can help experts, a paper comparing the three terms as a common descriptive scheme across fields with existing frameworks, a harness for carrying out Study 1 of the preregistration (run only with a mock), summary files for language models, a changelog, operating norms, a prompt for conversational AI, and trial records. The design hypotheses are neither implemented nor tested. Documents are licensed under CC BY 4.0 and programs under the MIT License."
 keywords:
   - conceptual framework
   - human-AI interaction
@@ -22,6 +22,7 @@ keywords:
   - prompt
   - continual learning
   - value alignment
+  - interdisciplinary communication
 preferred-citation:
   type: report
   title: "波核理論の概要：核・共鳴・投影という三語による場面の記述法 [Overview of Wave-Core Theory: A Method of Describing Situations with Three Terms — Core, Resonance, and Projection]"
