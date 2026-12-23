@@ -117,6 +117,13 @@ Earlier revisions of md documents (such as the first-round corrections of 22 Dec
 | GitHub Discussions (new) | 23 December 2026 | Opened a discussion space in the repository for questions, counter-examples, criticism, results, and better proposals; concrete tasks remain in Issues |
 | .zenodo.json, CITATION.cff | 23 December 2026 | Added the new documents to the description and abstract, added keywords on interdisciplinary communication, and set the version to 1.4 |
 
+### 3.11 Changes after v1.4 (to be included in the next release)
+
+| Document | Date | Change |
+|---|---|---|
+| Short introductions in other languages (translations/; new) | 23 December 2026 | Placed a short introduction in Chinese, Spanish, Hindi, Arabic, French, Portuguese, Korean, and German, giving what the framework is, the three definitions with the fixed Japanese sentences, what is not claimed, the status of verification, a note that the terms are tools for asking questions and need not be used, and links. All are AI translations not checked by a reader of each language; the Japanese texts are authoritative |
+| llms.txt | 23 December 2026 | Added a link to the short introductions in other languages |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
