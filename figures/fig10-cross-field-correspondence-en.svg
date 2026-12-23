@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 797" width="1400" height="797" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="797" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="40.0" font-size="22" font-weight="700" text-anchor="middle" fill="#111">Figure 10. Correspondence between the three terms and concepts of existing lines of work (a proposal indicating</text>
+<text x="700.0" y="68.6" font-size="22" font-weight="700" text-anchor="middle" fill="#111">conceptual proximity)</text>
+<rect x="26.0" y="91.2" width="300.0" height="59.5" rx="4" fill="#4a4a4a" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="176.0" y="124.1" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Line of work</text>
+<rect x="334.0" y="91.2" width="336.0" height="59.5" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="502.0" y="124.1" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Core (present central axis)</text>
+<rect x="678.0" y="91.2" width="352.0" height="59.5" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="854.0" y="113.2" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Resonance (mutual action; change</text>
+<text x="854.0" y="135.0" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">arises in each)</text>
+<rect x="1038.0" y="91.2" width="336.0" height="59.5" rx="4" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="1206.0" y="124.1" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Projection (what comes out)</text>
+<rect x="26.0" y="158.7" width="300.0" height="36.4" rx="4" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="176.0" y="179.7" font-size="15" font-weight="700" text-anchor="middle" fill="#111">General system theory, cybernetics</text>
+<rect x="334.0" y="158.7" width="336.0" height="36.4" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="502.0" y="179.7" font-size="15" text-anchor="middle" fill="#111">State of the system, purpose</text>
+<rect x="678.0" y="158.7" width="352.0" height="36.4" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="854.0" y="179.7" font-size="15" text-anchor="middle" fill="#111">Interaction of elements, feedback</text>
+<rect x="1038.0" y="158.7" width="336.0" height="36.4" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1206.0" y="179.7" font-size="15" text-anchor="middle" fill="#111">Output, behaviour</text>
+<rect x="26.0" y="203.1" width="300.0" height="56.8" rx="4" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="176.0" y="234.3" font-size="15" font-weight="700" text-anchor="middle" fill="#111">Boundary objects</text>
+<rect x="334.0" y="203.1" width="336.0" height="56.8" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="502.0" y="224.1" font-size="15" text-anchor="middle" fill="#111">Concerns and meanings of each social</text>
+<text x="502.0" y="244.5" font-size="15" text-anchor="middle" fill="#111">world</text>
+<rect x="678.0" y="203.1" width="352.0" height="56.8" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="854.0" y="224.1" font-size="15" text-anchor="middle" fill="#111">Translation and cooperation through</text>
+<text x="854.0" y="244.5" font-size="15" text-anchor="middle" fill="#111">boundary objects</text>
+<rect x="1038.0" y="203.1" width="336.0" height="56.8" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1206.0" y="224.1" font-size="15" text-anchor="middle" fill="#111">The boundary objects themselves</text>
+<text x="1206.0" y="244.5" font-size="15" text-anchor="middle" fill="#111">(specimens, maps, forms)</text>
+<rect x="26.0" y="267.9" width="300.0" height="56.8" rx="4" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="176.0" y="299.1" font-size="15" font-weight="700" text-anchor="middle" fill="#111">Shared mental models</text>
+<rect x="334.0" y="267.9" width="336.0" height="56.8" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="502.0" y="288.9" font-size="15" text-anchor="middle" fill="#111">Each member's knowledge structures of</text>
+<text x="502.0" y="309.3" font-size="15" text-anchor="middle" fill="#111">task and team</text>
+<rect x="678.0" y="267.9" width="352.0" height="56.8" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="854.0" y="299.1" font-size="15" text-anchor="middle" fill="#111">Coordination</text>
+<rect x="1038.0" y="267.9" width="336.0" height="56.8" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1206.0" y="299.1" font-size="15" text-anchor="middle" fill="#111">Behaviour and team outcomes</text>
+<rect x="26.0" y="332.7" width="300.0" height="36.4" rx="4" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="176.0" y="353.7" font-size="15" font-weight="700" text-anchor="middle" fill="#111">Common ground</text>
+<rect x="334.0" y="332.7" width="336.0" height="36.4" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="502.0" y="353.7" font-size="15" text-anchor="middle" fill="#111">Each participant's understanding</text>
+<rect x="678.0" y="332.7" width="352.0" height="36.4" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="854.0" y="353.7" font-size="15" text-anchor="middle" fill="#111">Grounding (presentation and acceptance)</text>
+<rect x="1038.0" y="332.7" width="336.0" height="36.4" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1206.0" y="353.7" font-size="15" text-anchor="middle" fill="#111">Utterances and presentations</text>
+<rect x="26.0" y="377.1" width="300.0" height="97.6" rx="4" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="176.0" y="418.5" font-size="15" font-weight="700" text-anchor="middle" fill="#111">Social-ecological systems</text>
+<text x="176.0" y="438.9" font-size="15" font-weight="700" text-anchor="middle" fill="#111">framework</text>
+<rect x="334.0" y="377.1" width="336.0" height="97.6" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="502.0" y="398.1" font-size="15" text-anchor="middle" fill="#111">Attributes of resource systems, resource</text>
+<text x="502.0" y="418.5" font-size="15" text-anchor="middle" fill="#111">units, governance systems, users (within</text>
+<text x="502.0" y="438.9" font-size="15" text-anchor="middle" fill="#111">social, economic, and political settings</text>
+<text x="502.0" y="459.3" font-size="15" text-anchor="middle" fill="#111">and related ecosystems)</text>
+<rect x="678.0" y="377.1" width="352.0" height="97.6" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="854.0" y="428.7" font-size="15" text-anchor="middle" fill="#111">Interactions</text>
+<rect x="1038.0" y="377.1" width="336.0" height="97.6" rx="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1206.0" y="428.7" font-size="15" text-anchor="middle" fill="#111">Outcomes</text>
+<rect x="26.0" y="492.7" width="1348.0" height="170.8" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M26.0,498.7 a6,6 0 0 1 6,-6 h1336.0 a6,6 0 0 1 6,6 v26.8 h-1348.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="513.7" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">The combination that can be claimed as distinctive of the three terms (Section 5)</text>
+<circle cx="41.0" cy="544.3" r="2.6" fill="#222"/>
+<text x="52.0" y="548.5" font-size="15" fill="#111">(1) Few terms: three categories, with no list of lower-level variables</text>
+<circle cx="41.0" cy="568.7" r="2.6" fill="#222"/>
+<text x="52.0" y="572.9" font-size="15" fill="#111">(2) Explicit time: "present" is written into the definition of the central term; time and strength of confirmation are recorded (time-stamped core)</text>
+<circle cx="41.0" cy="593.1" r="2.6" fill="#222"/>
+<text x="52.0" y="597.3" font-size="15" fill="#111">(3) Symmetry: the describer and a conversational AI are included as actors whose cores are written (a rule of this paper)</text>
+<circle cx="41.0" cy="617.5" r="2.6" fill="#222"/>
+<text x="52.0" y="621.7" font-size="15" fill="#111">(4) Coupling to procedure and implementation: three questions, confirmation, question ledger, reference implementation</text>
+<circle cx="41.0" cy="641.9" r="2.6" fill="#222"/>
+<text x="52.0" y="646.1" font-size="15" fill="#111">(5) A testing design that states the form of its failure conditions in advance (values not yet fixed)</text>
+<text x="30.0" y="689.5" font-size="14" fill="#333">Examples of differences: in the social-ecological systems framework, variables of resources and governance condition interactions and outcomes, whereas the three terms have no list of</text>
+<text x="30.0" y="708.8" font-size="14" fill="#333">conditioning variables. Common ground is a process, not a scheme of terms.</text>
+<text x="30.0" y="737.7" font-size="13.5" fill="#333">Legend: each cell gives the concept of a line of work that the author judges to be conceptually close to each of the three terms. The correspondence is not a claim of identity and may be inaccurate</text>
+<text x="30.0" y="756.3" font-size="13.5" fill="#333">from the viewpoint of researchers in each line of work (Section 10). Thick border, pale blue = the three terms.</text>
+<text x="30.0" y="776.4" font-size="13" fill="#555">Wave-Core Theory (core, resonance, projection): Mekaru Masatsune. Figure 10 of "Three Terms as a Common Descriptive Scheme Across Fields, version 1" (23 December 2026).</text>
+</svg>

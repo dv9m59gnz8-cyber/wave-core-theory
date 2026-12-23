@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 823" width="1400" height="823" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="823" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="42.0" font-size="24" font-weight="700" text-anchor="middle" fill="#111">図11　分野をまたぐ食い違いの特定についての比較の設計（未登録の設計）</text>
+<rect x="60.0" y="65.2" width="1280.0" height="60.8" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="70.0" y="88.2" font-size="15" fill="#111">材料：二人組の二つの分野にまたがる事例。作成者（考案と実施に関わらず，三語を知らされない）が実務で起こりうる対立を書き込み，正解の一覧を日常の言葉で記して封をする。種類</text>
+<text x="70.0" y="108.6" font-size="15" fill="#111">は封の後に別の分類者が付ける</text>
+<line x1="700.0" y1="128.0" x2="700.0" y2="152.0" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="60.0" y="154.0" width="1280.0" height="40.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="70.0" y="177.0" font-size="15" fill="#111">参加者：異なる分野の成人の二人組（面識なし）。事例と条件を釣り合うように無作為に割り付ける。実施は考案者以外が台本に従って行う</text>
+<path d="M700.0,196.4 L700.0,208.4 L266.7,208.4 L266.7,228.4" fill="none" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<path d="M700.0,196.4 L700.0,208.4 L700.0,208.4 L700.0,228.4" fill="none" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<path d="M700.0,196.4 L700.0,208.4 L1133.3,208.4 L1133.3,228.4" fill="none" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="60.0" y="230.4" width="413.3" height="120.0" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M60.0,236.4 a6,6 0 0 1 6,-6 h401.3 a6,6 0 0 1 6,6 v26.8 h-413.3 z" fill="#4a4a4a"/>
+<text x="266.7" y="251.4" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">条件A　自由</text>
+<circle cx="75.0" cy="281.6" r="2.6" fill="#222"/>
+<text x="86.0" y="285.7" font-size="14.5" fill="#111">読む（10分）</text>
+<circle cx="75.0" cy="305.4" r="2.6" fill="#222"/>
+<text x="86.0" y="309.4" font-size="14.5" fill="#111">白紙の欄に書き留め，食い違いの候補を書く（10分）</text>
+<circle cx="75.0" cy="329.1" r="2.6" fill="#222"/>
+<text x="86.0" y="333.1" font-size="14.5" fill="#111">二人で話し合い，食い違いを書き出す（20分）</text>
+<rect x="493.3" y="230.4" width="413.3" height="120.0" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M493.3,236.4 a6,6 0 0 1 6,-6 h401.3 a6,6 0 0 1 6,6 v26.8 h-413.3 z" fill="#1f3a5f"/>
+<text x="700.0" y="251.4" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">条件B　三語</text>
+<circle cx="508.3" cy="281.6" r="2.6" fill="#222"/>
+<text x="519.3" y="285.7" font-size="14.5" fill="#111">読む（10分）</text>
+<circle cx="508.3" cy="305.4" r="2.6" fill="#222"/>
+<text x="519.3" y="309.4" font-size="14.5" fill="#111">核，共鳴，投影の用紙に記述し，候補を書く（10分）</text>
+<circle cx="508.3" cy="329.1" r="2.6" fill="#222"/>
+<text x="519.3" y="333.1" font-size="14.5" fill="#111">二人で話し合い，食い違いを書き出す（20分）</text>
+<rect x="926.7" y="230.4" width="413.3" height="139.7" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M926.7,236.4 a6,6 0 0 1 6,-6 h401.3 a6,6 0 0 1 6,6 v26.8 h-413.3 z" fill="#4a4a4a"/>
+<text x="1133.3" y="251.4" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">条件C　中立の三語</text>
+<circle cx="941.7" cy="281.6" r="2.6" fill="#222"/>
+<text x="952.7" y="285.7" font-size="14.5" fill="#111">読む（10分）</text>
+<circle cx="941.7" cy="305.4" r="2.6" fill="#222"/>
+<text x="952.7" y="309.4" font-size="14.5" fill="#111">状態，相互作用，出力の用紙に記述し，候補を書く</text>
+<text x="952.7" y="329.1" font-size="14.5" fill="#111">（10分）</text>
+<circle cx="941.7" cy="348.8" r="2.6" fill="#222"/>
+<text x="952.7" y="352.9" font-size="14.5" fill="#111">同じ（20分）</text>
+<path d="M266.7,372.1 L266.7,384.1 L700.0,384.1" fill="none" stroke="#222" stroke-width="2.0"/>
+<path d="M700.0,372.1 L700.0,384.1 L700.0,384.1" fill="none" stroke="#222" stroke-width="2.0"/>
+<path d="M1133.3,372.1 L1133.3,384.1 L700.0,384.1" fill="none" stroke="#222" stroke-width="2.0"/>
+<line x1="700.0" y1="384.1" x2="700.0" y2="404.1" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="60.0" y="406.1" width="758.0" height="167.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M60.0,412.1 a6,6 0 0 1 6,-6 h746.0 a6,6 0 0 1 6,6 v26.8 h-758.0 z" fill="#4a4a4a"/>
+<text x="439.0" y="427.1" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">測るもの（条件を知らない符号化者と評価者）</text>
+<circle cx="75.0" cy="457.3" r="2.6" fill="#222"/>
+<text x="86.0" y="461.4" font-size="14.5" fill="#111">M1　最初の食い違いを特定するまでの時間（M1′ 記述を含む総時間）</text>
+<circle cx="75.0" cy="481.0" r="2.6" fill="#222"/>
+<text x="86.0" y="485.1" font-size="14.5" fill="#111">M2　正解の一覧の食い違いを特定した割合（主たる測定）</text>
+<circle cx="75.0" cy="504.8" r="2.6" fill="#222"/>
+<text x="86.0" y="508.8" font-size="14.5" fill="#111">M3　二人のまとめ（全条件で同じ形）の一致（評定）</text>
+<circle cx="75.0" cy="528.5" r="2.6" fill="#222"/>
+<text x="86.0" y="532.5" font-size="14.5" fill="#111">M4　各分野の専門家による有用性の評定</text>
+<circle cx="75.0" cy="552.2" r="2.6" fill="#222"/>
+<text x="86.0" y="556.3" font-size="14.5" fill="#111">M6　正解の一覧にない妥当な食い違いの数（探索）</text>
+<line x1="820.0" y1="446.1" x2="836.0" y2="446.1" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="838.0" y="406.1" width="502.0" height="96.2" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M838.0,412.1 a6,6 0 0 1 6,-6 h490.0 a6,6 0 0 1 6,6 v26.8 h-502.0 z" fill="#4a4a4a"/>
+<text x="1089.0" y="427.1" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">一週間後</text>
+<circle cx="853.0" cy="457.3" r="2.6" fill="#222"/>
+<text x="864.0" y="461.4" font-size="14.5" fill="#111">三語や中立の三語を示さずに，第三の分野の事例に一人で取り組む</text>
+<circle cx="853.0" cy="481.0" r="2.6" fill="#222"/>
+<text x="864.0" y="485.1" font-size="14.5" fill="#111">M5　遠い転移（そのときの M2）</text>
+<rect x="60.0" y="589.5" width="1280.0" height="146.4" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M60.0,595.5 a6,6 0 0 1 6,-6 h1268.0 a6,6 0 0 1 6,6 v26.8 h-1280.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="610.5" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">予想（外れの条件は実施の前に固定する）</text>
+<circle cx="75.0" cy="641.1" r="2.6" fill="#222"/>
+<text x="86.0" y="645.3" font-size="15" fill="#111">X1　M2：B ＞ A</text>
+<circle cx="75.0" cy="665.5" r="2.6" fill="#222"/>
+<text x="86.0" y="669.7" font-size="15" fill="#111">X2　M1：B ＜ A（M1′ は副次の測定）</text>
+<circle cx="75.0" cy="689.9" r="2.6" fill="#222"/>
+<text x="86.0" y="694.1" font-size="15" fill="#111">X3　M2：B と C の差を推定（向きは予想しない）。同等なら，三語の語と定義は三つの問いの構造と区別できる値打ちを示さなかったとみなす</text>
+<circle cx="75.0" cy="714.3" r="2.6" fill="#222"/>
+<text x="86.0" y="718.5" font-size="15" fill="#111">X4　M5：B ＞ A。差は X1 より小さいと予想</text>
+<text x="64.0" y="763.4" font-size="13.5" fill="#333">凡例：太枠と淡い青＝三語に関わる条件と予想。全条件で，話し合いの前に一人で食い違いの候補を書く。符号化は語を置き換えて打ち直した一覧で行う。分析は二人組と事例を交差した変量効果とする混合モ</text>
+<text x="64.0" y="782.0" font-size="13.5" fill="#333">デル，同等性は二つの片側検定，多重性は Holm の方法。各予想には「決着せず」の結果がありうる。人を対象とするため倫理審査を前提とする。この設計は事前登録されていない。</text>
+<text x="64.0" y="802.1" font-size="13" fill="#555">波核理論（核，共鳴，投影）：銘苅将永。本図は「分野をまたぐ共通の記述の型としての三語 第1版」（2026年12月23日）の図11。</text>
+</svg>

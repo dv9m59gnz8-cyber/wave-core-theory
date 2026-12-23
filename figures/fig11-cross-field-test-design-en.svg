@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 879" width="1400" height="879" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1400" height="879" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="700.0" y="40.0" font-size="22" font-weight="700" text-anchor="middle" fill="#111">Figure 11. A comparative design for locating disagreements across fields (design not yet registered)</text>
+<rect x="60.0" y="62.6" width="1280.0" height="60.8" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="70.0" y="85.6" font-size="15" fill="#111">Materials: cases spanning the pair's two fields. Authors of materials (not involved in devising or running the study, and not told the three terms) write in conflicts that</text>
+<text x="70.0" y="106.0" font-size="15" fill="#111">can occur in practice and seal an answer key written in everyday language. Kinds are assigned after sealing by separate classifiers</text>
+<line x1="700.0" y1="125.4" x2="700.0" y2="149.4" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="60.0" y="151.4" width="1280.0" height="60.8" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="70.0" y="174.4" font-size="15" fill="#111">Participants: adult pairs from different fields (strangers), randomly assigned to conditions with cases balanced. Sessions are run by someone other than the originator,</text>
+<text x="70.0" y="194.8" font-size="15" fill="#111">following a script</text>
+<path d="M700.0,214.2 L700.0,226.2 L266.7,226.2 L266.7,246.2" fill="none" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<path d="M700.0,214.2 L700.0,226.2 L700.0,226.2 L700.0,246.2" fill="none" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<path d="M700.0,214.2 L700.0,226.2 L1133.3,226.2 L1133.3,246.2" fill="none" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="60.0" y="248.2" width="413.3" height="139.7" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M60.0,254.2 a6,6 0 0 1 6,-6 h401.3 a6,6 0 0 1 6,6 v26.8 h-413.3 z" fill="#4a4a4a"/>
+<text x="266.7" y="269.2" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Condition A  Free</text>
+<circle cx="75.0" cy="299.4" r="2.6" fill="#222"/>
+<text x="86.0" y="303.5" font-size="14.5" fill="#111">Read (10 min)</text>
+<circle cx="75.0" cy="323.2" r="2.6" fill="#222"/>
+<text x="86.0" y="327.2" font-size="14.5" fill="#111">Make notes on a blank sheet and write candidate</text>
+<text x="86.0" y="346.9" font-size="14.5" fill="#111">disagreements (10 min)</text>
+<circle cx="75.0" cy="366.6" r="2.6" fill="#222"/>
+<text x="86.0" y="370.7" font-size="14.5" fill="#111">Discuss as a pair and list disagreements (20 min)</text>
+<rect x="493.3" y="248.2" width="413.3" height="139.7" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M493.3,254.2 a6,6 0 0 1 6,-6 h401.3 a6,6 0 0 1 6,6 v26.8 h-413.3 z" fill="#1f3a5f"/>
+<text x="700.0" y="269.2" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Condition B  Three terms</text>
+<circle cx="508.3" cy="299.4" r="2.6" fill="#222"/>
+<text x="519.3" y="303.5" font-size="14.5" fill="#111">Read (10 min)</text>
+<circle cx="508.3" cy="323.2" r="2.6" fill="#222"/>
+<text x="519.3" y="327.2" font-size="14.5" fill="#111">Describe on the core/resonance/projection form</text>
+<text x="519.3" y="346.9" font-size="14.5" fill="#111">and write candidates (10 min)</text>
+<circle cx="508.3" cy="366.6" r="2.6" fill="#222"/>
+<text x="519.3" y="370.7" font-size="14.5" fill="#111">Discuss as a pair and list disagreements (20 min)</text>
+<rect x="926.7" y="248.2" width="413.3" height="139.7" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M926.7,254.2 a6,6 0 0 1 6,-6 h401.3 a6,6 0 0 1 6,6 v26.8 h-413.3 z" fill="#4a4a4a"/>
+<text x="1133.3" y="269.2" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Condition C  Neutral three terms</text>
+<circle cx="941.7" cy="299.4" r="2.6" fill="#222"/>
+<text x="952.7" y="303.5" font-size="14.5" fill="#111">Read (10 min)</text>
+<circle cx="941.7" cy="323.2" r="2.6" fill="#222"/>
+<text x="952.7" y="327.2" font-size="14.5" fill="#111">Describe on the state/interaction/output form and</text>
+<text x="952.7" y="346.9" font-size="14.5" fill="#111">write candidates (10 min)</text>
+<circle cx="941.7" cy="366.6" r="2.6" fill="#222"/>
+<text x="952.7" y="370.7" font-size="14.5" fill="#111">Same (20 min)</text>
+<path d="M266.7,389.9 L266.7,401.9 L700.0,401.9" fill="none" stroke="#222" stroke-width="2.0"/>
+<path d="M700.0,389.9 L700.0,401.9 L700.0,401.9" fill="none" stroke="#222" stroke-width="2.0"/>
+<path d="M1133.3,389.9 L1133.3,401.9 L700.0,401.9" fill="none" stroke="#222" stroke-width="2.0"/>
+<line x1="700.0" y1="401.9" x2="700.0" y2="421.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="60.0" y="423.9" width="758.0" height="167.4" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M60.0,429.9 a6,6 0 0 1 6,-6 h746.0 a6,6 0 0 1 6,6 v26.8 h-758.0 z" fill="#4a4a4a"/>
+<text x="439.0" y="444.9" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Measures (coders and raters blind to condition)</text>
+<circle cx="75.0" cy="475.1" r="2.6" fill="#222"/>
+<text x="86.0" y="479.2" font-size="14.5" fill="#111">M1  Time to locate the first disagreement (M1′ total time including description)</text>
+<circle cx="75.0" cy="498.8" r="2.6" fill="#222"/>
+<text x="86.0" y="502.9" font-size="14.5" fill="#111">M2  Proportion of disagreements in the answer key located (primary)</text>
+<circle cx="75.0" cy="522.6" r="2.6" fill="#222"/>
+<text x="86.0" y="526.6" font-size="14.5" fill="#111">M3  Agreement of the pair's summaries (same form in all conditions; rated)</text>
+<circle cx="75.0" cy="546.3" r="2.6" fill="#222"/>
+<text x="86.0" y="550.3" font-size="14.5" fill="#111">M4  Usefulness rated by experts in each field</text>
+<circle cx="75.0" cy="570.0" r="2.6" fill="#222"/>
+<text x="86.0" y="574.1" font-size="14.5" fill="#111">M6  Number of valid disagreements not in the answer key (exploratory)</text>
+<line x1="820.0" y1="463.9" x2="836.0" y2="463.9" stroke="#222" stroke-width="2.0" marker-end="url(#a)"/>
+<rect x="838.0" y="423.9" width="502.0" height="116.0" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M838.0,429.9 a6,6 0 0 1 6,-6 h490.0 a6,6 0 0 1 6,6 v26.8 h-502.0 z" fill="#4a4a4a"/>
+<text x="1089.0" y="444.9" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">One week later</text>
+<circle cx="853.0" cy="475.1" r="2.6" fill="#222"/>
+<text x="864.0" y="479.2" font-size="14.5" fill="#111">Work alone on a case from a third field without the three terms</text>
+<text x="864.0" y="498.9" font-size="14.5" fill="#111">or the neutral terms being shown</text>
+<circle cx="853.0" cy="518.6" r="2.6" fill="#222"/>
+<text x="864.0" y="522.6" font-size="14.5" fill="#111">M5  Far transfer (M2 at that time)</text>
+<rect x="60.0" y="607.3" width="1280.0" height="166.8" rx="6" fill="#eef3f9" stroke="#1f3a5f" stroke-width="2.2"/>
+<path d="M60.0,613.3 a6,6 0 0 1 6,-6 h1268.0 a6,6 0 0 1 6,6 v26.8 h-1280.0 z" fill="#1f3a5f"/>
+<text x="700.0" y="628.3" font-size="16" font-weight="700" text-anchor="middle" fill="#fff">Predictions (failure conditions fixed before the study)</text>
+<circle cx="75.0" cy="658.9" r="2.6" fill="#222"/>
+<text x="86.0" y="663.1" font-size="15" fill="#111">X1  M2: B &gt; A</text>
+<circle cx="75.0" cy="683.3" r="2.6" fill="#222"/>
+<text x="86.0" y="687.5" font-size="15" fill="#111">X2  M1: B &lt; A (M1′ secondary)</text>
+<circle cx="75.0" cy="707.7" r="2.6" fill="#222"/>
+<text x="86.0" y="711.9" font-size="15" fill="#111">X3  M2: estimate B − C (no direction predicted). If equivalent, the words and definitions of the three terms showed no value distinguishable from the structure of</text>
+<text x="86.0" y="732.3" font-size="15" fill="#111">three questions</text>
+<circle cx="75.0" cy="752.5" r="2.6" fill="#222"/>
+<text x="86.0" y="756.7" font-size="15" fill="#111">X4  M5: B &gt; A, with a smaller difference than in X1</text>
+<text x="64.0" y="801.6" font-size="13.5" fill="#333">Legend: thick border, pale blue = conditions and predictions involving the three terms. In all conditions, candidate disagreements are written alone before discussion. Coding uses lists</text>
+<text x="64.0" y="820.2" font-size="13.5" fill="#333">retyped with scheme words masked. Analysis by mixed models with crossed random effects of pair and case; equivalence by two one-sided tests; multiplicity by Holm's method. Each</text>
+<text x="64.0" y="838.8" font-size="13.5" fill="#333">prediction can also be inconclusive. Ethics review is presupposed because people are studied. This design has not been preregistered.</text>
+<text x="64.0" y="859.0" font-size="13" fill="#555">Wave-Core Theory (core, resonance, projection): Mekaru Masatsune. Figure 11 of "Three Terms as a Common Descriptive Scheme Across Fields, version 1" (23 December 2026).</text>
+</svg>
