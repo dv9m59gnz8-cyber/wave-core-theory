@@ -18,6 +18,7 @@ English: [README.md](README.md)
 | 企業・組織の担当者 | 『一般向けの解説』，『企業・組織』 | 『応用と可能性』，『概要』7節（測ったことと確認していないこと），本書5節と6節 |
 | 対話型AIの開発者 | [組み込みの手引き](docs/implementation-guide.ja.md)，[参照実装](implementation/README.md) | 『NBIES』4節と6節，[事前登録](preregistration-nbies/README.ja.md)，[対話型AIが作成した設計の図の記録](grok-build-thread/figures.ja.md) |
 | 追試や応用を提案したい人 | [事前登録](preregistration-nbies/README.ja.md)，[応用の提案の手引き](PROPOSING_APPLICATIONS.ja.md) | 『NBIES』9.2節（反証可能な予想），『応用と可能性』2.11節と2.12節（予想と公平な比べ方），[問いの帳](OPEN_QUESTIONS.ja.md)，[試行記録](trials/README.ja.md)，[プロンプト](wave-core-prompt.ja.md)，[非専門家が専門家の助けになる経路](docs/wave-core-lay-to-expert-v1.ja.pdf) |
+| 学際的な協働を研究する人，他分野の研究者 | [分野をまたぐ共通の記述の型としての三語](docs/wave-core-cross-field-v1.ja.pdf) | 同論文の8節（検証の設計）と付録，『三つの中心語の定義』 |
 
 いずれの読者についても，枠組みの検証の状況は5節に，限界は6節に，文書ごとの引用の書き方は8節に示す。三つの方式の呼び名，予想の番号などの用語と記号の対応は，[用語集](docs/glossary.ja.md)の7節に示す。文書ごとの版と改訂は [CHANGELOG.ja.md](CHANGELOG.ja.md) に示す。`designs/`，`experiments/`，`grok-build-thread/`，`preregistration/`，`HISTORY.md` は設計段階の記録であり，経緯を知る必要がある場合に限って読むことを勧める。
 
@@ -68,6 +69,8 @@ English: [README.md](README.md)
 | 時点つきの核の組み込みの手引き 第1版（[日本語](docs/implementation-guide.ja.md)，[英語](docs/implementation-guide.md)） | 手引き（設計案の要約） | 対話型AIの開発者のために，『NBIES』4節と6節の設計仮説（核の記録，三段の振り分け，問いの帳，逸脱と変化の区別）を，データの形，組み込みの三つの水準（プロンプトと文脈，外部の記憶，学習），費用を下げる具体策，測る項目としてまとめたもの。未実装・未検証 |
 | [参照実装](implementation/README.md)（`implementation/tcore.py`，`test_tcore.py`） | プログラム | 組み込みの手引きの手続きを Python の標準の機能だけで書いたもの。『NBIES』表8の数値例を再現する検査を含む。説明のためのものであり，運用の系での評価はしていない。MIT License |
 | 非専門家が専門家の助けになる経路：問い，対話型AI，共通の三語による仮説の受け渡しの手順と条件 第1版（[日本語](docs/wave-core-lay-to-expert-v1.ja.pdf)，[英語](docs/wave-core-lay-to-expert-v1.en.pdf)；図8，図9） | 手順と条件の提案（仮説） | 非専門家の問いが専門家の検証の入口に届く経路を，四つの担い手，六つの段，五つの関門として定式化し，寄与が成り立つ条件の概念のモデル q(1−φ)B ＞ a＋b·u，再現の手順と依頼文の例，失敗の形と対策，派生の応用，経路の有効性を検証する比較の設計を示す。事例は『NBIES』の一件であり，専門家の検証は得ていない |
+| 分野をまたぐ共通の記述の型としての三語：既存の枠組みとの比較，独自の点と限界，検証の設計 第1版（[日本語](docs/wave-core-cross-field-v1.ja.pdf)，[英語](docs/wave-core-cross-field-v1.en.pdf)；図10，図11） | 比較と検証の設計の提案（仮説） | 三語を，分野をまたいで用いる記述の型として，一般システム理論，境界物，交易圏，共有メンタルモデル，共通基盤，パターン言語，オントロジー，社会生態系の枠組み，計算論的思考と比べ，類推と転移の研究を整理する。独自の点として主張しうるのは要素の組み合わせに限られることを示し，記述の形式，食い違いの四つの種類，三つの架空の例，予想を導く機序，失敗の形と対策，中立の三語を対照とする比較の設計，派生の研究を示す。未検証 |
+| [研究1の実施のための道具一式](experiments/study1-harness/README.ja.md)（[英語](experiments/study1-harness/README.md)） | 実施の道具（MIT License） | 事前登録の研究1の方式，模擬の利用者，無作為化，しきい値の決め方，測度の実装と検査。作りものの相手でのみ動かしており，その数値は予想の検証ではない。登録した手順の二つの問題点を記す |
 | [応用の提案の手引き](PROPOSING_APPLICATIONS.ja.md)（[英語](PROPOSING_APPLICATIONS.md)） | 手引き | 本リポジトリで扱っていない場への応用を各分野の読者から募るための書式と規範。提案は Issues に投稿する |
 | [試行記録](trials/README.ja.md) | 記録 | プロンプト第1版から第4版に対する対話型AIの応答の全文，およびその分析 |
 | [検証計画](preregistration/README.md)（説明は英語，台本は日本語） | 設計段階の記録（現行の主張ではない） | 対話型AIの迎合に関する検証（概要7.2節の検証2）の台本と計数プログラム（2026年12月10日に著者のリポジトリで固定。未実施。差の基準は未設定）。下記の事前登録とは別の計画である。冒頭に日英の注記を置いた |
