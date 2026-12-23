@@ -1,0 +1,5 @@
+pair_id,case_id,item_no,coder,judgement,key_id
+1,K1,1,c1,hit,K1-2
+1,K1,1,c2,hit,K1-2
+1,K1,2,c1,none,
+1,K1,2,c2,partial,K1-1
