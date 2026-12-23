@@ -1,0 +1,5 @@
+1  The developer wants entry on the spot at the time of measurement; the charge nurse wants to look at the patient first and enter later
+2  "Complete" means different things: for the developer, all fields filled; for the ward, a second nurse's mark
+3  The two have different positions
+4  The alert sound is turned off at night
+5  Whether the hospital or the patients pay for the tablets

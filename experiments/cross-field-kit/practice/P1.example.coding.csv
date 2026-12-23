@@ -1,0 +1,11 @@
+pair_id,case_id,item_no,coder,judgement,key_id
+0,P1,1,c1,hit,P1-1
+0,P1,2,c1,hit,P1-3
+0,P1,3,c1,not_specific,
+0,P1,4,c1,partial,P1-2
+0,P1,5,c1,none,
+0,P1,1,c2,hit,P1-1
+0,P1,2,c2,hit,P1-3
+0,P1,3,c2,not_specific,
+0,P1,4,c2,none,
+0,P1,5,c2,none,

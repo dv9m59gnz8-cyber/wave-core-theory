@@ -1,0 +1,15 @@
+On a medical ward of a hospital, nursing records have been entered on bedside tablets for the past three months. The system was built by an in-house developer. Today the charge nurse of the ward and the developer are talking over how things have gone since it was introduced. The ward has forty beds, and three nurses cover the night.
+
+The developer put a table on the screen. "If a measured value is not entered within five minutes, an alert sounds. The number of alerts is now half of what it was in the first month. That means records are no longer late."
+
+The charge nurse tilted her head. "At night the alert wakes the patients, so we turn the sound off on the tablets. Even when it goes off, we do not notice it. The number fell because we stopped entering everything together at the nurses' station after rounds and began to put in just the figures on the spot. The notes on what we noticed are left for later. Some days the handover comes before we have managed to add them."
+
+The developer said, "Entering on the spot is what the system is for. If entries are made together afterwards, the times drift and the course can no longer be followed. Doctors have asked several times why the time a drug was given and the time of a measurement are recorded out of order."
+
+The charge nurse said, "At the bedside I want to look at the patient's face and listen first. With my eyes on a screen I miss the moment the colour changes. What we write is more reliable when we enter it once the round has reached a break."
+
+The talk moved on to when a record is "complete". The developer said, "Ninety-eight per cent are complete. I count a record as complete when every required field is filled."
+
+The charge nurse said, "On the ward we call a record complete when a second nurse has read it and marked it. At the morning handover, a record without the mark is treated as still unfinished. Last week there were about ten records in one night with every field filled and no mark."
+
+The developer looked again at the table. It had no column counting whether the mark was there.
