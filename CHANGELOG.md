@@ -123,6 +123,8 @@ Earlier revisions of md documents (such as the first-round corrections of 22 Dec
 |---|---|---|
 | Short introductions in other languages (translations/; new) | 23 December 2026 | Placed a short introduction in Chinese, Spanish, Hindi, Arabic, French, Portuguese, Korean, and German, giving what the framework is, the three definitions with the fixed Japanese sentences, what is not claimed, the status of verification, a note that the terms are tools for asking questions and need not be used, and links. All are AI translations not checked by a reader of each language; the Japanese texts are authoritative |
 | llms.txt | 23 December 2026 | Added a link to the short introductions in other languages |
+| Kit for carrying out the cross-field comparison (experiments/cross-field-kit/; new) | 23 December 2026 | Placed a protocol (Japanese and English) for a third party carrying out the comparison of Section 8 and Appendices A–C of the cross-field paper, supporting programs (assignment, screening and masking of words, κ, validation of tables, fingerprints; 10 tests), templates of tables, and one practice case. Lists the points at which the kit supplements the paper (7 items) and the points left open by the paper (8 items). Never used with human participants; cases for the confirmatory analysis are not included |
+| README.md, README.ja.md | 23 December 2026 | Added a row for the kit to the list of documents |
 
 ## 4. Revision of this document
 
