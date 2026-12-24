@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>間（ま）｜Ma: what stays between</title>
+<meta name="description" content="ふたつは変わりつづける。残るのは，間のほう。さわって見る小さな作品 / A small piece to touch: the two keep changing; what stays is between them">
+<meta name="author" content="Masatsune Mekaru">
+<meta property="og:title" content="間（ま） / Ma: what stays between">
+<meta property="og:description" content="ふたつは変わりつづける。残るのは，間のほう。">
+<style>
+html,body{margin:0;height:100%;background:#12171f;color:#efe9dc;overflow:hidden;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Noto Serif",Georgia,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#say{position:fixed;left:0;right:0;top:max(9vh,64px);text-align:center;font-size:clamp(1.05rem,4.2vw,1.45rem);line-height:1.9;padding:0 24px;pointer-events:none;transition:opacity .9s;text-wrap:balance;word-break:auto-phrase}
+#bar{position:fixed;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 14px}
+button{font:inherit;font-size:.95rem;color:#efe9dc;background:#1f2733;border:1px solid #46536a;border-radius:3px;min-height:44px;padding:0 15px;cursor:pointer}
+button[aria-pressed=true]{background:#efe9dc;color:#12171f}
+button:focus-visible{outline:2px solid #f0b45c;outline-offset:2px}
+button[hidden],#bar[hidden],#say[hidden]{display:none}
+#top{z-index:2;position:fixed;top:10px;right:10px;display:flex;gap:8px}
+#about{position:fixed;inset:0;background:#12171ff5;overflow:auto;padding:64px 24px 40px;display:none}
+#about.on{display:block}
+#about div{max-width:560px;margin:0 auto;line-height:1.95}
+#about a{color:#f0b45c}
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" role="img"></canvas>
+<p id="say" aria-live="polite"></p>
+<div id="top"><button id="b-lang"></button><button id="b-about"></button></div>
+<div id="bar"><button id="b-snd" aria-pressed="false"></button><button id="b-old" aria-pressed="false"></button><button id="b-add"></button><button id="b-cut" hidden></button></div>
+<section id="about"><div id="ab"></div></section>
+<script>
+'use strict';
+const T={ja:{lang:'English',about:'これは何か',close:'もどる',snd:'音',old:'はじめの形',add:'ひとつ増やす',cut:'間をほどく',
+s0:'ふたつは，それぞれ変わっていきます。\nひとつを動かして，近づけてみてください。',s1:'どちらも，少し変わりました。',s2:'離してみてください。',s3:'離れても，間に残りました。',s4:'ふたつとも，変わりました。\n残っているのは，間のほうです。',s4b:'「はじめの形」を押すと，見くらべられます。',cutd:'ほどけました。\nどちらも，欠けてはいません。',more:'増えても，おなじです。\nひとつずつ，近づけてみてください。',
+aria:'ふたつの形が，変わりながら漂っている。矢印キーで，ひとつを動かせる。',
+ab:['<p>形は，止まることなく変わります。近づくと，たがいに影響して，両方が変わります。一度近づいたふたつの間には，線が残ります。</p>','<p>音を出すと，もうひとつのことが分かります。ふたつの音は，高くなったり低くなったりします。けれど，出会ったあとは，<strong>音と音の隔たりだけが変わりません。</strong>曲の高さを変えて歌っても，同じ曲だと分かるのと，同じことです。</p>','<p>線は，ほどくことができます。残るほうがよい間も，ほどいたほうがよい間もあります。ほどいても，形は欠けません。</p>','<p>これは，波核理論から思いついた想像の作品です。人の心や関係について，何かを確認したものではありません。理論の定義にも入っていません。対話型AIを使って作りました。記録は何も取りません。</p>','<p>だれかの顔が浮かんだら，それで十分です。</p>','<p><a href="start.ja.html">はじめての方へ：日常の五つの場面から読む</a></p>']},
+en:{lang:'日本語',about:'What is this',close:'Back',snd:'Sound',old:'First shapes',add:'Add one',cut:'Untie',
+s0:'The two keep changing, each on its own.\nMove one of them near the other.',s1:'Both have changed a little.',s2:'Now move them apart.',s3:'They are apart, and something stayed between them.',s4:'Both have changed.\nWhat stays is between them.',s4b:'Press “First shapes” to compare.',cutd:'Untied.\nNeither of them is missing anything.',more:'With more of them, it is the same.\nBring them near, one at a time.',
+aria:'Two shapes drift while changing. Arrow keys move one of them.',
+ab:['<p>The shapes never stop changing. When two come near, each acts on the other and both change. Once two have been near, a line stays between them.</p>','<p>Turn on the sound and you can hear one more thing. The two notes rise and fall. After they have met, <strong>only the distance between the notes stays the same.</strong> It is the same reason a song is still that song when you sing it higher or lower.</p>','<p>A line can be untied. Some are better kept and some are better untied. Untying takes nothing away from either shape.</p>','<p>This is a work of imagination that grew out of Wave-Core Theory. It does not show anything about minds or relationships to be true, and it is not part of the definitions of the theory. It was made using a conversational AI, and the English has not been checked by a person who can read it. Nothing you do here is recorded.</p>','<p>If someone came to mind, that is enough.</p>','<p><a href="start.html">Start here: five everyday scenes</a></p>']}};
+let L=(navigator.language||'ja').startsWith('ja')?'ja':'en';
+const q=new URLSearchParams(location.search).get('lang'); if(q==='en'||q==='ja')L=q;
+const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches?.35:1;
+let W,H,D,cores=[],links=[],say='s0',old=false,drag=null,sel=null,t=0,far=0,ac=null,vo=[];
+const HU=[38,196,350,120,268,62,320], K=[2,3,4,5,6,7], RT=[[3,2],[4,3],[5,4],[5,3],[8,5],[9,5]];
+const rnd=(a,b)=>a+Math.random()*(b-a);
+function size(){D=Math.min(devicePixelRatio||1,2);const w=innerWidth,h=innerHeight;if(W)for(const c of cores){c.x*=w/W;c.y*=h/H}W=w;H=h;cv.width=W*D;cv.height=H*D}
+function core(x,y,i){const a=K.map(k=>rnd(.03,.2)/(k*.45)),p=K.map(()=>rnd(0,6.28));return{x,y,vx:0,vy:0,a,p,a0:[...a],p0:[...p],w:K.map(()=>rnd(-.12,.12)),h:HU[i%7],h0:HU[i%7],f:Math.log(rnd(150,300)),s:rnd(0,9),glow:0}}
+function R(){return Math.min(W,H)*(cores.length>4?.075:.1)}
+function talk(k){say=k;$('say').style.opacity=0;setTimeout(()=>{$('say').innerText=T[L][k];$('say').style.opacity=1},450)}
+function label(){document.documentElement.lang=L;const x=T[L];$('b-lang').textContent=x.lang;$('b-about').textContent=$('about').classList.contains('on')?x.close:x.about;$('b-snd').textContent=x.snd;$('b-old').textContent=x.old;$('b-add').textContent=x.add;$('b-cut').textContent=x.cut;$('ab').innerHTML=x.ab.join('');cv.setAttribute('aria-label',x.aria);$('say').innerText=x[say]}
+const lk=(a,b)=>links.find(l=>(l.a===a&&l.b===b)||(l.a===b&&l.b===a));
+function comp(){const m=new Map();cores.forEach(c=>m.set(c,c));const f=c=>m.get(c)===c?c:f(m.get(c));for(const l of links){const a=f(l.a),b=f(l.b);if(a!==b)m.set(a,b)}return f}
+function meet(a,b){const f=comp(),same=f(a)===f(b),r=RT[links.length%RT.length];let d=Math.log(r[0]/r[1]);
+ if(!same){const cur=b.f-a.f;if(cur<0)d=-d;const mv=(d-cur)/2;const A=f(a),B=f(b);for(const c of cores){if(f(c)===A)c.gf=(c.gf||0)-mv;else if(f(c)===B)c.gf=(c.gf||0)+mv}}
+ links.push({a,b,r,s:0,near:true,ph:rnd(0,6.28)});$('b-cut').hidden=false}
+function step(dt){t+=dt;const f=comp(),r=R();
+ cores.forEach((c,i)=>{const root=f(c);
+  K.forEach((k,j)=>{c.p[j]+=c.w[j]*dt*calm;c.a[j]+=(.055/(k*.4)*Math.sin(t*.11*calm+c.s*(j+1)))*dt*.32});
+  const df=.05*Math.sin(t*.21+root.s)*dt;c.f+=df;if(c.gf){const m=c.gf*Math.min(1,dt*.9);c.f+=m;c.gf-=m}
+  c.h+=dt*.5*Math.sin(t*.05+c.s);c.glow*=Math.exp(-dt*1.2);
+  if(drag!==c){c.vx+=(Math.sin(t*.17+c.s)*2.2)*dt*calm;c.vy+=(Math.cos(t*.13+c.s*1.7)*2.2)*dt*calm;c.vx*=Math.exp(-dt*.7);c.vy*=Math.exp(-dt*.7);c.x+=c.vx*dt*4;c.y+=c.vy*dt*4;
+   const m=r*1.5,top=H*.3,bot=H-150;if(c.x<m)c.vx+=dt*14;if(c.x>W-m)c.vx-=dt*14;if(c.y<top)c.vy+=dt*14;if(c.y>bot)c.vy-=dt*14}});
+ let anyNear=false;
+ for(let i=0;i<cores.length;i++)for(let j=i+1;j<cores.length;j++){const a=cores[i],b=cores[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+  if(d<r*3.1){anyNear=true;let l=lk(a,b);if(!l&&(drag===a||drag===b||key)){meet(a,b);l=lk(a,b);if(say==='s0'||say==='more'||say==='cutd')talk('s1')}
+   if(l){l.s=Math.min(1,l.s+dt*.4);const e=dt*.34;for(let k=0;k<K.length;k++){const x=a.a[k],y=b.a[k];a.a[k]+=e*((y-x)*.42+rnd(-.05,.05));b.a[k]+=e*((x-y)*.42+rnd(-.05,.05));a.w[k]+=e*rnd(-.2,.2);b.w[k]+=e*rnd(-.2,.2)}
+    const dh=((b.h-a.h+540)%360)-180;a.h+=e*dh*.16;b.h-=e*dh*.16;a.glow=b.glow=Math.min(1,a.glow+dt*2.2);
+    if(l.s>.75&&say==='s1')talk('s2')}
+   if(d<r*2.1&&d>0){const p=(r*2.1-d)*dt*1.6;const ux=(a.x-b.x)/d,uy=(a.y-b.y)/d;if(drag!==a){a.x+=ux*p;a.y+=uy*p}if(drag!==b){b.x-=ux*p;b.y-=uy*p}}}}
+ for(const c of cores)for(let k=0;k<K.length;k++)c.a[k]=Math.max(-.19/(K[k]*.42),Math.min(.19/(K[k]*.42),c.a[k]));
+ if(links.length&&!anyNear){far+=dt;if(far>.4&&(say==='s2'||say==='s1'))talk('s3');if(far>6&&say==='s3')talk('s4');if(far>13&&say==='s4')talk('s4b')}else far=0;
+ if(ac)vo.forEach((v,i)=>{const c=cores[i];if(!c)return;let e=c.f;const n=ac.currentTime;v.o.frequency.setTargetAtTime(Math.max(90,Math.min(620,Math.exp(e))),n,.08);v.g.gain.setTargetAtTime((.07+.05*c.glow)/Math.sqrt(cores.length),n,.2);v.p.pan.setTargetAtTime(Math.max(-.8,Math.min(.8,(c.x/W-.5)*1.6)),n,.1)})}
+function path(x,y,r,a,p){g.beginPath();for(let i=0;i<=120;i++){const th=i/120*6.28319;let m=1;for(let k=0;k<K.length;k++)m+=a[k]*Math.cos(K[k]*th+p[k]);const X=x+Math.cos(th)*r*m,Y=y+Math.sin(th)*r*m;i?g.lineTo(X,Y):g.moveTo(X,Y)}g.closePath()}
+function draw(){g.setTransform(D,0,0,D,0,0);g.fillStyle='#12171f';g.fillRect(0,0,W,H);const r=R();
+ for(const l of links){const{a,b}=l,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d,A=Math.min(r*.42,d*.12)*(.35+.65*l.s);
+  const st=r*.55/d;for(const[wi,al]of[[9,.1],[3.5,.28],[1.5,.95]]){g.beginPath();for(let i=0;i<=160;i++){const u=st+(1-2*st)*i/160,e=Math.sin(Math.PI*i/160),v=e*(Math.sin(6.28319*l.r[0]*i/160+l.ph)+Math.sin(6.28319*l.r[1]*i/160))*.5*A;const X=a.x+dx*u-uy*v,Y=a.y+dy*u+ux*v;i?g.lineTo(X,Y):g.moveTo(X,Y)}
+   g.strokeStyle=`rgba(247,226,178,${al*(.35+.65*l.s)*(sel&&sel!==l?.4:1)})`;g.lineWidth=wi*(sel===l?1.6:1);g.stroke()}}
+ for(const c of cores){const gl=g.createRadialGradient(c.x,c.y,r*.3,c.x,c.y,r*(2.3+c.glow));gl.addColorStop(0,`hsla(${c.h},70%,62%,${.2+.22*c.glow})`);gl.addColorStop(1,`hsla(${c.h},70%,60%,0)`);g.fillStyle=gl;g.beginPath();g.arc(c.x,c.y,r*(2.3+c.glow),0,7);g.fill();
+  path(c.x,c.y,r,c.a,c.p);g.fillStyle=`hsl(${c.h},58%,${60+8*c.glow}%)`;g.fill();
+  if(old){path(c.x,c.y,r,c.a0,c.p0);g.setLineDash([5,5]);g.strokeStyle=`hsl(${c.h0},85%,88%)`;g.lineWidth=2;g.stroke();g.setLineDash([])}}}
+let last=0,key=false;function loop(n){const dt=Math.min(.05,(n-last)/1000||0);last=n;step(dt);draw();requestAnimationFrame(loop)}
+function hit(x,y){let m=null,d=R()*1.9;for(const c of cores){const e=Math.hypot(c.x-x,c.y-y);if(e<d){d=e;m=c}}return m}
+function hitL(x,y){let m=null,md=26;for(const l of links){const dx=l.b.x-l.a.x,dy=l.b.y-l.a.y,u=((x-l.a.x)*dx+(y-l.a.y)*dy)/(dx*dx+dy*dy);if(u<.05||u>.95)continue;const e=Math.hypot(l.a.x+dx*u-x,l.a.y+dy*u-y);if(e<md){md=e;m=l}}return m}
+let ox=0,oy=0;
+cv.addEventListener('pointerdown',e=>{const c=hit(e.clientX,e.clientY);if(c){drag=c;ox=c.x-e.clientX;oy=c.y-e.clientY;cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'}else sel=hitL(e.clientX,e.clientY)});
+cv.addEventListener('pointermove',e=>{if(drag){drag.x=Math.max(20,Math.min(W-20,e.clientX+ox));drag.y=Math.max(60,Math.min(H-90,e.clientY+oy));drag.vx=drag.vy=0}});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{drag=null;cv.style.cursor='grab'});
+cv.addEventListener('keydown',e=>{const m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!m)return;e.preventDefault();key=true;const c=cores[0];c.x=Math.max(20,Math.min(W-20,c.x+m[0]*14));c.y=Math.max(60,Math.min(H-90,c.y+m[1]*14));c.vx=c.vy=0});
+cv.addEventListener('keyup',()=>key=false);
+function voice(){const o=ac.createOscillator(),v=ac.createGain(),p=ac.createStereoPanner(),lp=ac.createBiquadFilter();o.type='triangle';lp.frequency.value=900;v.gain.value=0;o.connect(lp).connect(v).connect(p).connect(ac.__m);o.start();vo.push({o,g:v,p})}
+$('b-snd').onclick=()=>{if(ac){ac.close();ac=null;vo=[];$('b-snd').setAttribute('aria-pressed','false');return}ac=new(window.AudioContext||window.webkitAudioContext)();ac.__m=ac.createGain();ac.__m.gain.value=0;ac.__m.gain.linearRampToValueAtTime(.8,ac.currentTime+1.5);ac.__m.connect(ac.destination);cores.forEach(voice);$('b-snd').setAttribute('aria-pressed','true')};
+$('b-old').onclick=()=>{old=!old;$('b-old').setAttribute('aria-pressed',old)};
+$('b-add').onclick=()=>{if(cores.length>=7)return;cores.push(core(rnd(W*.2,W*.8),rnd(H*.35,H*.65),cores.length));if(ac)voice();if(cores.length===7)$('b-add').hidden=true;talk('more')};
+$('b-cut').onclick=()=>{const l=sel&&links.includes(sel)?sel:links[links.length-1];if(!l)return;links=links.filter(x=>x!==l);sel=null;const d=Math.hypot(l.a.x-l.b.x,l.a.y-l.b.y)||1;l.a.vx+=(l.a.x-l.b.x)/d*9;l.b.vx-=(l.a.x-l.b.x)/d*9;$('b-cut').hidden=!links.length;talk('cutd')};
+$('b-lang').onclick=()=>{L=L==='ja'?'en':'ja';label()};
+$('b-about').onclick=()=>{$('about').classList.toggle('on');$('bar').hidden=$('say').hidden=$('about').classList.contains('on');label()};
+addEventListener('resize',size);document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():ac.resume()});
+size();cores=[core(W*.27,H*.42,0),core(W*.72,H*.58,1)];label();requestAnimationFrame(loop);
+</script>
+</body>
+</html>
