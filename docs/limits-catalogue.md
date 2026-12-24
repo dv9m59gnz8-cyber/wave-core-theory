@@ -1,12 +1,13 @@
-# A catalogue of situations in which the three terms do not help or may do harm: derivation from the presuppositions of the definitions and procedure, signs for recognising each situation, and alternatives (version 1, 23 December 2026)
+# A catalogue of situations in which the three terms do not help or may do harm: derivation from the presuppositions of the definitions and procedure, signs for recognising each situation, and alternatives (version 1.1, 25 December 2026)
 
 Type: conceptual analysis (a list of hypotheses). Not based on observation.  
 Author: Masatsune Mekaru (銘苅将永, ORCID iD 0009-0005-9732-0813), independent researcher. A conversational AI was used in preparing this document. Not peer reviewed.  
-Japanese: [limits-catalogue.ja.md](limits-catalogue.ja.md) (authoritative; this English text is an AI-produced translation)
+Japanese: [limits-catalogue.ja.md](limits-catalogue.ja.md) (authoritative; this English text is an AI-produced translation. It has not been checked by a person who can read the translation; it has been checked only by conversational AI)  
+Revision: the changes from version 1 (23 December 2026) are given under "Record of revision" at the end.
 
 ## Abstract
 
-The three terms of Wave-Core Theory (core, resonance, projection) are terms for describing situations, and their usefulness has not been tested. This document derives, from the presuppositions made by the definitions of the three terms and by the procedure of description, situations in which a description with the three terms (A) lacks grounds, (B) can be made but adds nothing, or (C) can be made but may do harm; to these it adds (D) situations in which an effect cannot be confirmed with the present designs for testing, and presents the whole as a catalogue of 28 entries. Each entry in classes A to C gives the presupposition from which it derives, a sign for recognising the situation, an alternative, and a fictitious example. Each entry in class D gives why the effect cannot be confirmed and what confirmation needs. The document is a first answer, at the conceptual level, to OQ-07 of the ledger of questions (are there situations to which the three terms cannot be applied?). All entries are hypotheses; none has been confirmed by observing actual use. The purposes are to let readers judge, before using the three terms, when not to use them, and to receive corrections and additions.
+The three terms of Wave-Core Theory (core, resonance, projection) are terms for describing situations, and their usefulness has not been tested. This document derives, from the presuppositions made by the definitions of the three terms and by the procedure of description, situations in which a description with the three terms (A) lacks grounds, (B) can be made but adds nothing, or (C) can be made but may do harm; to these it adds (D) situations in which an effect cannot be confirmed with the present designs for testing, and presents the whole as a catalogue of 28 entries. Each entry in classes A to C gives the presupposition from which it derives, a sign for recognising the situation, an alternative, and a fictitious example. Each entry in class D gives why the effect cannot be confirmed and what confirmation needs. The document is a first answer, at the conceptual level, to OQ-07 of the ledger of questions (are there situations to which the three terms cannot be applied?). All entries are hypotheses; none has been confirmed by observing actual use. Version 1.1 adds the reasons why the three terms are not used for conflicts between groups, with literature checked as far as the abstracts (Section 3.3.1). The purposes are to let readers judge, before using the three terms, when not to use them, and to receive corrections and additions.
 
 ## 1. Purpose and status
 
@@ -109,6 +110,20 @@ The *Definitions* intend the definitions of the three terms to hold, in the same
 | C-11 | Only some of the parties know the three terms, and the terms are used with those who do not, without explanation | P7 | A person shown the description asks what the three terms mean, or is in no position to ask | Write in ordinary words. If the three terms are used, present the definitions and the three questions first | A document explaining matters to a patient's family contains a field headed "the family's core" with no explanation |
 | C-12 | An important matter fits none of the three fields but is put into one of them | P4 | The same matter is written under different fields by different describers. There is no field for "not writable with the three terms", or it is always empty | Provide and use a field for "not writable with the three terms". If that field holds the main points of the situation, the case is B-02 | A budget ceiling is written under the organisation's core by one person and under projection by another |
 
+#### 3.3.1 Why the three terms are not used for conflicts between groups
+
+The example in C-02 is a conflict between two persons. Where a conflict between groups may lead to strife or violence, or has already done so, the three terms are not used; this includes the alternative given in C-02 (each side writes only its own core, and the other's core is presented as a question). None of the works cited below concerns the three terms, and they have been checked only as far as their abstracts.
+
+(1) It cannot be said that conflict is reduced. No support has been found for the view that conflict or violence is reduced either by description with the three terms or by a way of writing that separates what was observed from what is guessed. The nearest work consists of attempts to correct misperceptions about the other side, and its results are divided. For partisans in one country there is a report that support for violence fell (Mernyk et al., 2022) and a report of no consistent effect on either hostility or support for violence (Dias et al., 2024). In another society, in a period when violence was occurring, opposition to violence was reported to rise on both sides when people were shown survey findings that the great majority of the other side opposed violence (Nir et al., 2023). These reports do not show that being on guard against a present danger is a misperception. It has been pointed out that misperceptions about the past may be a symptom of a conflict rather than its cause (Nyhan & Zeitzoff, 2018). That work does not deal with assertions about motive, but the author considers that the possibility that these too are a result of conflict cannot be excluded. Views, feelings, support for violence, and conduct are separate quantities. In one set of experiments feelings improved, but there was no clear evidence that support for violence fell (Voelkel et al., 2023).
+
+(2) There are cases in which it works the other way. No consistent evidence was found that imagining the other's standpoint makes the reading of them more accurate, although it sometimes raised confidence (Eyal et al., 2018). When people make up reasons for an opposing opinion, doing so from the standpoint of someone who holds it can leave them less open to that opinion than doing so without taking that standpoint (Catapano et al., 2019). Neither of these was an experiment between groups in conflict. In a region of continuing conflict, where a programme encouraging discussion that considered the other's standpoint was added to the broadcasts, listeners were reported to be less tolerant than in areas without it (Paluck, 2010). Contact that directs attention to what is shared can give the weaker side an expectation of fairness that is not met in fact (Saguy et al., 2009). In an analysis combining many studies, on the other hand, the association of contact with, for example, a lower sense of injustice was present on average but small, varied between studies, and was consistent with other explanations (Reimer & Sengupta, 2023).
+
+(3) The three terms are not used for the following. (a) Having a person who is in danger now write anything. Securing safety and support come first. (b) Having a person who has suffered harm write the other's core, or asking them to understand the other. In a study of forums held after a civil war, in which those who had suffered harm spoke of it and those who had done harm admitted it, forgiveness and social ties increased but mental health worsened (Cilliers et al., 2016; a comment on this study has appeared in the same journal, but its content has not been checked). (c) Using the fact that both sides have a core to explain that "both are equally to blame". That both sides can be written in the same form does not mean that harm or responsibility is equal. (d) Deciding who is right. Whether conduct broke a norm or a law, and what the facts were, are judged by the procedures that deal with them and by evidence (C-04, C-05).
+
+(4) What can be written in place of the other's core goes only as far as this: who, where, how many out of how many, said what and did what, and who was not observed. In situations of conflict, the core of a group is not written, even with the mark "guess". Where it could be dangerous for persons or places to become known, they are not written and no record is kept. No one is newly observed or counted for the sake of writing. This extends to conflicts the rule that forms for evaluation and feedback have no field for the other's core (*Using the Three Terms in Six Situations at Work in Organizations*) and the step of adding what was not observed (Section 4.6 of *A Procedure for Opening Up Vague Words of Encouragement and Instruction*). Whether it helps has not been examined.
+
+(5) Within what was checked here, a report that violence itself, not attitudes, was lower one year later in a randomised comparison is found not in research on ways of writing but in a study that taught, town by town, procedures and norms for settling disputes outside the courts (Blattman et al., 2014). There too a harm is reported: punishment outside the law increased.
+
 ### 3.4 Class D: situations in which an effect cannot be confirmed with the present designs
 
 | No. | Situation | Why it cannot be confirmed | What confirmation needs |
@@ -158,7 +173,8 @@ C-01, C-02, C-04, C-05, C-06, C-07, C-10, and C-11 concern situations in which h
 (5) The alternatives have not been checked by experts in each field.  
 (6) All examples are fictitious and are not based on real events.  
 (7) The boundaries between classes are not sharp. For example, B-02 and C-12, and A-03 and C-01, are two aspects of the same situations.  
-(8) This document says nothing about situations in which the three terms help. It cannot be cited as grounds that the three terms help outside the catalogue.
+(8) This document says nothing about situations in which the three terms help. It cannot be cited as grounds that the three terms help outside the catalogue.  
+(9) The literature in Section 3.3.1 was not collected exhaustively, and the full texts have not been read. The evidence on attempts to correct misperceptions is weighted towards partisan conflict in one country and towards self-reported attitudes. The range of cases in which the terms are not used is the author's judgement and has not been checked by experts in conflict, support, or safety.
 
 ## 7. Additions and corrections
 
@@ -166,9 +182,21 @@ The following are received through Issues in the GitHub repository: (a) situatio
 
 ## References
 
+For the 12 works cited in Section 3.3.1 (Blattman et al., 2014; Catapano et al., 2019; Cilliers et al., 2016; Dias et al., 2024; Eyal et al., 2018; Mernyk et al., 2022; Nir et al., 2023; Nyhan & Zeitzoff, 2018; Paluck, 2010; Reimer & Sengupta, 2023; Saguy et al., 2009; Voelkel et al., 2023), the bibliographic details and abstracts were checked; the full texts have not been read.
+
 Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. *Psychological Bulletin, 128*(4), 612–637. https://doi.org/10.1037/0033-2909.128.4.612
 
+Blattman, C., Hartman, A. C., & Blair, R. A. (2014). How to promote order and property rights under weak rule of law? An experiment in changing dispute resolution behavior through community education. *American Political Science Review, 108*(1), 100–120. https://doi.org/10.1017/s0003055413000543
+
+Catapano, R., Tormala, Z. L., & Rucker, D. D. (2019). Perspective taking and self-persuasion: Why "putting yourself in their shoes" reduces openness to attitude change. *Psychological Science, 30*(3), 424–435. https://doi.org/10.1177/0956797618822697
+
+Cilliers, J., Dube, O., & Siddiqi, B. (2016). Reconciling after civil conflict increases social capital but decreases individual well-being. *Science, 352*(6287), 787–794. https://doi.org/10.1126/science.aad9682
+
 Collins, H., Evans, R., & Gorman, M. (2007). Trading zones and interactional expertise. *Studies in History and Philosophy of Science Part A, 38*(4), 657–666. https://doi.org/10.1016/j.shpsa.2007.09.003
+
+Dias, N. C., Aarslew, L. F., Frederiksen, K. V. S., Lelkes, Y., Pradella, L., & Westwood, S. J. (2024). Correcting misperceptions of partisan opponents is not effective at treating democratic ills. *PNAS Nexus, 3*(8), pgae304. https://doi.org/10.1093/pnasnexus/pgae304
+
+Eyal, T., Steffel, M., & Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. *Journal of Personality and Social Psychology, 114*(4), 547–571. https://doi.org/10.1037/pspa0000115
 
 Galison, P. (1997). *Image and logic: A material culture of microphysics*. University of Chicago Press.
 
@@ -176,13 +204,33 @@ Gick, M. L., & Holyoak, K. J. (1980). Analogical problem solving. *Cognitive Psy
 
 Gruber, T. R. (1993). A translation approach to portable ontology specifications. *Knowledge Acquisition, 5*(2), 199–220. https://doi.org/10.1006/knac.1993.1008
 
+Mernyk, J. S., Pink, S. L., Druckman, J. N., & Willer, R. (2022). Correcting inaccurate metaperceptions reduces Americans' support for partisan violence. *Proceedings of the National Academy of Sciences, 119*(16), e2116851119. https://doi.org/10.1073/pnas.2116851119
+
+Nir, N., Nassir, Y., Hasson, Y., & Halperin, E. (2023). Kill or be killed: Can correcting misperceptions of out-group hostility de-escalate a violent inter-group out-break? *European Journal of Social Psychology, 53*(5), 1004–1018. https://doi.org/10.1002/ejsp.2949
+
+Nyhan, B., & Zeitzoff, T. (2018). Fighting the past: Perceptions of control, historical misperceptions, and corrective information in the Israeli-Palestinian conflict. *Political Psychology, 39*(3), 611–631. https://doi.org/10.1111/pops.12449
+
 Ostrom, E. (2009). A general framework for analyzing sustainability of social-ecological systems. *Science, 325*(5939), 419–422. https://doi.org/10.1126/science.1172133
+
+Paluck, E. L. (2010). Is it better not to talk? Group polarization, extended contact, and perspective taking in eastern Democratic Republic of Congo. *Personality and Social Psychology Bulletin, 36*(9), 1170–1185. https://doi.org/10.1177/0146167210379868
+
+Reimer, N. K., & Sengupta, N. K. (2023). Meta-analysis of the "ironic" effects of intergroup contact. *Journal of Personality and Social Psychology, 124*(2), 362–380. https://doi.org/10.1037/pspi0000404
+
+Saguy, T., Tausch, N., Dovidio, J. F., & Pratto, F. (2009). The irony of harmony: Intergroup contact can produce false expectations for equality. *Psychological Science, 20*(1), 114–121. https://doi.org/10.1111/j.1467-9280.2008.02261.x
 
 Sala, G., & Gobet, F. (2017). Does far transfer exist? Negative evidence from chess, music, and working memory training. *Current Directions in Psychological Science, 26*(6), 515–520. https://doi.org/10.1177/0963721417712760
 
 Star, S. L., & Griesemer, J. R. (1989). Institutional ecology, 'translations' and boundary objects: Amateurs and professionals in Berkeley's Museum of Vertebrate Zoology, 1907–39. *Social Studies of Science, 19*(3), 387–420. https://doi.org/10.1177/030631289019003001
 
-The author's documents: Mekaru, M. (2026). *Definitions of the Three Central Terms*, version 1.1; *Three Terms as a Common Descriptive Scheme Across Fields: Comparison with Existing Frameworks, Distinctive Features and Limitations, and a Design for Testing*, version 1; *Ledger of Questions*, version 1; *Kit for Carrying Out the Cross-Field Comparison*, version 1. All are at https://github.com/dv9m59gnz8-cyber/wave-core-theory and https://doi.org/10.5281/zenodo.25514334.
+Voelkel, J. G., Chu, J., Stagnaro, M. N., Mernyk, J. S., Redekopp, C., Pink, S. L., Druckman, J. N., Rand, D. G., & Willer, R. (2023). Interventions reducing affective polarization do not necessarily improve anti-democratic attitudes. *Nature Human Behaviour, 7*(1), 55–64. https://doi.org/10.1038/s41562-022-01466-9
+
+The author's documents: Mekaru, M. (2026). *Definitions of the Three Central Terms*, version 1.1; *Three Terms as a Common Descriptive Scheme Across Fields: Comparison with Existing Frameworks, Distinctive Features and Limitations, and a Design for Testing*, version 1; *Ledger of Questions*, version 1; *Kit for Carrying Out the Cross-Field Comparison*, version 1; *Using the Three Terms in Six Situations at Work in Organizations*, version 1.1; *A Procedure for Opening Up Vague Words of Encouragement and Instruction, and the Conditions Under Which They Are Better Left Unopened*, version 1. All are at https://github.com/dv9m59gnz8-cyber/wave-core-theory and https://doi.org/10.5281/zenodo.25514334.
+
+## Record of revision
+
+Version 1.1 (25 December 2026): Section 3.3.1 (why the three terms are not used for conflicts between groups) was added. To match it, one sentence in the abstract, Section 6 (9), 12 references, two of the author's documents, a statement of how far the English version has been checked, and this record were added. The definitions of the three terms, the number of entries (28) and the text of each entry (including C-02), and the eight questions are unchanged from version 1.
+
+Version 1 (23 December 2026): first publication.
 
 ## Declarations
 

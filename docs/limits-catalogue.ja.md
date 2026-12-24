@@ -1,12 +1,13 @@
-# 三語が役に立たない場面と害になりうる場面の目録――定義と手順の前提からの導出，見分け方，代わりの手だて（第1版，2026年12月23日）
+# 三語が役に立たない場面と害になりうる場面の目録――定義と手順の前提からの導出，見分け方，代わりの手だて（第1.1版，2026年12月25日）
 
 種別：概念の分析（仮説の一覧）。観察に基づくものではない。  
 著者：銘苅将永（Masatsune Mekaru，ORCID iD 0009-0005-9732-0813），独立研究者。本書の作成には対話型AIを用いた。査読は受けていない。  
-English: [limits-catalogue.md](limits-catalogue.md)（AIによる翻訳。本書を正本とする）
+English: [limits-catalogue.md](limits-catalogue.md)（AIによる翻訳。本書を正本とする。英語版は，訳を読める人の確認を経ておらず，確認は対話型AIだけによる）  
+改訂：第1版（2026年12月23日）からの変更は，末尾の「改訂の記録」に示す。
 
 ## 要旨
 
-波核理論の三語（核，共鳴，投影）は，場面を記述するための語であり，その有用性は検証されていない。本書は，三語による記述が（A）根拠を欠く場面，（B）できるが何も加えない場面，（C）できるが害になりうる場面を，三語の定義と記述の手順が置いている前提から導き，これに（D）現在の検証の設計では効果を確認できない場面を加えて，28項目の目録として示す。区分AからCの各項目には，その項目が由来する前提，場面を見分けるための徴候，代わりに用いる手だて，架空の例を付す。区分Dの各項目には，確認できない理由と，確認に要るものを付す。本書は，問いの帳の OQ-07（三語を当てはめられない場面はあるか）に対する，概念の水準での最初の答えである。項目はすべて仮説であり，実際の使用の観察によって確認されたものは一つもない。本書の目的は，三語を用いる前に，用いないほうがよい場面を読者が判断できるようにすること，および，項目の誤りと不足の指摘を受けることである。
+波核理論の三語（核，共鳴，投影）は，場面を記述するための語であり，その有用性は検証されていない。本書は，三語による記述が（A）根拠を欠く場面，（B）できるが何も加えない場面，（C）できるが害になりうる場面を，三語の定義と記述の手順が置いている前提から導き，これに（D）現在の検証の設計では効果を確認できない場面を加えて，28項目の目録として示す。区分AからCの各項目には，その項目が由来する前提，場面を見分けるための徴候，代わりに用いる手だて，架空の例を付す。区分Dの各項目には，確認できない理由と，確認に要るものを付す。本書は，問いの帳の OQ-07（三語を当てはめられない場面はあるか）に対する，概念の水準での最初の答えである。項目はすべて仮説であり，実際の使用の観察によって確認されたものは一つもない。第1.1版では，集まりどうしの争いに三語を用いない理由を，要旨まで確認した文献とともに加えた（3.3.1節）。本書の目的は，三語を用いる前に，用いないほうがよい場面を読者が判断できるようにすること，および，項目の誤りと不足の指摘を受けることである。
 
 ## 1. 目的と位置づけ
 
@@ -109,6 +110,20 @@ English: [limits-catalogue.md](limits-catalogue.md)（AIによる翻訳。本書
 | C-11 | 当事者の一部だけが三語を知っており，知らない当事者に説明なしに用いる | P7 | 記述を見せられた者が，三語の意味を尋ねている。または，尋ねられない立場にある | ふだんの言葉で書く。三語を用いる場合は，定義と三つの問いを先に示す | 患者の家族への説明の資料に，「ご家族の核」という欄が説明なしに置かれている |
 | C-12 | 重要な事柄が三つの欄のどれにも収まらないのに，いずれかの欄に入れる | P4 | 同じ事柄が，記述する者によって異なる欄に書かれる。「三語では書けないもの」の欄が設けられていないか，常に空である | 「三語では書けないもの」の欄を設けて書く。その欄が場面の要点を占める場合は B-02 に当たる | 予算の上限という制約を，ある者は組織の核に，別の者は投影に書く |
 
+#### 3.3.1 集まりどうしの争いに三語を用いない理由
+
+C-02 の例は二人の間の対立である。集まりどうしの対立が争いや暴力に至るおそれのある場合，またはすでに至っている場合には，C-02 の代わりの手だて（双方が自分の核だけを書き，相手の核は問いとして示す）も含めて，三語を用いない。以下の文献は三語を扱ったものではなく，要旨までしか確認していない。
+
+（1）争いを減らすとは言えない。三語による記述にも，見えたことと推しはかりを分ける書き方にも，争いや暴力を減らすという裏付けは見つかっていない。近いのは相手側についての思い違いを正す試みであるが，結果は割れている。一国の党派については，暴力への支持が減ったという報告（Mernyk et al., 2022）と，敵意にも暴力の支持にも一貫した効果は無かったという報告（Dias et al., 2024）がある。別の社会で，暴力の起きていた時期に，相手側の大多数が暴力に反対しているという調査の結果を示すと，両方の側で暴力への反対が増えたという報告もある（Nir et al., 2023）。これらの報告は，目の前の危険についての警戒が思い違いであることを示すものではない。過去についての思い違いは，争いの原因ではなく症状かもしれないという指摘もある（Nyhan & Zeitzoff, 2018）。この文献は動機の決めつけを扱っていないが，著者は，それも争いの結果である可能性を除けないと考える。見方，気持ち，暴力の支持，行いは別の量である。気持ちが良くなっても，暴力の支持が減った明確な証拠は無かったという実験がある（Voelkel et al., 2023）。
+
+（2）逆に働く場合がある。相手の立場を想像すると読み取りが正確になるという一貫した証拠は見つからず，自信が増えることはあった（Eyal et al., 2018）。反対の意見の理由を自分で作るときに，その意見をもつ人の立場に立って作ると，そうしない場合より，その意見を受け入れにくくなることがある（Catapano et al., 2019）。この二つは，争う集まりの間の実験ではない。争いの続く地域で，相手の立場を考えた話し合いを促す番組を加えて流すと，加えなかった地域より，聞いた人の寛容さが低かったという報告もある（Paluck, 2010）。共通点に目を向ける接触は，力の弱い側に，実際には満たされない公平への期待を抱かせることがある（Saguy et al., 2009）。一方，多くの研究をまとめた分析では，接触と，不公正の感じ方の低さなどとの関連は，平均では見られたが小さく，研究によってばらつき，別の説明とも合うものであった（Reimer & Sengupta, 2023）。
+
+（3）次のことには用いない。（a）今，危険の中にいる人に書かせること。安全の確保と支援が先である。（b）被害を受けた人に，相手の核を書かせ，または相手への理解を求めること。内戦の後に，被害を受けた人が被害を語り，加えた人が加害を認める場を開いた研究では，許しと人のつながりは増えたが，心の健康は悪化した（Cilliers et al., 2016。この研究には誌上の論評が出ているが，その中身は確認していない）。（c）双方に核があることを，「お互いさま」とする説明に使うこと。双方を同じ形で書けることは，被害や責任が等しいことを意味しない。（d）だれが正しいかを決めること。行いが規範や法に反したか，事実がどうであったかは，それを扱う手続きと証拠によって判断する（C-04，C-05）。
+
+（4）相手の核の代わりに書けるのは，だれが，どこで，何人のうち何人が，何を言い，何をしたか，見ていないのはだれか，までである。争いの場面では，集まりの核は，推測の印を付けても書かない。人や場所が知られると危険が及びうる場合は，それらを書かず，記録も残さない。書くために，新たに相手を観察したり，数えたりしない。評価や指摘の用紙に相手の核の欄を設けない決まり（『組織の六つの場面における三語の用い方』）と，見ていないものを添える手順（『あいまいな励ましと指示の言葉を開く手順』4.6節）を，争いの場面に広げたものである。これが役に立つかは調べられていない。
+
+（5）今回確認した範囲で，無作為化の比較で，気持ちではなく暴力そのものが一年後に少なかったという報告は，書き方の研究ではなく，裁判によらない争いの解き方の手続きと規範を町ごとに教えた研究にある（Blattman et al., 2014）。そこでも，法によらない罰が増えるという害が報告されている。
+
 ### 3.4 区分D：現在の設計では効果を確認できない場面
 
 | 番号 | 場面 | 確認できない理由 | 確認に要るもの |
@@ -158,7 +173,8 @@ C-01，C-02，C-04，C-05，C-06，C-07，C-10，C-11 は，害が生じうる�
 （5）代わりの手だての欄は，各分野の専門家の確認を受けていない。  
 （6）例はすべて架空であり，現実の出来事に基づかない。  
 （7）区分の境目は明確でない。たとえば B-02 と C-12，A-03 と C-01 は，同じ場面の二つの面である。  
-（8）本書は，三語が役に立つ場面については何も述べない。本書を，目録の外では三語が役に立つことの根拠として引用することはできない。
+（8）本書は，三語が役に立つ場面については何も述べない。本書を，目録の外では三語が役に立つことの根拠として引用することはできない。  
+（9）3.3.1節の文献は，網羅的に集めたものではなく，本文を読んでいない。思い違いを正す試みの証拠は，一国の党派の対立と，態度の自己報告に偏る。用いない場合の範囲は著者の判断であり，争い，支援，安全の専門家の確認を受けていない。
 
 ## 7. 項目の追加と訂正の受け付け
 
@@ -166,9 +182,21 @@ C-01，C-02，C-04，C-05，C-06，C-07，C-10，C-11 は，害が生じうる�
 
 ## 文献
 
+3.3.1節で引いた12件（Blattman et al., 2014；Catapano et al., 2019；Cilliers et al., 2016；Dias et al., 2024；Eyal et al., 2018；Mernyk et al., 2022；Nir et al., 2023；Nyhan & Zeitzoff, 2018；Paluck, 2010；Reimer & Sengupta, 2023；Saguy et al., 2009；Voelkel et al., 2023）は，書誌と要旨までを確認したものであり，本文は読んでいない。
+
 Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. *Psychological Bulletin, 128*(4), 612–637. https://doi.org/10.1037/0033-2909.128.4.612
 
+Blattman, C., Hartman, A. C., & Blair, R. A. (2014). How to promote order and property rights under weak rule of law? An experiment in changing dispute resolution behavior through community education. *American Political Science Review, 108*(1), 100–120. https://doi.org/10.1017/s0003055413000543
+
+Catapano, R., Tormala, Z. L., & Rucker, D. D. (2019). Perspective taking and self-persuasion: Why "putting yourself in their shoes" reduces openness to attitude change. *Psychological Science, 30*(3), 424–435. https://doi.org/10.1177/0956797618822697
+
+Cilliers, J., Dube, O., & Siddiqi, B. (2016). Reconciling after civil conflict increases social capital but decreases individual well-being. *Science, 352*(6287), 787–794. https://doi.org/10.1126/science.aad9682
+
 Collins, H., Evans, R., & Gorman, M. (2007). Trading zones and interactional expertise. *Studies in History and Philosophy of Science Part A, 38*(4), 657–666. https://doi.org/10.1016/j.shpsa.2007.09.003
+
+Dias, N. C., Aarslew, L. F., Frederiksen, K. V. S., Lelkes, Y., Pradella, L., & Westwood, S. J. (2024). Correcting misperceptions of partisan opponents is not effective at treating democratic ills. *PNAS Nexus, 3*(8), pgae304. https://doi.org/10.1093/pnasnexus/pgae304
+
+Eyal, T., Steffel, M., & Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. *Journal of Personality and Social Psychology, 114*(4), 547–571. https://doi.org/10.1037/pspa0000115
 
 Galison, P. (1997). *Image and logic: A material culture of microphysics*. University of Chicago Press.
 
@@ -176,13 +204,33 @@ Gick, M. L., & Holyoak, K. J. (1980). Analogical problem solving. *Cognitive Psy
 
 Gruber, T. R. (1993). A translation approach to portable ontology specifications. *Knowledge Acquisition, 5*(2), 199–220. https://doi.org/10.1006/knac.1993.1008
 
+Mernyk, J. S., Pink, S. L., Druckman, J. N., & Willer, R. (2022). Correcting inaccurate metaperceptions reduces Americans' support for partisan violence. *Proceedings of the National Academy of Sciences, 119*(16), e2116851119. https://doi.org/10.1073/pnas.2116851119
+
+Nir, N., Nassir, Y., Hasson, Y., & Halperin, E. (2023). Kill or be killed: Can correcting misperceptions of out-group hostility de-escalate a violent inter-group out-break? *European Journal of Social Psychology, 53*(5), 1004–1018. https://doi.org/10.1002/ejsp.2949
+
+Nyhan, B., & Zeitzoff, T. (2018). Fighting the past: Perceptions of control, historical misperceptions, and corrective information in the Israeli-Palestinian conflict. *Political Psychology, 39*(3), 611–631. https://doi.org/10.1111/pops.12449
+
 Ostrom, E. (2009). A general framework for analyzing sustainability of social-ecological systems. *Science, 325*(5939), 419–422. https://doi.org/10.1126/science.1172133
+
+Paluck, E. L. (2010). Is it better not to talk? Group polarization, extended contact, and perspective taking in eastern Democratic Republic of Congo. *Personality and Social Psychology Bulletin, 36*(9), 1170–1185. https://doi.org/10.1177/0146167210379868
+
+Reimer, N. K., & Sengupta, N. K. (2023). Meta-analysis of the "ironic" effects of intergroup contact. *Journal of Personality and Social Psychology, 124*(2), 362–380. https://doi.org/10.1037/pspi0000404
+
+Saguy, T., Tausch, N., Dovidio, J. F., & Pratto, F. (2009). The irony of harmony: Intergroup contact can produce false expectations for equality. *Psychological Science, 20*(1), 114–121. https://doi.org/10.1111/j.1467-9280.2008.02261.x
 
 Sala, G., & Gobet, F. (2017). Does far transfer exist? Negative evidence from chess, music, and working memory training. *Current Directions in Psychological Science, 26*(6), 515–520. https://doi.org/10.1177/0963721417712760
 
 Star, S. L., & Griesemer, J. R. (1989). Institutional ecology, 'translations' and boundary objects: Amateurs and professionals in Berkeley's Museum of Vertebrate Zoology, 1907–39. *Social Studies of Science, 19*(3), 387–420. https://doi.org/10.1177/030631289019003001
 
-著者の文書：銘苅将永（2026）『三つの中心語の定義』第1.1版；『分野をまたぐ共通の記述の型としての三語：既存の枠組みとの比較，独自の点と限界，検証の設計』第1版；『問いの帳』第1版；『分野をまたぐ比較の実施一式』第1版。いずれも https://github.com/dv9m59gnz8-cyber/wave-core-theory および https://doi.org/10.5281/zenodo.25514334 に置く。
+Voelkel, J. G., Chu, J., Stagnaro, M. N., Mernyk, J. S., Redekopp, C., Pink, S. L., Druckman, J. N., Rand, D. G., & Willer, R. (2023). Interventions reducing affective polarization do not necessarily improve anti-democratic attitudes. *Nature Human Behaviour, 7*(1), 55–64. https://doi.org/10.1038/s41562-022-01466-9
+
+著者の文書：銘苅将永（2026）『三つの中心語の定義』第1.1版；『分野をまたぐ共通の記述の型としての三語：既存の枠組みとの比較，独自の点と限界，検証の設計』第1版；『問いの帳』第1版；『分野をまたぐ比較の実施一式』第1版；『組織の六つの場面における三語の用い方』第1.1版；『あいまいな励ましと指示の言葉を開く手順と，開かないほうがよい条件』第1版。いずれも https://github.com/dv9m59gnz8-cyber/wave-core-theory および https://doi.org/10.5281/zenodo.25514334 に置く。
+
+## 改訂の記録
+
+第1.1版（2026年12月25日）：3.3.1節（集まりどうしの争いに三語を用いない理由）を加えた。これに合わせて，要旨の一文，6節（9），文献12件，著者の文書2点，英語版の確認の範囲についての記載，本記録を加えた。三語の定義，28項目の数と各項目の記載（C-02 を含む），八つの問いは，第1版から変えていない。
+
+第1版（2026年12月23日）：最初の公開。
 
 ## 申告
 
