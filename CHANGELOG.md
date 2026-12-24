@@ -196,6 +196,21 @@ The DOI referring to all versions is 10.5281/zenodo.25514334.
 | Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added links to the document above and the booklet of forms, and the abstract to llms-full.txt |
 | .zenodo.json, CITATION.cff | 24 December 2026 | Added the document above to the description and abstract, and set the version in CITATION.cff to 1.9 |
 
+### 3.16 Changes after v1.9 (included in v1.10)
+
+The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.10 is the one after v1.9 and is not v1.1.
+
+| Document | Date | Change |
+|---|---|---|
+| Types of failure when a person and conversational AI make long documents together: a catalogue drawn from the working records of six documents, remedies and their limits, and a design for testing, version 1 (docs/wave-core-failure-catalogue-v1.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 | A proposed catalogue drawn from working records, and a design for testing. It was drawn from about two days of working records of a single project, and both the records and the classification were made by workers of a conversational AI. The number of items is not how readily failures occur. Whether the remedies and the checklist work has not been measured. Not peer reviewed; the measurement has not been carried out and has not been preregistered. It includes the range of the records and how items were picked up, 14 types (actual examples, where they enter, where they are found, remedies and their limits), reassignment of the types by another worker, features that cut across the types, correspondence with classifications of earlier research, what reading with the three terms may and does not add, the costs of remedies, a design for testing four questions, a one-page checklist (Appendix A), the sources of numbers (Appendix B), the values to be fixed before starting (Appendix C), and explanations of the types (Appendix D). No figures. 27 pages in Japanese, 36 in English |
+| One-page checklist for long documents made together with conversational AI (docs/failure-check-one-page.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 | Appendix A of the document above set on one page. Whether it works has not been measured. One page each |
+| Landing pages for the document (papers/wave-core-failure-catalogue-v1.ja.html, .en.html; new), sitemap (sitemap.xml) | 24 December 2026 | Added a Japanese and an English landing page for the document above, giving title, author, version, date, abstract, keywords, and links to the PDFs and the checklist. The status line states that the records are of a single project, that the records and the classification were made by workers of a conversational AI, that the number of items is not how readily failures occur, and that no effect has been measured. The keywords were assigned for the landing pages and do not appear in the document itself. Added the landing pages and the PDFs to the sitemap |
+| Website home page (index.html, index.ja.html) | 24 December 2026 | Added rows for the document above and the checklist to the list of documents, and an item on testing the checking procedure and the checklist to the list of what others are asked to test and propose |
+| Ledger of questions | 24 December 2026 | Added Section 2.8 with OQ-45 to OQ-48, the questions of Section 9 of the document above (the measurement has not been carried out, and the questions are open) |
+| README.md, README.ja.md | 24 December 2026 | Added one row to the table of reading order, two rows to the list of documents, and a paragraph on how to cite the document above to Section 8.1 |
+| Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added links to the document above and the checklist, and the abstract to llms-full.txt |
+| .zenodo.json, CITATION.cff | 24 December 2026 | Added the document above to the description and abstract, and set the version in CITATION.cff to 1.10 |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
