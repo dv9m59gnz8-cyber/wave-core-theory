@@ -28,7 +28,7 @@ In the author's view, its features are that it is not confined to one field and 
 
 ## 7. How does it relate to sycophancy in conversational AI?
 
-The author considers that sycophancy can be described as a state in which only the user's core is referred to and other cores are not. This is a proposal for description and has not been tested. A procedure for testing whether making several cores explicit to an AI reduces unwarranted agreement without reducing warranted changes of position (Test 2) has been fixed and published before execution, and has not yet been executed (Overview, Section 7.2; `preregistration/`).
+The author considers that sycophancy can be described as a state in which only the user's core is referred to and other cores are not. This is a proposal for description and has not been tested. A procedure for testing whether making several cores explicit to an AI reduces unwarranted agreement without reducing warranted changes of position (Test 2) has been fixed and published before execution, and has not yet been executed (Overview, Section 7.2; `preregistration/`). Procedures that users can carry out on their own side are set out, as hypotheses whose effects are untested and with a design for testing them, in the [paper on sycophancy](docs/wave-core-sycophancy-user-procedure-v1.en.pdf).
 
 ## 8. How should the 2025 documents be treated?
 

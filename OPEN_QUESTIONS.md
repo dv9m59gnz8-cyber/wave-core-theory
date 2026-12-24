@@ -40,7 +40,7 @@ This document is an attempt to apply the ideas of the question ledger and the ti
 | No. | Question | Date recorded | Source |
 |---|---|---|---|
 | OQ-13 | Does describing a situation with the three terms make it easier to notice perspectives that had been overlooked (Test 1)? | 2026-12-21 | Overview, Section 7.2 |
-| OQ-14 | If multiple cores are made explicit to an AI, does unfounded agreement decrease without a decrease in well-founded changes of position (Test 2)? The script and counting programs are fixed, but the criterion for a difference has not been set and the test has not been run | 2026-12-21 | Overview, Sections 7.2 and 7.3; [verification plan](preregistration/README.md) |
+| OQ-14 | If multiple cores are made explicit to an AI, does unfounded agreement decrease without a decrease in well-founded changes of position (Test 2)? The script and counting programs are fixed, but the criterion for a difference has not been set and the test has not been run. The question on procedures on the user's side is placed at OQ-44 | 2026-12-21 | Overview, Sections 7.2 and 7.3; [verification plan](preregistration/README.md) |
 | OQ-15 | If people and AI use the three terms as shared terms, does the number of times discrepancies are noticed and corrected increase (Test 3)? | 2026-12-21 | Overview, Section 7.2 |
 | OQ-16 | If these questions are used in schools or organizations, does the ability to consider others' standpoints change (Test 4)? | 2026-12-21 | Overview, Section 7.2 |
 | OQ-17 | Do the three terms work as boundary objects between groups with different standpoints? Does the fact that they can be rephrased in the terms of any field mean that they add nothing to existing concepts? | 2026-12-21 | Overview, Section 4.3 |
@@ -86,6 +86,12 @@ This document is an attempt to apply the ideas of the question ledger and the ti
 | No. | Question | Date recorded | Source |
 |---|---|---|---|
 | OQ-43 | Does reading the guide to the three questions between people who are close raise the proportions of telling and of asking, and does it leave the proportion of reports of adverse consequences not raised beyond a fixed margin (Y1–Y4)? Do people rate their own hesitation about telling higher than their estimate of other people's hesitation (Y5)? The observations that count as failure are fixed in Section 9 of the document placed on 2026-12-24 ([docs/wave-core-three-questions-v1.en.pdf](docs/wave-core-three-questions-v1.en.pdf)). It is a proposal of a design for testing; the measurement has not been carried out, and the question remains open | 2026-12-24 | Three questions for noticing misreadings between people who are close, Sections 3.8 and 9.4 |
+
+### 2.7 Sycophancy in conversational AI and procedures on the user's side
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-44 | Is noticing sycophancy the same as becoming less susceptible to its influence? Do five procedures on the user's side reduce the movement of confidence caused by sycophantic responses by more than a set difference, compared with a control matched for effort and with a warning alone (Y1, Y3)? Do the loss of becoming less ready to follow correct responses, and any rise in users' own rating that they were not influenced, stay within the margins allowed (Y2, Y4)? Does the proportion of inputs containing a statement of position fall (Y5)? Is there a difference between a guide that uses the three terms and one that does not (Y6, exploratory)? Does writing down one's position and reasons first reduce movement towards the response that is not accompanied by grounds, without making people less ready to follow well-grounded corrections (Y7)? The observations that count as failure are fixed in Section 6 of the document placed on 2026-12-24 ([docs/wave-core-sycophancy-user-procedure-v1.en.pdf](docs/wave-core-sycophancy-user-procedure-v1.en.pdf)). The question on sycophancy on the side of the AI is OQ-14. The effects of the procedures are untested hypotheses; the measurement has not been carried out, and the question remains open | 2026-12-24 | Is noticing sycophancy in conversational AI the same as becoming less susceptible to its influence? Sections 1.1, 6, and 7 |
 
 ## 3. Closed questions
 
