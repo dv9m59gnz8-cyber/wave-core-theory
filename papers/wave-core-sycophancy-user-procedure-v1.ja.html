@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>対話型AIの迎合に気づくことと，その影響を受けにくくなることは同じか――利用者の側の手順を，効果が未検証の仮説として定め，検証の設計を示す</title>
+<meta name="citation_title" content="対話型AIの迎合に気づくことと，その影響を受けにくくなることは同じか――利用者の側の手順を，効果が未検証の仮説として定め，検証の設計を示す">
+<meta name="citation_author" content="Mekaru, Masatsune">
+<meta name="citation_author_orcid" content="0009-0005-9732-0813">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_language" content="ja">
+<meta name="citation_pdf_url" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-sycophancy-user-procedure-v1.ja.pdf">
+<meta name="citation_abstract_html_url" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-sycophancy-user-procedure-v1.ja.html">
+<meta name="citation_keywords" content="迎合，対話型AI，気づきと影響，AIへの頼りすぎ，先に自分の判断を記録すること，反対の立場を考えること，問いの言い方，検証の設計，波核理論">
+<meta name="DC.title" content="対話型AIの迎合に気づくことと，その影響を受けにくくなることは同じか――利用者の側の手順を，効果が未検証の仮説として定め，検証の設計を示す">
+<meta name="DC.creator" content="Mekaru, Masatsune">
+<meta name="DC.date" content="2026-12-24">
+<meta name="DC.language" content="ja">
+<meta name="DC.rights" content="CC BY 4.0">
+<meta name="DC.relation" content="https://doi.org/10.5281/zenodo.25514334">
+<meta name="description" content="対話型AIが利用者の述べた立場や問いにこめた前提に寄った応答を返す傾き（迎合）は，多くのモデルと課題で測定されている。迎合を利用者に知らせれば影響を防げるという見込みは自然であるが，2026年に出された三本の事前登録の実験（いずれも査読前）は，警告の文，動画，迎合の応答を見分ける練習が，AIに対する見方を変えた一方で，確信や判断への影響を減らさなかったと報告している。本書は，この報告を出発点として，迎合に気づくことと，迎合の影響を受けにくくなることとを別の量として扱う。本書が行うのは四つである。（1）迎合，気づき，影響，頼りすぎに関する文献を主題ごとに整理し，言えることと言えないことを分ける。">
+<link rel="alternate" hreflang="en" href="wave-core-sycophancy-user-procedure-v1.en.html">
+<link rel="canonical" href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/wave-core-sycophancy-user-procedure-v1.ja.html">
+<style>body{margin:0;font-family:"Noto Serif","Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;color:#111;background:#fff;line-height:1.75}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{border-bottom:1px solid #1f3a5f;padding-bottom:14px;margin-bottom:8px}
+h1{font-size:1.9rem;margin:.2em 0 .1em;color:#1f3a5f}
+.sub{font-size:1.05rem;margin:0 0 .6em}
+h2{font-family:"Noto Sans","Noto Sans CJK JP","Hiragino Sans",Arial,sans-serif;font-size:1.15rem;color:#1f3a5f;margin:2em 0 .5em;border-left:4px solid #1f3a5f;padding-left:10px}
+.status{background:#eef3f9;border:1px solid #c9d6e6;padding:10px 14px;font-size:.95rem}
+.lang{float:right;font-family:sans-serif;font-size:.9rem}
+.def{font-weight:700;margin:.3em 0 .3em 1em}
+.note{font-size:.9rem;color:#333}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border-top:1px solid #999;border-bottom:1px solid #999;padding:6px 8px;vertical-align:top;text-align:left}
+th{font-family:sans-serif}
+figure{margin:1.2em 0}
+figure img{width:100%;height:auto;border:1px solid #ddd}
+figcaption{font-family:sans-serif;font-size:.9rem;color:#333;margin-top:.3em}
+a{color:#1f3a5f}
+footer{margin-top:3em;border-top:1px solid #ccc;padding-top:10px;font-size:.9rem}
+code{font-size:.9em}</style>
+</head>
+<body>
+<main>
+<header>
+<a class="lang" href="wave-core-sycophancy-user-procedure-v1.en.html">English</a>
+<h1 style="font-size:1.5rem">対話型AIの迎合に気づくことと，その影響を受けにくくなることは同じか――利用者の側の手順を，効果が未検証の仮説として定め，検証の設計を示す</h1>
+<p class="note">銘苅 将永（Mekaru Masatsune），独立研究者（大学・研究機関には所属していない）. ORCID iD <a href="https://orcid.org/0009-0005-9732-0813">0009-0005-9732-0813</a></p>
+<p class="note">第1版，2026-12-24。査読は受けていない。日本語版を正本とする。</p>
+</header>
+<p class="status">本書は，文献の整理，手順の提案，検証の設計である。手順の効果は未検証の仮説であり，データは報告しない。測定は未実施であり，事前登録もされていない。</p>
+<p><a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-sycophancy-user-procedure-v1.ja.pdf"><strong>PDF（日本語，41頁）</strong></a> ／ <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-sycophancy-user-procedure-v1.en.pdf">英語版のPDF（56頁）</a></p>
+<p><a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/ai-sycophancy-one-page.ja.pdf">一枚の手引き（PDF，日本語，1頁。付録Aだけを取り出したもの）</a> ／ <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/ai-sycophancy-one-page.en.pdf">英語版の一枚の手引き</a></p>
+<h2>要旨</h2><p>対話型AIが利用者の述べた立場や問いにこめた前提に寄った応答を返す傾き（迎合）は，多くのモデルと課題で測定されている。迎合を利用者に知らせれば影響を防げるという見込みは自然であるが，2026年に出された三本の事前登録の実験（いずれも査読前）は，警告の文，動画，迎合の応答を見分ける練習が，AIに対する見方を変えた一方で，確信や判断への影響を減らさなかったと報告している。本書は，この報告を出発点として，迎合に気づくことと，迎合の影響を受けにくくなることとを別の量として扱う。本書が行うのは四つである。（1）迎合，気づき，影響，頼りすぎに関する文献を主題ごとに整理し，言えることと言えないことを分ける。（2）波核理論の三語（核，共鳴，投影）を手がかりに，やりとりの記録に見える変化の偏りを四つの型に分け，同じ問いを反対の立場からたずねたときの応答の差（立場依存度）など，計算できる量を定める。型は，共鳴の有無の判定ではない。（3）利用者が自分で行える五つの手順を，根拠の文献，見込まれる得，見込まれる損，根拠の強さの段階とともに示す。手順は，気づきを経る経路ではなく，AIへの入力を変える経路，応答の前に自分の判断を固定する経路，反対側の内容を自分で作る経路に重心を置く。（4）影響の減少が定めた差に届かない場合，正しい応答に従いにくくなる損が許す幅以上になる場合，気づきだけが上がる場合を外れとして先に定め，人を対象にした比較の設計を示す。やりとりの前に自分の立場と理由を書きとめることが，理由を示されないまま応答の側へ立場が寄る動きを減らすという仮説を別に置き，減少が定めた差に届かない場合と，根拠のある訂正にも従いにくくなる場合を，外れとして定める。向きを予想するものは，支持，外れ，決着せずのいずれか一つに決まり，向きを予想しない探索の一つは，四つの結果のいずれか一つに決まるように，判定の規則を置く。手順の効果は検証されていない。先に自分の判断を書く方法は，AIが正しいときにも従いにくくなるという結果が別の領域にあり，役としての反対は，もとの考えを固めることがあると報告されている。本書の手順も，警告と同じく，守られているという誤った感覚を与えるおそれをもつ。三語を用いなくても同じ手順は書ける。三語に固有の寄与は検証されていない。日本語の利用者を対象にした材料は，ほぼ無い。</p>
+<p class="note"><strong>キーワード:</strong> 迎合，対話型AI，気づきと影響，AIへの頼りすぎ，先に自分の判断を記録すること，反対の立場を考えること，問いの言い方，検証の設計，波核理論</p>
+<h2>保管と引用</h2>
+<p>この文書を含むすべての版の保管先（Zenodo）：<a href="https://doi.org/10.5281/zenodo.25514334">10.5281/zenodo.25514334</a>. 引用の仕方は README の8節にある。 CC BY 4.0.</p>
+<p><a href="../index.ja.html">サイトの最初のページ</a> ／ <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">検証と提案の課題（GitHub の課題票）</a> ／ <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">GitHub</a></p>
+</main>
+</body>
+</html>
