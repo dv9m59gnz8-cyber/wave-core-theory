@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>間（ま）｜Ma: what stays between</title>
-<meta name="description" content="ふたつは変わりつづける。残るのは，間のほう。さわって見る小さな作品 / A small piece to touch: the two keep changing; what stays is between them">
+<meta name="description" content="ふたつは変わりつづける。この作品で残るのは，間のほう。さわって見る小さな作品 / A small piece to touch: the two keep changing; in this piece, what stays is between them">
 <meta name="author" content="Masatsune Mekaru">
 <meta property="og:title" content="間（ま） / Ma: what stays between">
-<meta property="og:description" content="ふたつは変わりつづける。残るのは，間のほう。">
+<meta property="og:description" content="ふたつは変わりつづける。この作品で残るのは，間のほう。">
 <style>
 html,body{margin:0;height:100%;background:#12171f;color:#efe9dc;overflow:hidden;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Noto Serif",Georgia,serif}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
@@ -33,13 +33,13 @@ button[hidden],#bar[hidden],#say[hidden]{display:none}
 <script>
 'use strict';
 const T={ja:{lang:'English',about:'これは何か',close:'もどる',snd:'音',old:'はじめの形',add:'ひとつ増やす',cut:'間をほどく',
-s0:'ふたつは，それぞれ変わっていきます。\nひとつを動かして，近づけてみてください。',s1:'どちらも，少し変わりました。',s2:'離してみてください。',s3:'離れても，間に残りました。',s4:'ふたつとも，変わりました。\n残っているのは，間のほうです。',s4b:'「はじめの形」を押すと，見くらべられます。',cutd:'ほどけました。\nどちらも，欠けてはいません。',more:'増えても，おなじです。\nひとつずつ，近づけてみてください。',
+s0:'ふたつは，それぞれ変わっていきます。\nひとつを動かして，近づけてみてください。',s1:'どちらも，少し変わりました。',s2:'離してみてください。',s3:'離れても，間に残りました。',s4:'ふたつとも，変わりました。\nこの作品で残るのは，間の線と，音の隔たりです。',s4b:'「はじめの形」を押すと，見くらべられます。',cutd:'ほどけました。\nどちらも，欠けてはいません。',more:'ふたつより多くても，ためせます。\nひとつずつ，近づけてみてください。',
 aria:'ふたつの形が，変わりながら漂っている。矢印キーで，ひとつを動かせる。',
-ab:['<p>形は，止まることなく変わります。近づくと，たがいに影響して，両方が変わります。一度近づいたふたつの間には，線が残ります。</p>','<p>音を出すと，もうひとつのことが分かります。ふたつの音は，高くなったり低くなったりします。けれど，出会ったあとは，<strong>音と音の隔たりだけが変わりません。</strong>曲の高さを変えて歌っても，同じ曲だと分かるのと，同じことです。</p>','<p>線は，ほどくことができます。残るほうがよい間も，ほどいたほうがよい間もあります。ほどいても，形は欠けません。</p>','<p>これは，波核理論から思いついた想像の作品です。人の心や関係について，何かを確認したものではありません。理論の定義にも入っていません。対話型AIを使って作りました。記録は何も取りません。</p>','<p>だれかの顔が浮かんだら，それで十分です。</p>','<p><a href="start.ja.html">はじめての方へ：日常の五つの場面から読む</a></p>']},
+ab:['<p>形は，止まることなく変わります。近づくと，たがいに影響して，両方が変わります。一度近づいたふたつの間には，線が残ります。</p>','<p>音を出すと，もうひとつのことが分かります。ふたつの音は，高くなったり低くなったりします。けれど，出会ったあとは，<strong>音と音の隔たりだけが保たれます。</strong>そうなるように作ってあります。高すぎる音と低すぎる音は出さないので，数が多いときは，隔たりが崩れて聞こえることがあります。曲の高さを変えて歌っても同じ曲に聞こえることがあるのと，形が似ています。</p>','<p>線は，ほどくことができます。残るほうがよい間も，ほどいたほうがよい間もあります。ほどいても，形は欠けません。</p>','<p>これは，波核理論から思いついた想像の作品です。人の心や関係について，何かを確認したものではありません。理論の定義にも入っていません。対話型AIを使って作りました。記録は何も取りません。</p>','<p>だれかの顔が浮かんだら，それで十分です。</p>','<p><a href="start.ja.html">はじめての方へ：日常の五つの場面から読む</a></p>']},
 en:{lang:'日本語',about:'What is this',close:'Back',snd:'Sound',old:'First shapes',add:'Add one',cut:'Untie',
-s0:'The two keep changing, each on its own.\nMove one of them near the other.',s1:'Both have changed a little.',s2:'Now move them apart.',s3:'They are apart, and something stayed between them.',s4:'Both have changed.\nWhat stays is between them.',s4b:'Press “First shapes” to compare.',cutd:'Untied.\nNeither of them is missing anything.',more:'With more of them, it is the same.\nBring them near, one at a time.',
+s0:'The two keep changing, each on its own.\nMove one of them near the other.',s1:'Both have changed a little.',s2:'Now move them apart.',s3:'They are apart, and something stayed between them.',s4:'Both have changed.\nIn this piece, what stays is the line and the distance between the notes.',s4b:'Press “First shapes” to compare.',cutd:'Untied.\nNeither of them is missing anything.',more:'You can try it with more than two.\nBring them near, one at a time.',
 aria:'Two shapes drift while changing. Arrow keys move one of them.',
-ab:['<p>The shapes never stop changing. When two come near, each acts on the other and both change. Once two have been near, a line stays between them.</p>','<p>Turn on the sound and you can hear one more thing. The two notes rise and fall. After they have met, <strong>only the distance between the notes stays the same.</strong> It is the same reason a song is still that song when you sing it higher or lower.</p>','<p>A line can be untied. Some are better kept and some are better untied. Untying takes nothing away from either shape.</p>','<p>This is a work of imagination that grew out of Wave-Core Theory. It does not show anything about minds or relationships to be true, and it is not part of the definitions of the theory. It was made using a conversational AI, and the English has not been checked by a person who can read it. Nothing you do here is recorded.</p>','<p>If someone came to mind, that is enough.</p>','<p><a href="start.html">Start here: five everyday scenes</a></p>']}};
+ab:['<p>The shapes never stop changing. When two come near, each acts on the other and both change. Once two have been near, a line stays between them.</p>','<p>Turn on the sound and you can hear one more thing. The two notes rise and fall. After they have met, <strong>only the distance between the notes is kept.</strong> It is built to work that way. Very high and very low notes are not played, so with many shapes the distance can sound as if it slips. It resembles the way a song can still sound like the same song when you sing it higher or lower.</p>','<p>A line can be untied. Some are better kept and some are better untied. Untying takes nothing away from either shape.</p>','<p>This is a work of imagination that grew out of Wave-Core Theory. It does not show anything about minds or relationships to be true, and it is not part of the definitions of the theory. It was made using a conversational AI, and the English has not been checked by a person who can read it. Nothing you do here is recorded.</p>','<p>If someone came to mind, that is enough.</p>','<p><a href="start.html">Start here: five everyday scenes</a></p>']}};
 let L=(navigator.language||'ja').startsWith('ja')?'ja':'en';
 const q=new URLSearchParams(location.search).get('lang'); if(q==='en'||q==='ja')L=q;
 const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d');
