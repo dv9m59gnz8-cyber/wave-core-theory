@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 159" width="504pt" height="159pt" font-family="Noto Serif CJK JP, serif" role="img">
+<title>図13 四つの型</title>
+<rect x="0.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="0.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="60.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">物語の読書</text>
+<path d="M20.5,44.0 L99.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="20.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="99.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M20.5,30.0 L93.5,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="97.5,30.0 92.5,27.0 92.5,33.0" fill="#000"/>
+<polygon points="99.5,39.4 104.1,44.0 99.5,48.6 94.9,44.0" fill="#000"/>
+<text x="5.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X：読者</text>
+<text x="114.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y：文章</text>
+<text x="60.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c は 1</text>
+<text x="60.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">文章の側は</text>
+<text x="60.5" y="107.5" font-size="9" text-anchor="middle" fill="#000">動く余地なし</text>
+<text x="60.5" y="119.0" font-size="9" text-anchor="middle" fill="#000">（設計上の 0）</text>
+<rect x="128.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="128.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="188.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">説得</text>
+<path d="M148.5,44.0 L227.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="148.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="227.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M148.5,30.0 L221.5,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="225.5,30.0 220.5,27.0 220.5,33.0" fill="#000"/>
+<polygon points="227.5,39.4 232.1,44.0 227.5,48.6 222.9,44.0" fill="#000"/>
+<path d="M227.5,57.0 L205.5,57.0" fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/><polygon points="201.5,57.0 206.5,54.0 206.5,60.0" fill="#000"/>
+<text x="133.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X：受け手</text>
+<text x="242.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y：送り手</text>
+<text x="188.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c は 1 に近い</text>
+<text x="188.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">送り手は動く余地をもつ</text>
+<text x="188.5" y="107.5" font-size="9" text-anchor="middle" fill="#000">が，動かなかった</text>
+<text x="188.5" y="119.0" font-size="9" text-anchor="middle" fill="#000">（観察された 0）</text>
+<rect x="256.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="256.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="316.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">対話型AIの迎合</text>
+<path d="M276.5,44.0 L355.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="276.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="355.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M355.5,30.0 L282.5,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="278.5,30.0 283.5,27.0 283.5,33.0" fill="#000"/>
+<polygon points="276.5,39.4 281.1,44.0 276.5,48.6 271.9,44.0" fill="#000"/>
+<path d="M276.5,57.0 L298.5,57.0" fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/><polygon points="302.5,57.0 297.5,54.0 297.5,60.0" fill="#000"/>
+<text x="261.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X：利用者</text>
+<text x="370.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y：対話型AI</text>
+<text x="316.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c は 0 に近い</text>
+<text x="316.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">利用者は動く余地をもつ</text>
+<text x="316.5" y="107.5" font-size="9" text-anchor="middle" fill="#000">が，動かなかった</text>
+<text x="316.5" y="119.0" font-size="9" text-anchor="middle" fill="#000">（観察された 0）</text>
+<rect x="384.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="384.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="444.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">相互の作用</text>
+<path d="M404.5,44.0 L483.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="404.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="483.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M404.5,30.0 L436.0,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="440.0,30.0 435.0,27.0 435.0,33.0" fill="#000"/>
+<path d="M483.5,30.0 L452.0,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="448.0,30.0 453.0,27.0 453.0,33.0" fill="#000"/>
+<polygon points="444.0,39.4 448.6,44.0 444.0,48.6 439.4,44.0" fill="#000"/>
+<text x="389.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X：一方</text>
+<text x="498.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y：他方</text>
+<text x="444.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c は両端から離れた値</text>
+<text x="444.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">両方の側が動く</text>
+<circle cx="7.0" cy="136.0" r="4" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="16.0" y="139.0" font-size="9" text-anchor="start" fill="#000">出発点</text>
+<polygon points="63.0,132.0 67.0,136.0 63.0,140.0 59.0,136.0" fill="#000"/>
+<text x="71.0" y="139.0" font-size="9" text-anchor="start" fill="#000">中心</text>
+<path d="M105.0,136.0 L121.0,136.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="125.0,136.0 120.0,133.0 120.0,139.0" fill="#000"/>
+<text x="130.0" y="139.0" font-size="9" text-anchor="start" fill="#000">動き</text>
+<path d="M164.0,136.0 L180.0,136.0" fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/><polygon points="184.0,136.0 179.0,133.0 179.0,139.0" fill="#000"/>
+<text x="189.0" y="139.0" font-size="9" text-anchor="start" fill="#000">動く余地はあったが動かなかった側</text>
+<text x="2.0" y="154.0" font-size="9" text-anchor="start" fill="#000">c だけでは型は分かれない。（イ）と（ロ）の記録を併せて用いる。</text>
+</svg>

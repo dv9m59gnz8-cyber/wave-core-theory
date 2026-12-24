@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 159" width="504pt" height="159pt" font-family="Noto Serif CJK JP, serif" role="img">
+<title>Figure 13. Four types</title>
+<rect x="0.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="0.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="60.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">Reading a narrative</text>
+<path d="M20.5,44.0 L99.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="20.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="99.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M20.5,30.0 L93.5,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="97.5,30.0 92.5,27.0 92.5,33.0" fill="#000"/>
+<polygon points="99.5,39.4 104.1,44.0 99.5,48.6 94.9,44.0" fill="#000"/>
+<text x="5.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X: reader</text>
+<text x="114.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y: text</text>
+<text x="60.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c is 1</text>
+<text x="60.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">The text has no</text>
+<text x="60.5" y="107.5" font-size="9" text-anchor="middle" fill="#000">room to move</text>
+<text x="60.5" y="119.0" font-size="9" text-anchor="middle" fill="#000">(0 by design)</text>
+<rect x="128.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="128.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="188.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">Persuasion</text>
+<path d="M148.5,44.0 L227.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="148.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="227.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M148.5,30.0 L221.5,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="225.5,30.0 220.5,27.0 220.5,33.0" fill="#000"/>
+<polygon points="227.5,39.4 232.1,44.0 227.5,48.6 222.9,44.0" fill="#000"/>
+<path d="M227.5,57.0 L205.5,57.0" fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/><polygon points="201.5,57.0 206.5,54.0 206.5,60.0" fill="#000"/>
+<text x="133.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X: receiver</text>
+<text x="242.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y: sender</text>
+<text x="188.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c is close to 1</text>
+<text x="188.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">The sender had room</text>
+<text x="188.5" y="107.5" font-size="9" text-anchor="middle" fill="#000">to move but did not</text>
+<text x="188.5" y="119.0" font-size="9" text-anchor="middle" fill="#000">(observed 0)</text>
+<rect x="256.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="256.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="316.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">Sycophancy of AI</text>
+<path d="M276.5,44.0 L355.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="276.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="355.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M355.5,30.0 L282.5,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="278.5,30.0 283.5,27.0 283.5,33.0" fill="#000"/>
+<polygon points="276.5,39.4 281.1,44.0 276.5,48.6 271.9,44.0" fill="#000"/>
+<path d="M276.5,57.0 L298.5,57.0" fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/><polygon points="302.5,57.0 297.5,54.0 297.5,60.0" fill="#000"/>
+<text x="261.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X: user</text>
+<text x="370.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y: AI</text>
+<text x="316.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c is close to 0</text>
+<text x="316.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">The user had room</text>
+<text x="316.5" y="107.5" font-size="9" text-anchor="middle" fill="#000">to move but did not</text>
+<text x="316.5" y="119.0" font-size="9" text-anchor="middle" fill="#000">(observed 0)</text>
+<rect x="384.5" y="1.0" width="119.0" height="124.0" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="384.5" y="1.0" width="119.0" height="17.0" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="444.5" y="13.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">Reciprocal movement</text>
+<path d="M404.5,44.0 L483.5,44.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="404.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="483.5" cy="44.0" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M404.5,30.0 L436.0,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="440.0,30.0 435.0,27.0 435.0,33.0" fill="#000"/>
+<path d="M483.5,30.0 L452.0,30.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="448.0,30.0 453.0,27.0 453.0,33.0" fill="#000"/>
+<polygon points="444.0,39.4 448.6,44.0 444.0,48.6 439.4,44.0" fill="#000"/>
+<text x="389.5" y="70.0" font-size="9" text-anchor="start" fill="#000">X: one side</text>
+<text x="498.5" y="70.0" font-size="9" text-anchor="end" fill="#000">Y: other side</text>
+<text x="444.5" y="84.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">c is away from 0 and 1</text>
+<text x="444.5" y="96.0" font-size="9" text-anchor="middle" fill="#000">Both sides move</text>
+<circle cx="7.0" cy="136.0" r="4" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="16.0" y="139.0" font-size="9" text-anchor="start" fill="#000">starting point</text>
+<polygon points="106.0,132.0 110.0,136.0 106.0,140.0 102.0,136.0" fill="#000"/>
+<text x="114.0" y="139.0" font-size="9" text-anchor="start" fill="#000">centre</text>
+<path d="M160.0,136.0 L176.0,136.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="180.0,136.0 175.0,133.0 175.0,139.0" fill="#000"/>
+<text x="185.0" y="139.0" font-size="9" text-anchor="start" fill="#000">movement</text>
+<path d="M241.0,136.0 L257.0,136.0" fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/><polygon points="261.0,136.0 256.0,133.0 256.0,139.0" fill="#000"/>
+<text x="266.0" y="139.0" font-size="9" text-anchor="start" fill="#000">room to move, but no movement</text>
+<text x="2.0" y="154.0" font-size="9" text-anchor="start" fill="#000">c alone does not separate the types. The records (α) and (β) are used together with it.</text>
+</svg>

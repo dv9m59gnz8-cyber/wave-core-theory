@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 222" width="504pt" height="222pt" font-family="Noto Serif CJK JP, serif" role="img">
+<title>図12 投影から核を推定する四つの段</title>
+<rect x="96.0" y="2.0" width="407.0" height="184.0" fill="#f2f2f2" stroke="#000" stroke-width="0.6"/>
+<text x="102.0" y="14.0" font-size="9" text-anchor="start" font-weight="700" fill="#000">読者</text>
+<rect x="202.0" y="18.0" width="200.0" height="128.0" fill="#e0e0e0" stroke="#000" stroke-width="0.8"/>
+<text x="302.0" y="32.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">推定された核（読者の内）</text>
+<rect x="1.0" y="46.0" width="80.0" height="66.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="41.0" y="64.2" font-size="9" text-anchor="middle" font-weight="700" fill="#000">文章</text>
+<text x="41.0" y="76.2" font-size="9" text-anchor="middle" fill="#000">（投影のみ）</text>
+<text x="41.0" y="88.2" font-size="9" text-anchor="middle" fill="#000">言葉，行い，</text>
+<text x="41.0" y="100.2" font-size="9" text-anchor="middle" fill="#000">見え方の記述</text>
+<rect x="107.0" y="46.0" width="80.0" height="66.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="147.0" y="70.2" font-size="9" text-anchor="middle" font-weight="700" fill="#000">段1</text>
+<text x="147.0" y="82.2" font-size="9" text-anchor="middle" fill="#000">投影の</text>
+<text x="147.0" y="94.2" font-size="9" text-anchor="middle" fill="#000">受け取り</text>
+<rect x="211.0" y="46.0" width="80.0" height="66.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="251.0" y="76.2" font-size="9" text-anchor="middle" font-weight="700" fill="#000">段2</text>
+<text x="251.0" y="88.2" font-size="9" text-anchor="middle" fill="#000">核の推定</text>
+<rect x="313.0" y="46.0" width="80.0" height="66.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="353.0" y="76.2" font-size="9" text-anchor="middle" font-weight="700" fill="#000">段3</text>
+<text x="353.0" y="88.2" font-size="9" text-anchor="middle" fill="#000">推定の改訂</text>
+<rect x="417.0" y="46.0" width="80.0" height="66.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="457.0" y="70.2" font-size="9" text-anchor="middle" font-weight="700" fill="#000">段4</text>
+<text x="457.0" y="82.2" font-size="9" text-anchor="middle" fill="#000">読者自身の</text>
+<text x="457.0" y="94.2" font-size="9" text-anchor="middle" fill="#000">核への作用</text>
+<path d="M82.0,79.0 L102.0,79.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="106.0,79.0 101.0,76.0 101.0,82.0" fill="#000"/>
+<path d="M188.0,79.0 L206.0,79.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="210.0,79.0 205.0,76.0 205.0,82.0" fill="#000"/>
+<path d="M292.0,79.0 L308.0,79.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="312.0,79.0 307.0,76.0 307.0,82.0" fill="#000"/>
+<path d="M394.0,79.0 L412.0,79.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="416.0,79.0 411.0,76.0 411.0,82.0" fill="#000"/>
+<path d="M353.0,112.0 L353.0,128.0 L251.0,128.0 L251.0,117.0" fill="none" stroke="#000" stroke-width="1"/><polygon points="251.0,113.0 248.0,118.0 254.0,118.0" fill="#000"/>
+<text x="302.0" y="140.0" font-size="9" text-anchor="middle" fill="#000">改訂</text>
+<path d="M457.0,112.0 L457.0,121.0" fill="none" stroke="#000" stroke-width="0.6"/>
+<text x="457.0" y="131.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">測る三つの量</text>
+<text x="457.0" y="143.0" font-size="9" text-anchor="middle" fill="#000">移入の尺度</text>
+<text x="457.0" y="155.0" font-size="9" text-anchor="middle" fill="#000">信念・態度の変化</text>
+<text x="457.0" y="167.0" font-size="9" text-anchor="middle" fill="#000">感動の評定</text>
+<rect x="1.0" y="194.0" width="80.0" height="24.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="41.0" y="209.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">作者</text>
+<path d="M330.0,186.0 L330.0,206.0 L86.0,206.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 2.5"/><polygon points="82.0,206.0 87.0,203.0 87.0,209.0" fill="#000"/>
+<text x="94.0" y="200.0" font-size="9" text-anchor="start" fill="#000">候補C：読者の反応が作者に届く経路</text>
+<text x="94.0" y="217.0" font-size="9" text-anchor="start" fill="#000">（経路がある場合に限る）</text>
+</svg>
