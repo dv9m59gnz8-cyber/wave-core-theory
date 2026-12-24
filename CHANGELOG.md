@@ -147,6 +147,21 @@ The DOI referring to all versions is 10.5281/zenodo.25514334.
 | Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added a link to the document above, and its abstract to llms-full.txt |
 | .zenodo.json, CITATION.cff | 24 December 2026 | Added the document above to the description and abstract, and set the version to 1.6 |
 
+### 3.13 Changes after v1.6 (included in v1.7)
+
+The DOI referring to all versions is 10.5281/zenodo.25514334.
+
+| Document | Date | Change |
+|---|---|---|
+| Three questions for noticing misreadings between people who are close: a review of research on telling and asking, a map in three terms, and a design for testing, version 1 (docs/wave-core-three-questions-v1.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 | A review of research, a map in three terms, and a proposal of a design for testing. The effect has not been confirmed; the measurement has not been carried out and has not been preregistered. It includes a review of earlier research on telling and asking between people who are close (what was reported, who was studied, the state of replication, what can and cannot be said), a map in the three terms, three questions and three actions, situations in which it is better not to use them, a table of what has been confirmed and what has not, a design for testing that compares three conditions (predictions Y1 to Y5 with the observations that count as failure, and a safety rule), a one-page guide (Appendix A), outlines for classes and training sessions (Appendix B; not tried), the sources of numbers, and the values to be fixed before registration. Does not claim that the three questions improve a relationship. No figures. 30 pages in Japanese, 40 in English |
+| Three questions between people who are close: a one-page guide (docs/three-questions-one-page.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 | Appendix A of the document above set on one page, with the source, the licence, and the statement that whether it works has not been studied at the foot. One page each |
+| Landing pages for the document (papers/wave-core-three-questions-v1.ja.html, .en.html; new), sitemap (sitemap.xml) | 24 December 2026 | Added a Japanese and an English landing page for the document above, giving title, author, version, date, abstract, keywords, and links to the PDFs and the one-page guide. The status line states that the effect has not been confirmed and that the measurement has not been carried out. The keywords were assigned for the landing pages and do not appear in the document itself. Added the landing pages and the PDFs to the sitemap |
+| Website home page (index.html, index.ja.html) | 24 December 2026 | Added rows for the document above and the one-page guide to the list of documents, and an item on measuring the three questions to the list of what others are asked to test and propose |
+| Ledger of questions | 24 December 2026 | Added Section 2.6 with OQ-43, the question corresponding to the document above (the measurement has not been carried out, and the question is open). Stated in Section 1 how the numbers OQ-39 to OQ-42 are treated |
+| README.md, README.ja.md | 24 December 2026 | Added one row to the table of reading order, two rows to the list of documents, and a paragraph on how to cite the document above to Section 8.1 |
+| Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added links to the document above and the one-page guide, and the abstract to llms-full.txt |
+| .zenodo.json, CITATION.cff | 24 December 2026 | Added the document above to the description and abstract, and set the version in CITATION.cff to 1.7 |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.

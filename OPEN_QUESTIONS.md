@@ -14,6 +14,7 @@ This document is an attempt to apply the ideas of the question ledger and the ti
 - When a question is closed, its row is not deleted: it is moved from the tables in Section 2 to the table in Section 3, with the date of closing and what closed it. A closed question is reopened if new grounds appear, with the date and the reason.
 - The wording of the questions has been adjusted in this document. The exact scope of each question follows its source section. Where the two diverge, the source document takes precedence.
 - The numbers (OQ-01 and so on) belong to this document only and are distinct from P and N in the NBIES document, H in the Applications and Possibilities, and the schemes F, R, and H in the preregistration. The correspondence of terms is given in the [glossary](docs/glossary.md).
+- The numbers OQ-39 to OQ-42 are reserved for the questions of another paper in preparation. They are not missing numbers and will be added to this document in a later version (noted 2026-12-24).
 
 ## 2. Open questions
 
@@ -79,6 +80,12 @@ This document is an attempt to apply the ideas of the question ledger and the ti
 |---|---|---|---|
 | OQ-37 | Does applying the question ledger and the time-stamped record to the running of this project reduce overlooked questions and the confusion of closed questions? What would have to be counted to judge this? | 2026-12-22 | Raised in this document |
 | OQ-38 | Which questions in the design-stage records (`designs/` and others) have not been carried over into the current documents? | 2026-12-22 | Raised in this document (see the note in [designs/](designs/README.md)) |
+
+### 2.6 Three questions between people who are close
+
+| No. | Question | Date recorded | Source |
+|---|---|---|---|
+| OQ-43 | Does reading the guide to the three questions between people who are close raise the proportions of telling and of asking, and does it leave the proportion of reports of adverse consequences not raised beyond a fixed margin (Y1–Y4)? Do people rate their own hesitation about telling higher than their estimate of other people's hesitation (Y5)? The observations that count as failure are fixed in Section 9 of the document placed on 2026-12-24 ([docs/wave-core-three-questions-v1.en.pdf](docs/wave-core-three-questions-v1.en.pdf)). It is a proposal of a design for testing; the measurement has not been carried out, and the question remains open | 2026-12-24 | Three questions for noticing misreadings between people who are close, Sections 3.8 and 9.4 |
 
 ## 3. Closed questions
 
