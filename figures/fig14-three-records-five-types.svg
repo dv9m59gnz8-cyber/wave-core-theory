@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 269" width="504pt" height="269pt" font-family="Noto Serif CJK JP, serif" role="img">
+<title>図14 五つの型と，思い出せない場合</title>
+<defs><pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#fff"/><line x1="0" y1="0" x2="0" y2="4" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<rect x="0.5" y="0.5" width="503" height="27" fill="#e0e0e0" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="17.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">置き場</text>
+<text x="78.0" y="17.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">前の記録</text>
+<text x="134.0" y="17.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">思い出し</text>
+<text x="190.0" y="17.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">今の記録</text>
+<text x="222.0" y="17.5" font-size="9" text-anchor="start" font-weight="700" fill="#000">呼び名</text>
+<text x="448.0" y="12.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">前を見失う</text>
+<text x="448.0" y="23.0" font-size="9" text-anchor="middle" font-weight="700" fill="#000">ことに数えるか</text>
+<rect x="0.5" y="27.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="45.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">型1</text>
+<circle cx="78" cy="42.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="42.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="42.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="45.5" font-size="9" text-anchor="start" fill="#000">変わっていない。三つとも同じ</text>
+<text x="448.0" y="45.5" font-size="9" text-anchor="middle" fill="#000">数えない</text>
+<rect x="0.5" y="57.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="75.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">型2</text>
+<circle cx="78" cy="72.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="72.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="72.5" r="9" fill="#7f7f7f" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="75.5" font-size="9" text-anchor="start" fill="#000">変わった。前を言える</text>
+<text x="448.0" y="75.5" font-size="9" text-anchor="middle" fill="#000">数えない</text>
+<rect x="0.5" y="87.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="105.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">型3</text>
+<circle cx="78" cy="102.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="102.5" r="9" fill="#7f7f7f" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="102.5" r="9" fill="#7f7f7f" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="105.5" font-size="9" text-anchor="start" fill="#000">変わった。本人には変化が見えない</text>
+<text x="448.0" y="105.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">数える</text>
+<rect x="0.5" y="117.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="135.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">型4</text>
+<circle cx="78" cy="132.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="132.5" r="9" fill="#7f7f7f" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="132.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="135.5" font-size="9" text-anchor="start" fill="#000">変わっていない。変わったと思い出している</text>
+<text x="448.0" y="135.5" font-size="9" text-anchor="middle" fill="#000">数えない</text>
+<rect x="0.5" y="147.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="165.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">型5</text>
+<circle cx="78" cy="162.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="162.5" r="9" fill="url(#h)" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="162.5" r="9" fill="#7f7f7f" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="165.5" font-size="9" text-anchor="start" fill="#000">変わった。前を取り違えている</text>
+<text x="448.0" y="165.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">数える</text>
+<rect x="0.5" y="177.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="195.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">ア</text>
+<circle cx="78" cy="192.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="192.5" r="9" fill="#fff" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<circle cx="190" cy="192.5" r="9" fill="#7f7f7f" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="195.5" font-size="9" text-anchor="start" fill="#000">変わった。前を思い出せない</text>
+<text x="448.0" y="195.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">数える</text>
+<rect x="0.5" y="207.5" width="503" height="30" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="26.0" y="225.5" font-size="9" text-anchor="middle" font-weight="700" fill="#000">イ</text>
+<circle cx="78" cy="222.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="134" cy="222.5" r="9" fill="#fff" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<circle cx="190" cy="222.5" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="222.0" y="225.5" font-size="9" text-anchor="start" fill="#000">変わっていない。前を思い出せない</text>
+<text x="448.0" y="225.5" font-size="9" text-anchor="middle" fill="#000">数えない</text>
+<text x="0.5" y="251.5" font-size="9" text-anchor="start" fill="#000">同じ塗り方は，趣旨が同じことを表す。破線は，思い出せないことを表す。</text>
+<text x="0.5" y="263.5" font-size="9" text-anchor="start" fill="#000">本書だけの作業用の区別である。診断ではなく，良い悪いも，安全かどうかも表さない。</text>
+</svg>
