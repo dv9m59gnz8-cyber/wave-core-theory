@@ -180,6 +180,21 @@ The DOI referring to all versions is 10.5281/zenodo.25514334.
 | Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added links to the paper on sycophancy and its one-page guide, and the abstract to llms-full.txt |
 | .zenodo.json, CITATION.cff | 24 December 2026 | Added the paper on sycophancy to the description and abstract, and set the version in CITATION.cff to 1.8 |
 
+### 3.15 Changes after v1.8 (included in v1.9)
+
+The DOI referring to all versions is 10.5281/zenodo.25514334.
+
+| Document | Date | Change |
+|---|---|---|
+| Using the three terms in six situations at work in organizations: procedures, forms, measures, conditions for stopping, and overlaps with existing methods, version 1 (docs/wave-core-organization-guide-v1.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 | A draft practical guide (a proposal of procedures not yet tried). The procedures and forms have never been used in any organization. For six situations (recording decisions made in meetings, complaints and enquiries, in-house use of conversational AI, handover, giving evaluations and feedback, eliciting requirements), it includes overlapping existing methods, procedures, forms, measures to record, conditions for stopping, when not to use, and what is not known, together with rules common to the situations, a way of trying against control forms that take the same effort without the three terms, what to check before introduction, the set of forms (Appendix A), the values to be fixed before registration (Appendix B), fictitious examples of completed forms (Appendix C), and the sources of numbers (Appendix D). Does not state that the three terms are better than existing methods. Lays down that the forms and the records of a trial are not used to evaluate or monitor people, even with their consent. Reports no data and has not been preregistered. No figures. 58 pages in Japanese, 78 in English |
+| Booklet of forms for six situations at work in organizations (docs/organization-forms.ja.pdf, .en.pdf; new, Japanese and English) | 24 December 2026 | The six forms of Appendix A of the document above set for printing. Never used. 10 pages in Japanese, 10 in English |
+| Landing pages for the document (papers/wave-core-organization-guide-v1.ja.html, .en.html; new), sitemap (sitemap.xml) | 24 December 2026 | Added a Japanese and an English landing page for the document above, giving title, author, version, date, abstract, keywords, and links to the PDFs and the booklet of forms. The status line states that the procedures have never been used in any organization, that they are not said to be better than existing methods, and that they are not for evaluating or monitoring people. The keywords were assigned for the landing pages and do not appear in the document itself. Added the landing pages and the PDFs to the sitemap |
+| Website home page (index.html, index.ja.html) | 24 December 2026 | Added rows for the document above and the booklet of forms to the list of documents, and an item on trying the forms in a second situation to the list of what others are asked to test and propose |
+| Ledger of questions | 24 December 2026 | Added references to the document above under OQ-07, OQ-16, OQ-33, and OQ-35 (it answers none of them, and the questions remain open) |
+| README.md, README.ja.md | 24 December 2026 | Added one row to the table of reading order, two rows to the list of documents, and a paragraph on how to cite the document above to Section 8.1 |
+| Summary files for language models (llms.txt, llms-full.txt) | 24 December 2026 | Added links to the document above and the booklet of forms, and the abstract to llms-full.txt |
+| .zenodo.json, CITATION.cff | 24 December 2026 | Added the document above to the description and abstract, and set the version in CITATION.cff to 1.9 |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
