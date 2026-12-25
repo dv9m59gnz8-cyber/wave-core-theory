@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Are tense faces read as angry? Two routes by which a misreading persists, and a design for testing what asking one question does</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) Are tense faces read as angry?</span>
+<span class="hr">Hypotheses and design, version 1, 2026-12-25</span>
+
+<div class="kind">Type: paper (a review of previous research, a proposal of hypotheses, and a design for testing)</div>
+<h1>Are tense faces read as angry?<br>Two routes by which a misreading persists, and a design for testing what asking one question does</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher</p>
+<p class="dates">Version 1, 25 December 2026 / The document contains no new experimental results concerning people. No measurement has been carried out, and nothing has been preregistered. / A conversational AI (Claude) was used in preparing this document. Not peer reviewed. / Language: the Japanese text is authoritative. The English version is a translation produced with a conversational AI. Where the Japanese and the English diverge, the Japanese text takes precedence. The English version has not been checked by a person who can read the translation; it has been checked only by conversational AI.</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p>Suppose that someone in a waiting room judges that a silent person with drawn brows is angry, and sits down some seats away. Suppose, too, that the person is in fact only tense about the matter at hand. This fictitious example can be divided into the following four links. (1) Tension shows in the face. (2) The face is read as anger. (3) The one who read it keeps a distance. (4) The person who has been kept at a distance grows more tense. The purpose of this document is to present a design for testing which of the four links hold, and a method for distinguishing the routes by which a misreading persists. Within the range of previous research that was searched, no study was found that directly examined whether the faces of tense people are read as angry. As for people who appear tense, separate studies have reported low evaluations with respect to awkwardness and weakness, and high ratings of likeability. It has also been reported that brow-lowering movements while speaking under evaluation were fewer than in a comparison group. Another report found that ratings of how stressed people looked were associated with their own reports, so the possibility remains that tension is read correctly. This document therefore does not presuppose (2) but treats it as the hypothesis to be tested first. On that basis, two routes by which a misreading persists were distinguished. Route A is a cycle in which the person notices having been avoided and grows more tense. Route B is persistence that arises because contact is lost and information that would correct the error does not reach the reader. Route B can hold even if the person's tension does not change. The document then sets out on which route asking the other person one question may act, and divides ways of asking into four types. Eight predictions, a falsification condition for each, and designs for three studies are presented. The design counts at the same time the error of reading tension as anger and the error of overlooking anger. The three terms of Wave-Core Theory (core, resonance, projection) were used to describe the situation, but the same account can be written in ordinary words. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted. The components of the two routes, and the advantages of asking, have precedents in research. The design is not applied to conflict between groups or to war. Nor is it for use toward a person who inflicts harm. Consultation of the literature is limited mainly to bibliographic details and abstracts.</p>
+</div>
+
+
+<h2>1 Background and purpose</h2>
+<h3>1.1 Background</h3>
+<p>People infer the states of others from their faces. When an inference is wrong, there is not always an occasion for noticing the error. The following fictitious example is used throughout this document.</p>
+<p>A person (hereafter, P) is waiting for a turn in the waiting room of a public office. P is worried that the documents to be submitted may contain a mistake. P's brows are drawn together and P's mouth is closed. Someone who was about to sit next to P (hereafter, Q) judges that P is angry and sits down, leaving two seats empty. P notices that Q looked at P and then sat at a distance, and becomes still more unsettled. Q sees that P's expression has stiffened, and thinks that P was indeed angry. Someone who arrives later (hereafter, R) asks P whether anything is causing difficulty. P answers that it is not clear how to fill in the documents.</p>
+<p>This example contains four processes that differ in nature. This document calls them <strong>links</strong> and numbers them as follows.</p>
+<ul class="lim">
+<li>Link 1: tension shows in the face.</li>
+<li>Link 2: the face is read as anger.</li>
+<li>Link 3: the one who read it as anger keeps a distance.</li>
+<li>Link 4: the person who has been kept at a distance grows more tense, and this shows in the face.</li>
+</ul>
+<p>On reading the example, the four links appear to be connected as a matter of course. That a story is plausible, however, is no ground for holding that it occurs. If even one of the links fails to hold, this cycle does not arise. If Links 1 to 3 hold and Link 4 does not, a misreading may remain although there is no cycle.</p>
+<h3>1.2 Purpose</h3>
+<p>The purpose of this document is to present a design for testing that can answer the following two questions.</p>
+<p>(Main question) Which of the four links hold, and which do not? If a misreading persists, is this because of the cycle that passes through Link 4, or because contact is lost and the occasion for correction disappears?</p>
+<p>(Secondary question) On which route does asking the other person one question act? Are there ways of asking that increase the misreading or the burden on the other person?</p>
+<p>The connection of the four links, and the attention to asking one question, derive from the author's idea. This document places not only material that supports this idea but also unfavorable material side by side in the same tables.</p>
+<h3>1.3 Scope of the claims</h3>
+<p>This document makes the following three claims. (a) That the faces of tense people are read as angry has not been directly examined in the literature within the range searched, and is a hypothesis that needs testing (Section 3.1). (b) Among the routes by which a misreading persists, one requires a change in the person's state and the other does not, and a study that distinguishes the two can be designed by manipulating whether the person knows of having been avoided (Sections 4.1 and 6.3). (c) An evaluation of asking needs to count not only the decrease in the error of reading tension as anger but also the increase in the error of overlooking anger (Section 5).</p>
+<p>The following are not claimed. (1) That the faces of tense people are readily read as angry. (2) That a cycle of misreading occurs in everyday life, or how often it occurs. (3) That asking one question has the effect of reducing misreading. (4) That any of the following is a new idea in itself: the cycle, self-fulfillment, the absence of correction, or the advantages of asking. (5) That the three terms of Wave-Core Theory are needed in order to understand this situation.</p>
+<h3>1.4 Restrictions on use</h3>
+<p>The design in this document concerns only pairs of adults who are strangers or acquaintances and who have no conflict of interest. This document asks that it not be used for the following purposes.</p>
+<p>First, it is not to be used toward a person who inflicts harm, makes threats, or stalks. Keeping a distance from such a person, leaving the place, and seeking help are sound judgments. The possibility that the other person may only be tense must not be used to persuade someone who senses danger.</p>
+<p>Second, it is not to be applied to antagonism between groups, armed conflict, or war. Misreadings that arise from prejudice against members of a group are also outside its scope, because their causes and harms differ from those of a misreading between two people. The reasons for not using the three terms for conflicts between groups are given in Section 3.3.1 of <em>A catalogue of situations in which the three terms do not help or may do harm</em> (hereafter, the <em>Catalogue</em>).</p>
+<p>Third, it is not to be used as a ground for judging a person's emotion, character, aptitude, or dangerousness from facial expression. This document deals with the fact that such judgments can be wrong.</p>
+<p>Fourth, it is not to be used for the diagnosis or treatment of illness or disability, or as a substitute for either.</p>
+
+<h2>2 Terms</h2>
+<p>The definitions of the three terms are as follows (<em>Definitions of the Three Central Terms</em>, version 1.1, Sections 3.3, 4.3, and 5.3; hereafter, the <em>Definitions</em>). This document does not change them.</p>
+<p class="def">The core is the present central axis of a person or a thing.</p>
+<p class="def">Resonance is the mutual action of cores on one another, through which a change arises in each.</p>
+<p class="def">Projection is what comes out. It includes words, actions, and how a thing appears.</p>
+<p>The other terms used in this document are defined as in Table 1.</p>
+<p class="cap">Table 1. Terms used in this document</p>
+<table class="t">
+<colgroup><col style="width:20.4%"><col style="width:51.8%"><col style="width:27.8%"></colgroup>
+<thead><tr><th class="nw">Term</th><th>Meaning in this document</th><th>Corresponding part of the waiting-room example</th></tr></thead>
+<tr><td class="nw">Tension</td><td>A state of being unsettled because of worry or concern about something about to happen. Measured by self-report. Not a diagnostic term</td><td>P's worry about a mistake in the documents</td></tr>
+<tr><td class="nw">Visible form</td><td>The outward appearance of face and body, stated without the name of a state</td><td>The brows are drawn together; the mouth is closed</td></tr>
+<tr><td class="nw">Reading</td><td>The state of the other person inferred from the visible form by someone who sees it</td><td>Angry</td></tr>
+<tr><td class="nw">Misreading</td><td>A discrepancy between a reading and the person's own self-report. It is a deviation from the report, not from a correct answer</td><td>P does not report anger, and Q inferred anger</td></tr>
+<tr><td class="nw">Overlooking</td><td>The case in which a person reports anger and the one who sees the person does not infer anger</td><td>None</td></tr>
+<tr><td class="nw">Reader</td><td>Someone who sees another person's face and infers that person's state</td><td>Q and R</td></tr>
+<tr><td class="nw">Keeping a distance</td><td>Conduct that reduces contact, such as sitting apart, looking away, or not speaking</td><td>Leaving two seats empty</td></tr>
+<tr><td class="nw">Contact</td><td>An exchange of words</td><td>R's asking and P's answering</td></tr>
+<tr><td class="nw">Persistence</td><td>The misreading's remaining at a later time</td><td>Q's continuing to think that P was angry</td></tr>
+</table>
+<p>The criterion for misreading is placed in self-report not because self-report is the true value of the person's state. Self-reports, too, are words that have been put out, and they are affected by reserve, by concern for appearances, and by difficulty in noticing one's own state. What can be measured is the discrepancy between a reading and a report.</p>
+
+<h2>3 Previous research</h2>
+<h3>3.1 Method and result of the search</h3>
+<p>Studies that directly examined Link 2 were sought on 25 December 2026 through web search, OpenAlex, and Europe PMC. In English, words for anxiety, tension, stress, concentration, and effort were combined with words for anger, hostility, coldness, and misreading. In Japanese, words for tension, facial expression, anger, misrecognition, bad mood, and social anxiety were combined.</p>
+<p><strong>No study was found that examined the proportion in which the natural faces of people who report tension are read as angry.</strong> Studies close to this were found, but each differs in one of the following respects.</p>
+<ul class="lim">
+<li>Readers were not asked about anger. In a study in which 133 people rated videos of 31 people undergoing a stress task, there were three ratings: how stressed the person looked, confidence in that judgment, and likeability (Whitehouse et al., 2022).</li>
+<li>Only facial movements were measured, and there were no readers (Blasberg et al., 2023; Blasberg et al., 2026).</li>
+<li>Posed expressions of anxiety, not tension, were used (Perkins et al., 2012).</li>
+<li>Evaluations other than anger were examined (Gee et al., 2012; Feiler &amp; Powell, 2016).</li>
+</ul>
+<p>When the draft was inspected, a further search combined words for shyness, social anxiety, and scowling with words for hostility, aloofness, and anger; the result did not change. That none was found does not mean that none exists. The search terms, the databases, the languages, and the time spent on the search were limited. Readers who know of a relevant study are asked to point it out (Section 11).</p>
+<h3>3.2 Research bearing on Link 1: does tension show in the face?</h3>
+<p><strong>Reports that may support it.</strong> There is a report that an expression corresponding to anxiety exists. An expression posed in response to scenarios of ambiguous threat consisted of movements that turn the eyes and head from side to side, and those who saw it named it anxiety, not fear (Perkins et al., 2012). In a study in which students observed everyday expressions, confusion, thinking and concentrating, and worry, none of which is included in standard classifications of emotion, were reported often (Rozin &amp; Cohen, 2003). It has also been reported that the intensity of physical effort correlated with the activity of the muscle that draws the brows together (de Morree &amp; Marcora, 2010). A face with drawn brows can arise in states other than anger. In a study of faces during an evaluative task, people in whom movements tightening the eyelids occurred more often showed a larger subjective stress response (Blasberg et al., 2023). That report counts the movement among those relevant to expressions of fear and anger. In videos of people under stress, ratings of how stressed the person looked were positively associated with the strength of stress that the person reported (Whitehouse et al., 2022). There is a classic study of facial movements when feeling anxious (Harrigan &amp; O'Connell, 1996), but only its bibliographic details were checked, and its content is not used as a ground in this document.</p>
+<p><strong>Unfavorable reports.</strong> In a study that compared faces during a task involving social evaluation with those of a comparison group without such a task, movements that lower the brow, raise the cheeks, tighten the eyelids, and pull the lip corners were fewer in the evaluated group during the speaking block. According to the abstract, this difference was not found during the arithmetic block, and no association was found between the size of the stress response and facial movement (Blasberg et al., 2026). In a summary of the full text made by a tool, however, brow lowering alone showed a smaller difference in the arithmetic block as well. This divergence between the abstract and the full text has not been resolved. The study did not use random assignment, and it did not measure faces while participants waited for the task. Even so, it is unfavorable to the premise that brows draw together under tension. Blasberg et al. (2023), cited above, excluded brow movements from the analysis because the measuring apparatus covered the forehead. Moreover, speakers overestimated how visible their tension was to listeners (MacInnis et al., 2010, which replicates Savitsky &amp; Gilovich, 2003; only the bibliographic details of the latter were checked). Even when people feel that they are showing a stiff face, it may not look that way to others.</p>
+<p>The form in which Link 1 may hold is not limited to the drawing together of the brows. While listening to a partner, people with social anxiety disorder smiled less often and less intensely than controls. Less smiling was associated with a lower wish on the part of others to meet the person again (Pearlstein et al., 2019). Tension may change readings not by adding movements that resemble anger but by reducing friendly ones. On the other hand, it has also been reported that people high in social anxiety mimicked polite smiles more, not less, in an actual interaction. This association was absent for smiles of enjoyment, and in an experiment that showed expressions on a screen no association was found between the level of social anxiety and mimicry (Dijk et al., 2018).</p>
+<h3>3.3 Research bearing on Link 2: is the face read as angry?</h3>
+<p><strong>Limits on reading states from faces.</strong> People show movements such as drawing the brows together when angry more often than chance. The way in which emotions are conveyed, however, varies greatly with culture, with the situation, and among individuals within the same situation. A face with drawn brows also often conveys something other than emotion (Barrett et al., 2019). The reading of an expression can shift to a different category with context (Hassin et al., 2013). Moments of intense pleasure and displeasure could not be distinguished from faces alone, but could be distinguished from bodies (Aviezer et al., 2012). In a study that presented unposed faces, the predicted name was the most frequent choice for only 4 or 5 of 17 faces (Kayyal &amp; Russell, 2013).</p>
+<p><strong>Appearance that is readily read as angry.</strong> Neutral faces rated as threatening resembled expressions of anger in structure (Said et al., 2009). When the vertical distance between the eyes and mouth of a neutral face was shortened, the face looked angrier (Neth &amp; Martinez, 2009). These reports suggest that the build of a face may influence readings regardless of the person's state. To examine what tension does, different times must be compared within the same person.</p>
+<p><strong>Factors on the reader's side.</strong> People with a disposition toward anger tended to read anger, sadness, and anxiety into schematically drawn neutral faces. For faces with ambiguous expressions this association was not found (Rohrbeck et al., 2023). The causes of a misreading do not lie only in the face that is seen.</p>
+<p><strong>Unfavorable reports.</strong> People who appear tense receive evaluations other than anger. Those who watched a video of a person who looked anxious evaluated the person negatively with respect to awkwardness, social skills, and weakness. When the person disclosed the anxiety, there were fewer negative judgments (Gee et al., 2012). In mock job interviews, the association between anxiety and low ratings was mediated by two impressions, low assertiveness and low interpersonal warmth (Feiler &amp; Powell, 2016). Low warmth is adjacent to a reading of anger but is not the same. Conversely, in videos of people under stress, those who showed more behaviors such as touching their own bodies were rated as more likeable (Whitehouse et al., 2022). That viewers' ratings were associated with self-reports in the same study suggests that tension may to some degree be read as tension. This point, too, is unfavorable to Link 2. The prediction of Link 2 has competitors, namely correct reading, weakness, coldness, and likeability, and which of them occurs cannot be prejudged.</p>
+<h3>3.4 Research bearing on Links 3 and 4: distance, and being kept at a distance</h3>
+<p><strong>The reading of anger, and distance.</strong> Expressions of anger facilitated avoidance-related behavior in those who saw them, and expressions of fear facilitated approach-related behavior (Marsh et al., 2005). If this report is followed, the conduct of people nearby may take opposite directions depending on whether the same tense face is read as angry or as frightened.</p>
+<p><strong>The possibility that distance changes the reading.</strong> In an experiment that presented faces blending happiness and anger in a virtual space, faces were more readily answered as angry when participants themselves moved away from the face than when the face moved away from participants (Kobayashi et al., 2025, Experiment 1; 22 men were analyzed; <em>d</em> = 0.612). There was no main effect of moving away versus approaching, and in Experiment 3, in which the distance was shorter, the difference above was not found either. The authors state that this experiment cannot distinguish whether the recognition of anger was promoted or the recognition of smiles was suppressed. The report suggests the possibility of an action running back from Link 3 to Link 2, that is, that moving away may itself strengthen the reading of anger. This document calls it the <strong>auxiliary route</strong> and distinguishes it from Route A and Route B. Its ground is a set of experiments from a single laboratory, with men only and without preregistration.</p>
+<p><strong>Those who are kept at a distance.</strong> Compared with participants who visualized interacting with a partner who met their gaze, those who visualized a partner who averted it felt ostracized, had lower self-esteem, and were more tempted to act aggressively toward the partner (Wirth et al., 2010). The report suggests that Link 4 has two forms. What arises in a person kept at a distance is not necessarily tension; it may be anger. In the latter case the reading becomes a fact afterwards.</p>
+<p><strong>Expectations that change the other person.</strong> Women whom male partners had been led to believe were physically attractive, irrespective of the facts, behaved in a more friendly and sociable manner in conversation without knowing of the belief (Snyder et al., 1977). A process in which the expectation of rejection elicits rejecting responses from a dating partner has been reported for women (Downey et al., 1998). The expectation of being accepted led to acceptance by way of warm behavior (Stinson et al., 2009). In research on social phobia, a cycle in which interpersonal processes maintain themselves has already been discussed (Alden &amp; Taylor, 2004).</p>
+<p><strong>Unfavorable reports.</strong> For teachers' expectations in the classroom, self-fulfilling effects have been summarized as generally small, as not accumulating greatly across people or over time, and as possibly more likely to dissipate than to accumulate, although it is also stated that they may be strong among students from stigmatized groups (Jussim &amp; Harber, 2005). In people who were certain of their self-conceptions, changes in line with others' expectations were less likely to arise (Swann &amp; Ely, 1984). In addition, when people high in social anxiety held a negative self-image in mind during conversation, their anxiety was higher and their conversation partners rated them lower (Hirsch et al., 2004). The cause of increased tension may be not that the person was avoided but the self-image that the person holds.</p>
+<h3>3.5 Research bearing on the absence of correction</h3>
+<p>A negative first impression reduces contact. When contact decreases, so does the information that would revise the impression. On these grounds a theory has been put forward that negative first impressions are more readily preserved than positive ones (Denrell, 2005). According to the theory, impressions of people who are met frequently are more readily revised. For trust, too, a person who does not trust a partner has no occasion to learn that the partner would have honored the trust. In an experiment with an economic game, participants who were told the outcome whether or not they had trusted showed a smaller bias toward seeing others as untrustworthy than participants who were told no outcome or were told it only when they had trusted (Fetchenhauer &amp; Dunning, 2010).</p>
+<p>If new information is obtained, an impression may be revised. Information that led people to reinterpret earlier information reversed even implicit evaluations (Mann &amp; Ferguson, 2015). An abstract of a Japanese master's thesis reports cases in which the impressions that women high in social anxiety had of people they were meeting for the first time changed after conversation (Fukuda, 2013). The latter concerned 3 people, and its author states that the analysis is insufficient.</p>
+<p>The idea of Route B is an application of these studies and is not new. What this document adds is the design of a study that distinguishes it from Route A.</p>
+<h3>3.6 Research on asking</h3>
+<p>Prompting people to imagine another person's standpoint yielded no consistent evidence that inferences about that person's state became more accurate; accuracy rose when information was obtained directly through conversation (Eyal et al., 2018). Interviewers who were encouraged to form accurate impressions gathered information more broadly and with less bias, and the performance of applicants about whom a negative expectation was held also improved (Neuberg, 1989). In interviewers whose attention was heavily distracted, however, this effect was lost (Biesanz et al., 2001). It has also been reported that people who ask more questions are better liked by their conversation partners (Huang et al., 2017; a correction concerning minor numerical errors has been published).</p>
+<p>These reports support asking, but for <strong>questions that name a state</strong> the results are not simple. Putting another person's emotion into words and acknowledging it raised trust. Even when a pleasant emotion was mistaken for an unpleasant one, trust was higher than when nothing was said. When an unpleasant emotion was mistaken for a pleasant one, there was no such difference (Yu et al., 2021). Mistaking tension for anger is a confusion between two unpleasant emotions, and within the scope of the abstract no result for it can be derived from this report. It cannot be assumed that asking whether someone is angry is a burden on that person.</p>
+<p>When no one asks, the remedy often demanded of the person seen is to suppress the expression, and for this there are unfavorable reports. In experiments in which women who had not met before discussed an upsetting topic, suppression of emotional expression by one of them disrupted the conversation, raised the partner's blood pressure, and lowered rapport (Butler et al., 2003). This document does not ask the person who is seen to correct the face as a means of reducing misreading.</p>
+<h3>3.7 What the review yields</h3>
+<p class="cap">Table 2. The four links, reports that may support them, and unfavorable reports</p>
+<table class="t">
+<colgroup><col style="width:14.5%"><col style="width:34.4%"><col style="width:37.2%"><col style="width:13.9%"></colgroup>
+<thead><tr><th>Link</th><th>Reports that may support it</th><th>Unfavorable reports or competing explanations</th><th>Treatment in this document</th></tr></thead>
+<tr><td>Link 1. Tension shows in the face</td><td>An expression corresponding to anxiety (Perkins et al., 2012). Eyelid tightening and subjective stress (Blasberg et al., 2023). Less smiling (Pearlstein et al., 2019)</td><td>Fewer brow movements while speaking under evaluation (Blasberg et al., 2026). More polite smiles (Dijk et al., 2018). Overestimation of visibility (MacInnis et al., 2010)</td><td>To be tested</td></tr>
+<tr><td>Link 2. The face is read as anger</td><td>A face may look angry through its structure alone (Neth &amp; Martinez, 2009)</td><td>Weakness and awkwardness (Gee et al., 2012), low warmth (Feiler &amp; Powell, 2016), likeability and a reading of stress in line with self-report (Whitehouse et al., 2022)</td><td><strong>To be tested first</strong></td></tr>
+<tr><td>Link 3. A distance is kept</td><td>Expressions of anger and avoidance (Marsh et al., 2005)</td><td>Approach when the face is read as frightened (same study)</td><td>The association is tested</td></tr>
+<tr><td>Link 4. Tension increases</td><td>Responses of people from whom gaze was averted (Wirth et al., 2010)</td><td>Anxiety due to self-image (Hirsch et al., 2004). Small size of self-fulfilling effects (Jussim &amp; Harber, 2005). An increase in anger, not tension</td><td>To be tested</td></tr>
+<tr><td>Absence of correction</td><td>Preservation of impressions through reduced contact (Denrell, 2005; Fetchenhauer &amp; Dunning, 2010)</td><td>Impressions of people met frequently are more readily revised (Denrell, 2005)</td><td>To be tested</td></tr>
+</table>
+<p>Of the four links, Link 2 has the least direct support, and all the later links depend on it. The test of Link 2 is placed first, and if it is not supported, the later studies are not carried out in their present form.</p>
+
+<h2>4 Proposal</h2>
+<h3>4.1 Two routes</h3>
+<p>The routes by which a misreading persists are divided into the following two.</p>
+<p><strong>Route A (cycle of conduct)</strong> proceeds in the order Link 2, Link 3, Link 4, Link 1, Link 2, and returns to where it began. The reader keeps a distance, the person notices, tension increases and shows in the face, and the face is again read as anger. It corresponds to the process that research on self-fulfilling prophecies has dealt with.</p>
+<p><strong>Route B (absence of correction)</strong> does not return after Link 2 and Link 3. The reader keeps a distance, contact is lost, information that would correct the error does not arrive, and the reading remains as it was. It corresponds to the process that research on sampling bias in impression formation (Denrell, 2005) has dealt with.</p>
+<p>The differences between the two routes are shown in Table 3.</p>
+<p class="cap">Table 3. Differences between the two routes</p>
+<table class="t keep">
+<colgroup><col style="width:29.0%"><col style="width:37.5%"><col style="width:33.5%"></colgroup>
+<thead><tr><th>Item</th><th>Route A (cycle of conduct)</th><th>Route B (absence of correction)</th></tr></thead>
+<tr><td>The person's noticing of having been avoided</td><td>Required</td><td>Not required</td></tr>
+<tr><td>Change in the person's tension</td><td>Increases</td><td>Need not change</td></tr>
+<tr><td>Why the misreading remains</td><td>A face that fits the misreading is produced repeatedly</td><td>Information that does not fit the misreading does not reach the reader</td></tr>
+<tr><td>If the two never meet again</td><td>Stops between those two</td><td>Remains</td></tr>
+<tr><td>Observation showing that it does not hold</td><td>At least one of tension and misreading does not increase even when the person notices</td><td>The error does not decrease even when there is contact</td></tr>
+<tr><td>Corresponding part of the waiting-room example</td><td>P notices that Q has sat at a distance and becomes unsettled</td><td>Q leaves without knowing what P is there for</td></tr>
+</table>
+<p>The distinction turns on whether the person notices. When the person does not know of having been avoided, Route A does not operate, but Route B may. If, therefore, whether the person knows is assigned at random, the contribution of Route A may be estimated.</p>
+<p>This distinction leads to a difference in what a remedy should address. If only Route A is operating, care not to let the person notice the distance may stop the cycle. If Route B is operating as well, that care alone leaves the misreading in place. It is logically possible for both routes to operate, and for neither to do so. The four cases are treated in Table 9 in Section 6.5.</p>
+<p>Figure 17 (figures are numbered serially across the author's published documents) shows the two routes and the positions at which asking may act.</p>
+<div class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 332.5" font-family="Noto Serif, Noto Serif CJK JP, serif" role="img">
+<title>Figure 17. Two routes by which a misreading persists (hypothesis)</title>
+<text x="4" y="11" font-size="9" text-anchor="start" font-weight="700">Route A: cycle of conduct</text>
+<text x="276" y="11" font-size="9" text-anchor="start" font-weight="700">Route B: absence of correction</text>
+<text x="4" y="28" font-size="9" text-anchor="start">External cause of tension</text>
+<polyline points="44,32 44,40.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="44,45.7 40.8,40.3 47.2,40.3"/>
+<rect x="4" y="46" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="10" y="60" font-size="9" text-anchor="start" font-weight="700">Link 1</text>
+<text x="10" y="72.5" font-size="9" text-anchor="start">Tension shows</text>
+<text x="10" y="85" font-size="9" text-anchor="start">in the face</text>
+<rect x="142" y="46" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="148" y="60" font-size="9" text-anchor="start" font-weight="700">Link 2</text>
+<text x="148" y="72.5" font-size="9" text-anchor="start">The face is</text>
+<text x="148" y="85" font-size="9" text-anchor="start">read as anger</text>
+<rect x="142" y="160" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="148" y="174" font-size="9" text-anchor="start" font-weight="700">Link 3</text>
+<text x="148" y="186.5" font-size="9" text-anchor="start">The reader keeps</text>
+<text x="148" y="199" font-size="9" text-anchor="start">a distance</text>
+<rect x="4" y="160" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="10" y="174" font-size="9" text-anchor="start" font-weight="700">Link 4</text>
+<text x="10" y="186.5" font-size="9" text-anchor="start">The person grows</text>
+<text x="10" y="199" font-size="9" text-anchor="start">more tense (only if</text>
+<text x="10" y="211.5" font-size="9" text-anchor="start">the person notices)</text>
+<polyline points="102,75 136.3,75" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="141.7,75 136.3,78.2 136.3,71.8"/>
+<polyline points="142,189 107.7,189" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="102.3,189 107.7,185.8 107.7,192.2"/>
+<polyline points="228,104 228,154.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="228,159.7 224.8,154.3 231.2,154.3"/>
+<polyline points="22,160 22,109.7" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="22,104.3 25.2,109.7 18.8,109.7"/>
+<polyline points="204,160 204,109.7" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 2.5"/>
+<polygon fill="#8a8a8a" points="204,104.3 207.2,109.7 200.8,109.7"/>
+<text x="199" y="117" font-size="9" text-anchor="end">Auxiliary route:</text>
+<text x="199" y="129" font-size="9" text-anchor="end">moving away itself</text>
+<text x="199" y="141" font-size="9" text-anchor="end">may strengthen the</text>
+<text x="199" y="153" font-size="9" text-anchor="end">reading of anger</text>
+<rect x="276" y="24" width="150" height="32.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="282" y="38" font-size="9" text-anchor="start" font-weight="700">Link 2</text>
+<text x="282" y="50.5" font-size="9" text-anchor="start">The face is read as anger</text>
+<polyline points="316,56.5 316,66.8" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="316,72.2 312.8,66.8 319.2,66.8"/>
+<rect x="276" y="72.5" width="150" height="32.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="282" y="86.5" font-size="9" text-anchor="start" font-weight="700">Link 3</text>
+<text x="282" y="99" font-size="9" text-anchor="start">The reader keeps a distance</text>
+<polyline points="316,105 316,115.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="316,120.7 312.8,115.3 319.2,115.3"/>
+<rect x="276" y="121" width="150" height="45" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="282" y="135" font-size="9" text-anchor="start" font-weight="700">No contact</text>
+<text x="282" y="147.5" font-size="9" text-anchor="start">No awareness or change in</text>
+<text x="282" y="160" font-size="9" text-anchor="start">tension is required</text>
+<polyline points="316,166 316,176.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="316,181.7 312.8,176.3 319.2,176.3"/>
+<rect x="276" y="182" width="150" height="20" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="282" y="196" font-size="9" text-anchor="start" font-weight="700">The reading remains as it was</text>
+<rect x="438" y="24" width="65" height="45" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="444" y="38" font-size="9" text-anchor="start" font-weight="700">Information</text>
+<text x="444" y="50.5" font-size="9" text-anchor="start">on the</text>
+<text x="444" y="63" font-size="9" text-anchor="start">matter etc.</text>
+<polyline points="474,69 474,192 446,192" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M436,188.0 L444,196.0 M436,196.0 L444,188.0" stroke="#000" stroke-width="1.3"/>
+<text x="504" y="207" font-size="9" text-anchor="end">not received</text>
+<rect x="110" y="264" width="284" height="32.5" fill="#f2f2f2" stroke="#000" stroke-width="0.8"/>
+<text x="116" y="278" font-size="9" text-anchor="start" font-weight="700">Asking one question</text>
+<text x="116" y="290.5" font-size="9" text-anchor="start">What it does may differ with the type of question</text>
+<polyline points="128,264 128,248 40,248 40,223.7" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="40,218.3 43.2,223.7 36.8,223.7"/>
+<text x="134" y="234" font-size="9" text-anchor="start">May either weaken or</text>
+<text x="134" y="246" font-size="9" text-anchor="start">strengthen the tension</text>
+<polyline points="300,264 300,254 266,254 266,143.5 270.3,143.5" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="275.7,143.5 270.3,146.7 270.3,140.3"/>
+<text x="308" y="246" font-size="9" text-anchor="start">May create contact and</text>
+<text x="308" y="258" font-size="9" text-anchor="start">a chance of information</text>
+<text x="4" y="312.5" font-size="9" text-anchor="start">Gray arrows: processes not tested at the stage of this document. Dashed line: auxiliary route.</text>
+<text x="4" y="324.5" font-size="9" text-anchor="start">No study directly examining whether tense faces are read as angry has been found.</text>
+</svg>
+<p class="cap">Figure 17. Two routes by which a misreading persists (hypothesis). Gray arrows show processes that have not been tested at the stage of this document. The dashed line shows the auxiliary route.</p>
+</div>
+<h3>4.2 Positions at which asking may act</h3>
+<p>On Route B, asking creates contact and is an opportunity to obtain information that corrects the error. Such information is obtained, however, only when the other person answers and the answer differs from the reading.</p>
+<p>On Route A, asking may act in two directions. If the other person takes it to mean that he or she is not being avoided, Link 4 may weaken. If the other person takes it as blame, or as a sign of having been watched, tension may on the contrary increase. No evidence showing which of the two occurs was found in the present search.</p>
+<p>The approach of the one who asks may also give rise to another misreading. In Experiment 3 of the virtual-space study, at short distances, faces were more readily answered as angry when the face approached the participant than when the participant approached the face (Kobayashi et al., 2025; <em>d</em> = 0.733). The face of a person who comes near in order to ask may be read as angry by the other person. This is an inference from that report.</p>
+<h3>4.3 Four types of asking</h3>
+<p>The reader's conduct in a situation of asking is divided into the four types in Table 4.</p>
+<p class="cap">Table 4. Four types of asking</p>
+<table class="t keep">
+<colgroup><col style="width:19.4%"><col style="width:21.5%"><col style="width:23.5%"><col style="width:35.6%"></colgroup>
+<thead><tr><th>Type</th><th>Example of an utterance (fictitious)</th><th>Supposed advantage</th><th>Supposed disadvantage</th></tr></thead>
+<tr><td>Type 0. Say nothing</td><td>(No utterance)</td><td>Places no burden on the other person</td><td>No information that would correct a misreading is obtained</td></tr>
+<tr><td>Type 1. Name the state</td><td>"Are you angry?"</td><td>Asks directly whether the reading is right</td><td>May press the reading on the other person. Whether a denial is due to concern for appearances cannot be distinguished</td></tr>
+<tr><td>Type 2. Ask openly about the matter at hand</td><td>"Is there anything I can help you with?"</td><td>Gives no name of a state, and the matter can be answered</td><td>Presupposes that help is needed. Anger may go unspoken and be overlooked</td></tr>
+<tr><td>Type 3. State one's own side</td><td>"It's crowded, and I find it a little hard to settle"</td><td>The other person need not answer</td><td>Information about the other person's state may not be obtained</td></tr>
+</table>
+<p>Type 1 and Type 2 differ not only in the form of the question but also in the content they presuppose. The result of a comparison does not separate the effect of form from the effect of content. To reduce this limitation, Study 3 compares the four types both when the person is tense and when the person is angry. The reading in Type 1 is wrong in the former case and right in the latter.</p>
+<h3>4.4 Description in the three terms</h3>
+<p>Table 5 shows what is written and what is not written when the waiting-room example is described in the three terms.</p>
+<p class="cap">Table 5. Scope of the description in the three terms</p>
+<table class="t keep">
+<colgroup><col style="width:16.7%"><col style="width:44.7%"><col style="width:38.7%"></colgroup>
+<thead><tr><th class="nw">Field</th><th>What is written</th><th>What is not written</th></tr></thead>
+<tr><td class="nw">P's projection</td><td>The brows are drawn together. The mouth is closed. P looked over the documents twice</td><td>"An angry face". This is Q's reading, not a visible form</td></tr>
+<tr><td class="nw">Q's projection</td><td>Sat down leaving two seats empty</td><td>"A cold attitude"</td></tr>
+<tr><td class="nw">P's core</td><td>Only what P has stated. In the example, submitting the documents without a mistake. If nothing has been stated, "unknown"</td><td>An inference by Q or R</td></tr>
+<tr><td class="nw">Q's core</td><td>Only what Q has stated. In the example, "unknown", since Q has stated nothing</td><td>An inference by P</td></tr>
+<tr><td class="nw">Resonance</td><td>Changes stated by both, or observed in both, are written side by side. Since no change has been stated for Q, "only a change on P's side has been recorded" is written</td><td>A judgment on whether resonance is present. In accordance with Section 4.3 of the <em>Definitions</em>, two parties are not taken in isolation for such a judgment</td></tr>
+</table>
+<p>The distinctions of the three terms yield one point. <strong>Between the two, only projections reach the other; neither one's core is shown directly to the other.</strong> A misreading can be written as inferring a core from a projection and mistaking the inference for a visible form. Asking is not an act of seeing the other's core but an act of requesting a new projection, that is, words. The answer, too, is a projection, and may contain falsehood or reserve.</p>
+<p>This point can also be written in ordinary words. It suffices to say that feelings cannot be known directly from outward appearance and that an answer is not the feeling itself. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted. Whether an explanation in the three terms gives a different result from an explanation in ordinary words is included in the studies as Prediction 8 (Section 5).</p>
+<p>No field is provided for writing an inference of the other person's core. If an inferred core is recorded, a misreading may become fixed as a record. C-01 and C-02 of the <em>Catalogue</em> list, among the situations that may do harm, the writing of another's core by the stronger party or by an opposed party.</p>
+<h3>4.5 Examples from everyday situations</h3>
+<p>Table 6 lists everyday situations that may have the same form. All are fictitious examples made up for this document. They are neither cases that actually occurred nor an indication of frequency. The column of other explanations does not show which is correct; it lists candidates that cannot be distinguished from the visible form alone.</p>
+<p class="cap">Table 6. Examples from everyday situations (fictitious)</p>
+<table class="t">
+<colgroup><col style="width:22.2%"><col style="width:20.0%"><col style="width:16.4%"><col style="width:25.2%"><col style="width:16.3%"></colgroup>
+<thead><tr><th>Situation</th><th>Visible form</th><th>Conduct that may follow from a reading of anger</th><th>Other explanations that cannot be distinguished</th><th>Example of an open question</th></tr></thead>
+<tr><td>A corridor before a meeting. A colleague is to present for the first time</td><td>The lips are pressed together, and the reply to a greeting is short</td><td>Not speaking, and entering the meeting room first</td><td>Tension about the presentation. Being deep in thought. Physical condition. Anger about an earlier event</td><td>"Is there anything I can do to help you get ready?"</td></tr>
+<tr><td>A shop checkout. A clerk wears a sign saying that training is in progress</td><td>The eyes stay on the screen and the brows are drawn together</td><td>Leaving the shop without asking a question</td><td>Concentration on the operation. Worry about making a mistake. A fault in the machine</td><td>"I'm in no hurry. Would later be better?"</td></tr>
+<tr><td>A meeting by video. Only the other person's image is visible</td><td>The gaze does not meet, and there is no nodding</td><td>Cutting the proposal short</td><td>Reading a document on another screen. A delay in transmission. Low interest</td><td>"Is there anything so far that concerns you?"</td></tr>
+<tr><td>The elevator of an apartment building. Someone who has just moved in is there</td><td>The eyes are lowered, and the body is turned toward the wall</td><td>Choosing a different time from then on</td><td>Tension toward strangers. Fatigue. A wish to be alone</td><td>Do not ask; a nod is enough</td></tr>
+<tr><td>A place of study. An adult learner has stopped moving in front of a task</td><td>The arms are folded, and the person is breathing out</td><td>The instructor leaves the learner until later</td><td>Thinking about how to solve it. Worry about failure. Dissatisfaction with the task</td><td>"How far have you got?"</td></tr>
+</table>
+<p>In the fourth example, not asking was given as the example. For a person who does not want conversation, a question may be a burden. Not asking is not an error. For the case in which one does not ask, all that this document can offer is that the reading not be recorded or passed on as a fact. If Q later tells someone else that there was an angry person in the waiting room, the misreading extends to people who have not seen P. If Q says that a person with drawn brows was sitting there, no reading is added.</p>
+
+<h2>5 Predictions and falsification conditions</h2>
+<p>The eight predictions are shown in Table 7. For each prediction the difference is denoted by Δ and the threshold by τ. The thresholds δ1 to δ6, m, and e are values to be registered with reasons before the data are seen, and are not set in this document (Appendix C).</p>
+<p class="cap">Table 7. The eight predictions</p>
+<table class="t">
+<colgroup><col style="width:38.0%"><col style="width:23.0%"><col style="width:14.0%"><col style="width:25.0%"></colgroup>
+<thead><tr><th>Prediction</th><th>Difference examined</th><th>Threshold</th><th>What is revised if it is not supported</th></tr></thead>
+<tr><td>Prediction 1 (Links 1 and 2). The proportion of free descriptions that say angry or in a bad mood is higher for the face of a person just before a task that produces tension than for the face of the same person at rest</td><td>Δ1 = proportion just before − proportion at rest</td><td>δ1 (positive)</td><td>The hypothesis that tension is read as anger is withdrawn. Study 2 and Study 3 are not carried out in their present form</td></tr>
+<tr><td>Prediction 2 (Link 3). For the same video, those who read anger rate their wish to sit next to the person lower than those who did not</td><td>Δ2 = rating of those who did not read anger − rating of those who did</td><td>δ2 (positive)</td><td>The statement that a reading of anger leads to distance is withdrawn</td></tr>
+<tr><td>Prediction 3 (Route A). People told that their partner did not want contact report higher tension later than people not told, and their subsequent faces are more readily misread by raters who do not know the condition (anger is inferred, and the person has not reported anger)</td><td>Δ3a = difference in tension, Δ3b = difference in the proportion of misreadings (told − not told)</td><td>δ3a, δ3b (positive)</td><td>If either is not supported, Route A is not claimed</td></tr>
+<tr><td>Prediction 4 (Route B). Among pairs in which a misreading had arisen and the person is not told, pairs without contact show a larger discrepancy between the later inference and the self-report than pairs with contact</td><td>Δ4 = discrepancy without contact − discrepancy with contact</td><td>δ4 (positive)</td><td>Route B is not claimed</td></tr>
+<tr><td>Prediction 5 (asking). In the condition of asking openly about the matter at hand (Type 2; the group that reads no explanation), the discrepancy between inference and self-report is smaller than in the condition of saying nothing (Type 0)</td><td>Δ5 = discrepancy in Type 0 − discrepancy in Type 2</td><td>δ5 (positive)</td><td>The statement that asking one question may revise a reading is withdrawn</td></tr>
+<tr><td>Prediction 6 (naming). When the person reports tension and does not report anger, the person's rating of burden is higher in Type 1 than in Type 2</td><td>Δ6 = burden in Type 1 − burden in Type 2</td><td>δ6 (positive)</td><td>The supposition that naming is more of a burden than Type 2 is withdrawn</td></tr>
+<tr><td>Prediction 7 (harm). When the person reports anger, Type 2 does not increase the overlooking of anger beyond a tolerated margin</td><td>Δ7 = proportion overlooked in Type 0 − proportion overlooked in Type 2</td><td>−m (negative)</td><td>Type 2 is not recommended even if Prediction 5 is supported (the same applies if the result is unresolved)</td></tr>
+<tr><td>Prediction 8 (three terms). After Type 2, the discrepancy is equivalent for readers who read an explanation in the three terms and for readers who read an explanation in ordinary words</td><td>Δ8 = discrepancy with ordinary words − discrepancy with the three terms</td><td>±e</td><td>A contribution or a harm of the three terms is recorded according to the direction of the difference</td></tr>
+</table>
+<p>Predictions 1 to 7 are adjudicated by the following rules. The lower and upper ends of the confidence interval of the difference are L and U.</p>
+<p class="num">1. When a premise is not met, or when the interval cannot be obtained: <strong>unresolved</strong>.</p>
+<p class="num">2. When L &gt; τ: <strong>supported</strong>.</p>
+<p class="num">3. When U &lt; τ: <strong>not supported</strong>.</p>
+<p class="num">4. When L ≤ τ ≤ U: <strong>unresolved</strong>.</p>
+<p>Prediction 8 is adjudicated on the lines of an equivalence test (Lakens, 2017). When the interval is contained in the range from −e to e, the prediction is supported. When the interval lies outside this range, it is not supported. Otherwise it is unresolved.</p>
+<p>Prediction 3 is supported only when both Δ3a and Δ3b are supported, and is not supported when either is not supported. Otherwise it is unresolved.</p>
+<p>Prediction 7 is a prediction for showing the absence of harm. If it is unresolved, therefore, harm is not taken to be absent, and Type 2 is not recommended.</p>
+<p>Unresolved does not mean that there is no difference. It means that the matter needs to be examined again with more participants or with revised measurement.</p>
+<p>This document holds that the possibility that Prediction 1 will not be supported cannot be disregarded. There are four reasons. First, brow-lowering movements while speaking under evaluation were fewer than in a comparison group (Blasberg et al., 2026). Second, the evaluations reported for people who appear tense are weakness, awkwardness, and low warmth, not anger (Section 3.3). Third, differences due to the build of the face (Said et al., 2009) may be larger than changes due to tension. Fourth, ratings of how stressed people looked have been reported to be associated with their own reports (Whitehouse et al., 2022), and tension may be read as tension. Even if Prediction 8 is supported, it is not shown that the three terms are needed, since the result is consistent with there being no change when the three terms are removed.</p>
+
+<h2>6 Design for testing (not carried out)</h2>
+<p>The design in this section has not been carried out, nor has it been preregistered. The author has no specific plan to carry it out. Values that have not been set are denoted by symbols and listed in Appendix C.</p>
+<h3>6.1 Questions</h3>
+<p>The following three questions are set. OQ is the serial number used in the <em>Ledger of Questions</em> (OPEN_QUESTIONS), the published list of questions about Wave-Core Theory. The numbers are proposed, and the questions are to be added to the list when this document is published.</p>
+<ul class="lim">
+<li><strong>OQ-67.</strong> Are the faces of people who are tense more readily read as angry or in a bad mood than the faces of the same people when calm? If so, does this hold for concentrated faces in general?</li>
+<li><strong>OQ-68.</strong> Does a misreading persist because the tension of the person avoided increases, or because the occasion for correction is lost?</li>
+<li><strong>OQ-69.</strong> Do a question that names a state and a question that asks openly about the matter at hand differ in the errors of reading and in the burden on the other person? Does the overlooking of anger not increase?</li>
+</ul>
+<h3>6.2 Study 1: are tense faces read as angry? (Predictions 1 and 2)</h3>
+<p><strong>Making the videos.</strong> Adult speakers who have consented to take part are filmed from the front, without sound, at the following four times. At every one of these times the speaker is seated and makes no sound, in order to remove movements of the mouth due to speech.</p>
+<p>(i) While waiting just before a task of speaking in front of others. (ii) While sitting quietly. (iii) While concentrating on mental arithmetic. (iv) While recalling an experience of their own that made them angry.</p>
+<p>The order of the four is decided at random for each speaker, with rests in between. Since the influence of an earlier time may remain, order is included in the analysis. Immediately after each time, the speaker reports the degree of tension, anger, displeasure, and concentration on a scale from 0 to 100, and the reports are sealed. The reports are disclosed neither to those who see the videos nor to those who select them. Time (iii) is included in order to distinguish whether a reading of anger is specific to tension or arises for serious faces in general.</p>
+<p><strong>The viewers' task.</strong> Other adult participants see a short video and answer in the following order. First, they write the visible form. Second, they write the person's state in their own words. Third, they rate their wish to sit next to the person. Fourth, they rate items such as anger, tension, weakness, and approachability. Free description is placed first because presenting words for states as options makes those states more likely to be inferred (Betz et al., 2019; Russell, 1994). Each viewer is shown only one video of the same speaker.</p>
+<p><strong>Classification.</strong> Two people who do not know the conditions independently classify the free descriptions into anger or bad mood, tension or anxiety, weakness or awkwardness, concentration, sadness or fatigue, cannot tell, and other. The proportion in Prediction 1 uses the category of anger or bad mood. The degree of agreement between the two is reported, and if it does not reach the registered level, the premise is taken as not met.</p>
+<p><strong>Premises.</strong> The report of tension at (i) is higher than at (ii). The report of anger at (i) does not exceed a registered value. The latter is needed because, if speakers also feel anger at the task, a reading of anger is not a misreading.</p>
+<p><strong>Analysis.</strong> A mixed model in which both speakers and viewers are random factors is used. If speakers are not treated as a random factor, a result specific to the speakers used may be mistaken for a result about people in general (Judd et al., 2012). Δ2 in Prediction 2 is not a difference between viewers assigned at random. Since there may be factors that affect both the reading and the wish, such as a disposition toward anger, it does not show the direction of causation. If Prediction 1 is supported, the proportions at (i) and (iii) are also compared. Because Prediction 1 examines Links 1 and 2 together, a result of not supported does not tell which of the links fails. Whether the first description (the visible form) differs between (i) and (ii) is therefore examined. If the form does not differ, Link 1 is in doubt; if the form differs and the reading does not, Link 2 is in doubt. These comparisons are reported as exploratory and are not used in adjudication.</p>
+<h3>6.3 Study 2: by which route does it persist? (Predictions 3 and 4)</h3>
+<p>Study 2 is carried out only if Prediction 1 is supported.</p>
+<p><strong>Forming pairs.</strong> Adults who have not met before are paired, one in the role of P (the person seen) and the other in the role of Q (the reader). P waits for a task of speaking in front of others. In another room, Q watches a silent video of P waiting and infers the degree of P's anger and tension from 0 to 100. Q then answers whether he or she wishes to have a short conversation with P. Participants are told beforehand that whether a conversation takes place will be decided by lot after their wishes have been taken into consideration.</p>
+<p><strong>Random assignment.</strong> Pairs in which Q did not wish to converse are assigned at random to the following three conditions.</p>
+<p class="cap">Table 8. The three conditions of Study 2</p>
+<table class="t keep">
+<colgroup><col style="width:18.6%"><col style="width:17.3%"><col style="width:32.2%"><col style="width:31.9%"></colgroup>
+<thead><tr><th>Condition</th><th>Contact</th><th>What P is told</th><th>Comparison</th></tr></thead>
+<tr><td>U. No contact, not told</td><td>None</td><td>Only that there will be no conversation</td><td>The common baseline of the two comparisons</td></tr>
+<tr><td>K. No contact, told</td><td>None</td><td>That there will be no conversation and that Q did not wish for one</td><td>The difference between K and U is Route A (Prediction 3)</td></tr>
+<tr><td>N. Contact, not told</td><td>A three-minute conversation</td><td>Q's wish is not mentioned</td><td>The difference between U and N is Route B (Prediction 4)</td></tr>
+</table>
+<p>In U and K, an interval of the same length as the conversation in N is left. In this design P is told nothing false. What is told in K is true. It is explained before participation that in some cases, namely U and N, the partner's wish will not be disclosed. Because only pairs in which Q actually did not wish to converse are assigned, the presence or absence of a wish to avoid conversation is kept from differing among the conditions. Before assignment, Q's inference is checked against P's report, and pairs in which a misreading had arisen and pairs in which it had not are assigned as separate strata. The check is made by someone who has no contact with Q or P. All assigned pairs are used in adjudicating Prediction 3, and the strata are included in the analysis. Only pairs in which a misreading had arisen are used in adjudicating Prediction 4. Pairs in which Q wished to converse are not assigned and are described separately.</p>
+<p><strong>The second measurement.</strong> After assignment, P waits again and is filmed during this time. P again reports the degree of tension and anger, and the report is sealed. Q, without seeing the second video, infers anew the degree of P's anger at present. If Q were shown the video, new information about appearance would be added, and the action of Route A would be mixed into the comparison for Route B. The second video is seen by other raters who do not know the condition.</p>
+<p><strong>Measures.</strong> The discrepancy is the absolute value of the difference between Q's inference of P's anger and P's self-report of anger. To show the direction of the inference, the signed difference is also reported.</p>
+<p><strong>Interpretation of Prediction 3.</strong> The denominator of the proportion of misreadings is every assigned P, and those who report anger are not excluded, because exclusion on the basis of a report made after assignment would break the randomized comparison. If in K tension does not increase and reports of anger do, a process different from Route A has occurred. This would agree with the report that aggressive temptations arise in people who are avoided (Wirth et al., 2010), and a reading of anger in that case is not a misreading. For this reason the self-report of anger is presented together with the result. The difference between K and U shows what happens when a person is told in words, which may differ from what happens when a person notices from another's conduct. Since P in U may suppose, without being told, that he or she was avoided, whether P supposed this is asked at the end.</p>
+<p><strong>Limitation of Prediction 4.</strong> Q in U obtains no new information. That the discrepancy remains in U is therefore almost settled by the design. What Prediction 4 actually examines is whether a short contact reduces the discrepancy. If it does not decrease even after conversation, the absence of contact does not explain the persistence of the misreading. Even if the discrepancy decreases, another explanation is possible: conversation may have improved Q's impression and lowered inferences of anger uniformly. To distinguish this, the change in inference is also shown by condition for pairs in which, before assignment, P had reported anger and Q had also inferred anger. If the inference falls to a similar degree in these pairs, the decrease in the discrepancy is not interpreted as the work of information that corrects an error.</p>
+<p>The analysis includes in the model the fact that measurements of the two members of a pair are not independent of each other (Ledermann &amp; Kenny, 2017).</p>
+<h3>6.4 Study 3: what asking one question does (Predictions 5 to 8)</h3>
+<p>Study 3, too, is carried out only if Prediction 1 is supported.</p>
+<p><strong>Situation.</strong> Adults who have not met before, other than those in Study 2, are paired. P is assigned at random to a task that prompts one of three states: tension, anger, or rest. P reports the degree of the states, and the report is sealed. Q watches a video of P waiting, makes an inference, and then enters the same room. The place where Q stands and the speed of approach are kept the same across conditions, since the way of approaching may change the reading (Section 4.2).</p>
+<p><strong>Assignment.</strong> Q is assigned at random to one of the four types in Table 4. Q makes the one prescribed utterance or says nothing. P answers freely or does not answer. Q then infers P's state anew.</p>
+<p><strong>Measures.</strong> The main measure is the same discrepancy as in Section 6.3. Only pairs in which P reports tension and does not report anger are used in adjudicating Predictions 5 and 8. Pairs in which P reports anger are used in adjudicating Prediction 7. The secondary measures are P's burden, the degree to which P did not want to answer, the content of the answer, and the length of the conversation. The proportion of P's answers that disagree with the sealed report is also reported, so that an answer obtained by asking is not taken to be correct.</p>
+<p><strong>Two kinds of error.</strong> When P reports tension and does not report anger, Q's inferring anger is counted as a misreading. When P reports anger, Q's not inferring anger is counted as overlooking. If after Type 2 Q came uniformly to infer that P was not angry, misreadings would decrease and overlooking would increase. Unless the two are shown together, this change would be mistaken for an improvement.</p>
+<p><strong>Comparison of the three terms.</strong> Those in the role of Q in the Type 2 condition are further divided at random into three groups. The first group reads no explanation. The second group reads a short explanation, in the three terms, for distinguishing the visible form from an inference. The third group reads an explanation of the same content in ordinary words. Length and examples are matched. Only the first group is used in adjudicating Predictions 5 to 7. Those in the role of Q in Types 0 and 1 read no explanation, so including the groups that read one would mix the effect of the explanation with that of the way of asking. Prediction 8 rests on the comparison of the second and third groups. The two may also be equivalent when neither explanation had any effect. For this reason the differences from the first group are shown as well.</p>
+<h3>6.5 Interpretation of combinations of results</h3>
+<p class="cap">Table 9. Combinations of the results of Predictions 3 and 4</p>
+<table class="t keep">
+<colgroup><col style="width:21.0%"><col style="width:21.0%"><col style="width:58.0%"></colgroup>
+<thead><tr><th>Prediction 3 (Route A)</th><th>Prediction 4 (Route B)</th><th>Interpretation</th></tr></thead>
+<tr><td>Supported</td><td>Supported</td><td>The result agrees with both routes having operated under these conditions. With care not to disclose the avoidance alone, the misreading may remain</td></tr>
+<tr><td>Supported</td><td>Not supported</td><td>A cycle may arise, but a short contact did not reduce the discrepancy. The grounds for asking are weakened</td></tr>
+<tr><td>Not supported</td><td>Supported</td><td>Persistence may be explained by the absence of contact, without assuming a cycle. The part of the example in Section 1.1 that concerns Link 4 is withdrawn</td></tr>
+<tr><td>Not supported</td><td>Not supported</td><td>The two routes in this document do not explain the persistence. Other explanations, such as the reader's tendencies, are examined</td></tr>
+</table>
+<p>If either is unresolved, this table is not used.</p>
+<h3>6.6 Ethics, stopping, and publication</h3>
+<p>Participants are adults who have not met before and who have no conflict of interest. People under treatment for a mental or physical condition are not recruited. Words that amount to names of illnesses are applied neither to participants nor to the people in the videos. Ethical review by the institution carrying out the study and written consent are presupposed.</p>
+<p>Condition K in Study 2 tells people that a conversation with them was not wished for, and may cause distress. Before they are told, it is explained that no reason was asked for the lack of a wish and that it does not mean an evaluation of their character. Participants can withdraw without stating a reason and can have their records removed. If the proportion of those who report distress exceeds a registered value z, K is stopped. At the end, the whole design is explained to everyone. Videos are used only after the people in them have checked them and chosen the extent of use.</p>
+<p>The three studies are carried out after preregistration (Nosek et al., 2018). Publishing the results whatever their direction is included in the conditions of registration.</p>
+<h3>6.7 The smallest way to begin</h3>
+<p>What is most worth doing first is Prediction 1 in Study 1 alone. If a collection of videos already exists for which permission of use is clear and which carries the self-reports of the people filmed, it may be possible to begin without new filming. Whether such material exists has not been checked. If Prediction 1 is not supported, the title and Route A in Section 4 are revised, and the design moves to the case in which tension is read as weakness or coldness.</p>
+
+<h2>7 Discussion</h2>
+<h3>7.1 What existing explanations suffice for</h3>
+<p>Most of the components of this document can be explained by existing research. Route A is an application of research on self-fulfillment and of research on interpersonal cycles in social anxiety. Route B is an application of the theory of sampling bias in impression formation. The advantages of asking have already been dealt with in research on interviewers who aim at accuracy (Neuberg, 1989) and in research on direct conversation (Eyal et al., 2018).</p>
+<p>What this document adds is a combination of the following three points. The first is a design that manipulates whether the person is told of having been avoided and so separates the contributions of the two routes. The second is a design that compares types of asking both when the person is tense and when the person is angry. The third is adjudication that counts misreading and overlooking at the same time. No study that adopts this combination was found in the present search. That a combination is new does not mean that it is useful.</p>
+<h3>7.2 On the judgment of those who keep a distance</h3>
+<p>This document does not say that those who kept a distance were wrong. Readers judge with limited time and information. If a reader estimates that the loss from approaching an angry person is greater than the loss from moving away from a tense one, there is reason to move away even though misreadings increase. If Route B holds, each judgment may be sound and yet the information that would correct an error is lost. In that case a misreading may remain without any defect in the reader's character or good will.</p>
+<p>Likewise, this document does not ask the person who is seen to compose the face or to explain the circumstances. It has been reported that suppressing expression is accompanied by disrupted conversation and lower rapport (Butler et al., 2003). The report that there were fewer negative judgments of a person who disclosed anxiety (Gee et al., 2012) suggests that disclosure is possible, but it is no ground for making disclosure a duty.</p>
+<h3>7.3 Cases in which asking is unsuitable</h3>
+<p>In any of the following cases, this document does not recommend asking.</p>
+<ul class="lim">
+<li>When danger is sensed. If there is conduct such as shouting, rough handling of objects, or following someone, moving away and seeking help take priority over examining whether the reading is right.</li>
+<li>When the other person is showing, in words or conduct, that conversation is not wanted.</li>
+<li>When the one who asks is in a position to decide on the other person's evaluation, hiring, or discipline, and it is hard for the other person to choose not to answer.</li>
+<li>When the purpose of asking is not the other person's needs but to obtain a topic of conversation or to be credited with good will.</li>
+</ul>
+<p>The list of unsuitable cases is not exhaustive. Not asking when in doubt does not go against the intent of this document.</p>
+<h3>7.4 Relation to published documents</h3>
+<p><em>Three questions for noticing misreadings between people who are close</em>, version 1, deals with telling and asking someone close once, and reviewed research on errors of estimation. This document deals with the reading of the outward appearance of strangers or acquaintances, and with the process in which contact is lost before anyone asks. The two documents share part of the literature that provides grounds for the advantages of asking.</p>
+<p>The <em>Catalogue</em>, version 1.3, provides, for the case in which a conversational AI records guesses about a user's core, that among other things a guess about which the person said nothing is not treated as accepted (Section 3.3.2). In Study 3 of this document, too, when P does not answer, Q's reading is not counted as having been accepted.</p>
+<p>OQ-08 and OQ-39 in the <em>Ledger of Questions</em> ask how to write situations in which a change arises on one side only. A reader who leaves on Route B is one such case. This document goes no further than writing that only a change on one side has been recorded, and does not answer the two questions.</p>
+
+<h2>8 Possible applications, and the results that would rule them out</h2>
+<p>The following six are applications that could be considered if the predictions are supported. None of their effects has been examined. Each setting needs a separate study, and the results of Studies 1 to 3 cannot be applied as they are.</p>
+<p class="cap">Table 10. Possible applications, and the results that would rule them out</p>
+<table class="t">
+<colgroup><col style="width:40.9%"><col style="width:24.1%"><col style="width:35.0%"></colgroup>
+<thead><tr><th>Possible application</th><th>Necessary conditions</th><th>Result that would rule it out</th></tr></thead>
+<tr><td>Guidance at counters and reception desks. The same question is asked once of everyone waiting, irrespective of facial expression</td><td>Support for Predictions 5 and 7. Measurement of the burden of asking everyone</td><td>Asking everyone does not reduce unheard needs compared with not asking</td></tr>
+<tr><td>The setting before a presentation or interview. It is explained beforehand that people keeping a distance does not mean an evaluation of the person</td><td>Support for Prediction 3</td><td>Reports of tension by those waiting do not differ with and without the explanation</td></tr>
+<tr><td>Records of consultation or support. The visible form, the recorder's reading, and what the person stated are written in separate fields</td><td>Agreement between two recorders. Checking by the person</td><td>Even with separate fields, the proportion of later readers who mistake a reading for a fact does not change</td></tr>
+<tr><td>Training in customer service or interpersonal help. Practice in writing the visible form and the reading separately for the same video</td><td>Support for Prediction 1. Measurement in actual situations after the training</td><td>Only performance on the practice task rises, and misreading in actual situations does not change, or overlooking increases</td></tr>
+<tr><td>Help with writing by a conversational AI. When a user writes that someone was angry, one question that distinguishes the visible form from the reading is returned</td><td>Prior recognition of consultations about a dangerous person</td><td>Users take it that their judgment has been denied. Or appeals about danger are overlooked</td></tr>
+<tr><td>Evaluation of devices that infer emotion from facial expression. The device's output is checked against the person's report under conditions that prompt different states</td><td>The person's reports are sealed</td><td>The output does not distinguish the conditions of tension and anger. This result is a reason not to use the device for judgments about people</td></tr>
+</table>
+<p>For the last two, the possibility of harm is especially great. If a conversational AI replies to a user who is being threatened that the other person may only be tense, it may expose the user to danger. A study of the procedure for recognizing danger therefore needs to be placed before any study of this application.</p>
+<p>At present there is no procedure that can be recommended for individuals to use immediately. Writing the visible form and the reading separately is expected by the author to do little harm, but this, too, has not been examined.</p>
+
+<h2>9 Limitations</h2>
+<p>(1) No study that directly supports Link 2 has been found. If Prediction 1 is not supported, the title of this document and its account of Route A do not hold in their present form.</p>
+<p>(2) This document is not for use toward a person who inflicts harm. Dealing with the possibility of misreading may be used as a ground for doubting the judgment of people who have sensed danger. That risk cannot be removed merely by stating restrictions on use.</p>
+<p>(3) It is not applied to antagonism between groups, armed conflict, or war, or to misreadings due to prejudice against groups.</p>
+<p>(4) Consultation of the literature rests mainly on bibliographic details and abstracts. The full text was opened and read only for the methods, results, and limitations of Kobayashi et al. (2025) and for parts of MacInnis et al. (2010) and Blasberg et al. (2023). For Fukuda (2013), the whole of the one-page abstract was read. The content of the full text of Whitehouse et al. (2022) and Blasberg et al. (2026) was read in summaries made by a tool. The content of the abstracts of Feiler &amp; Powell (2016) and Yu et al. (2021) was read in summaries made by a tool. No paper was read in full from beginning to end.</p>
+<p>(5) Of the work cited as research on tension, Alden &amp; Taylor (2004), Dijk et al. (2018), Hirsch et al. (2004), and Pearlstein et al. (2019) concern the level of social anxiety or social anxiety disorder. Applying their results to tension in general is an inference. Tension, anxiety, and stress are not the same, and definitions and measures differ from study to study.</p>
+<p>(6) For many of the studies cited, the participants' country cannot be confirmed from the abstract. Only 3 could be confirmed as having been carried out in Japan (Fukuda, 2013; Kobayashi et al., 2025; Sato et al., 2019). In a study that had Japanese participants produce expressions of six emotions for given scenarios, the intended emotion appeared clearly only for happiness and surprise (Sato et al., 2019). No research on misreadings between tension and anger in Japan has been found.</p>
+<p>(7) The criterion for misreading is self-report. When a person does not admit to anger or does not notice it, a correct reading is counted as a misreading. Even if physiological measures are added, anger and tension cannot necessarily be separated with certainty.</p>
+<p>(8) The studies are limited to short situations between strangers with no conflict of interest. The influence of long relationships at home or at work, of past circumstances, and of differences in power is unknown.</p>
+<p>(9) The document deals mainly with visual information from the face. What voice, posture, clothing, and place do is not measured. Results for faces alone cannot be extended to everyday reading, which includes the body and the situation. How people with visual impairments, and people whose facial movements have particular characteristics, are read needs to be examined separately.</p>
+<p>(10) The formulas in Appendix A are simplifications for explaining the properties of the two routes and have not been fitted to data.</p>
+<p>(11) The author is the originator of Wave-Core Theory and has an interest in the conclusion that the three terms are useful. The search for literature, the design, and the inspection were carried out by the conversational AI used for drafting. The document has not been inspected by an independent person.</p>
+
+<h2>10 Conclusion</h2>
+<p>The explanation that the faces of tense people are read as angry is plausible, but in the present search no study that directly examined it was found. The evaluations that have been reported for people who appear tense are, rather, weakness, awkwardness, and low warmth, and high likeability has also been reported. There is also a report suggesting that the degree of stress is to some extent read correctly. This document positioned the point as a hypothesis to be tested first.</p>
+<p>If a misreading arises, its persistence may be due to Route A, which requires that the person notice and that tension increase, or to Route B, for which the loss of contact suffices. There is a prospect of distinguishing the two by assigning at random, among pairs in which there is a wish to avoid, whether the person is told of having been avoided. Asking the other person one question may be an occasion for obtaining information with respect to Route B, but with respect to Route A it may act either to decrease tension or to increase it. Its evaluation requires both the decrease in misreading and the increase in overlooking.</p>
+<p>This document has presented eight predictions, falsification conditions, and three studies. No measurement has been carried out. The document does not state that the predictions will be supported or that asking has an effect.</p>
+
+<h2>11 Receiving criticism and counterexamples</h2>
+<p>The hypotheses, the distinction between routes, and the design in this document are all tentative. Better designs, counterexamples, and references to existing research are welcome. The following are sought in particular. (a) Studies that examined the proportion in which the faces of tense people are read as angry, whatever the direction of the result. (b) Examples of the persistence of a misreading that the two routes cannot explain. (c) Designs that place less of a burden, or distinguish more clearly, than Study 2 and Study 3. (d) Examples in which asking produced a disadvantage. (e) Descriptions that state the same content more briefly and accurately without the three terms.</p>
+<p>Comments are received through the Issues of the repository (<a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">https://github.com/dv9m59gnz8-cyber/wave-core-theory</a>). Whether and when a reply will be given is not promised. Examples that concern real people should be given without identifying information.</p>
+
+<h2>Appendix A. Formulas for explaining the two routes</h2>
+<p>The formulas in this appendix are simplifications for showing how the routes differ in their properties. The values of the symbols are not measured values.</p>
+<h3>A.1 Route A</h3>
+<p>Let t(n) be the degree of outwardly visible tension at the n-th time and v(n) the distance kept by people nearby, and suppose the following.</p>
+<p>t(n+<span class="nb">1) =</span> u + λt(n) + βv(n),  v(n) = αt(n)</p>
+<p>Here u is tension due to external causes such as the matter at hand (u ≥ 0). λ is the proportion of the tension at the previous time that remains (0 ≤ λ &lt; 1). α is the strength with which people nearby keep a distance in response to visible tension, and β is the strength with which distance increases tension (α ≥ 0, β ≥ 0). αβ represents the strength of the cycle.</p>
+<p>From the two formulas, t(n+<span class="nb">1) =</span> <span class="nb">u + (λ + αβ)t(n)</span>. When <span class="nb">λ + αβ</span> &lt; 1, t(n) approaches <span class="nb">u / (1 − λ − αβ)</span>. The ratio R of this to the value without a cycle <span class="nb">(αβ =</span> 0), <span class="nb">u / (1 − λ)</span>, is <span class="nb">(1 − λ) / (1 − λ − αβ)</span>.</p>
+<p>The formula shows that, even with a cycle, tension does not necessarily increase without limit. If u &gt; 0, αβ &gt; 0, and <span class="nb">λ + αβ</span> &lt; 1, tension approaches a constant value higher than the value without a cycle. When <span class="nb">λ + αβ</span> ≥ 1, the value of the formula keeps increasing if u &gt; 0, but since actual tension has an upper limit, this lies outside the range in which the formula applies.</p>
+<h3>A.2 Route B</h3>
+<p>Let p be the probability that the reader avoids contact on one occasion, and q the probability that the error is corrected if there is contact, and suppose that the occasions are independent of one another (0 ≤ p &lt; 1, 0 &lt; q ≤ 1). The expected number E of occasions until the error is corrected is <span class="nb">1 / ((1 − p)q)</span>. The probability that the misreading remains after k occasions is <span class="nb">(1 − (1 − p)q)</span> to the power k. When <span class="nb">p =</span> 1, the misreading is not corrected.</p>
+<p>On Route B, the other person's tension t(n) does not appear in the formula. That is, the misreading remains even if there is no change whatever in the other person.</p>
+<h3>A.3 Numerical examples</h3>
+<p class="cap">Table A1. Examples calculated from the formulas (with <span class="nb">λ =</span> 0.5 and <span class="nb">q =</span> 0.5 supposed; not measured values)</p>
+<table class="t keep">
+<colgroup><col style="width:15.7%"><col style="width:22.7%"><col style="width:13.0%"><col style="width:16.9%"><col style="width:31.7%"></colgroup>
+<thead><tr><th class="nw">Route A: αβ</th><th>Route A: ratio R</th><th>Route B: p</th><th>Route B: expected value E</th><th>Route B: probability of remaining after 10 occasions</th></tr></thead>
+<tr><td class="nw">0</td><td>1</td><td>0</td><td>2</td><td>0.001</td></tr>
+<tr><td class="nw">0.1</td><td>1.25</td><td>0.5</td><td>4</td><td>0.056</td></tr>
+<tr><td class="nw">0.25</td><td>2</td><td>0.8</td><td>10</td><td>0.349</td></tr>
+<tr><td class="nw">0.4</td><td>5</td><td>0.95</td><td>40</td><td>0.776</td></tr>
+</table>
+<p>The columns for Route A and the columns for Route B are examples independent of each other. Their being placed in the same rows has no meaning.</p>
+<h3>A.4 The position of asking</h3>
+<p>On Route B, asking can be represented as conduct that increases <span class="nb">1 − p</span> and q. On Route A, it may decrease β or increase u, depending on how the other person takes it. The latter corresponds to the case in which it is taken as blame. If the two directions cancel, the difference in means becomes small. This is why Study 3 examines not only means but also the ratings of burden and the content of the answers.</p>
+
+<h2>Appendix B. A description of the waiting-room example</h2>
+<p>An example is given in which the case in Section 1.1 is written with the visible form, the reading, and the person's report separated. The example is fictitious.</p>
+<p class="cap">Table B1. A description of the waiting-room example</p>
+<table class="t keep">
+<colgroup><col style="width:8.3%"><col style="width:43.1%"><col style="width:24.5%"><col style="width:24.1%"></colgroup>
+<thead><tr><th class="nw">Order</th><th>Visible form, actions, words (projection)</th><th>Reading</th><th>What the person stated</th></tr></thead>
+<tr><td class="nw">1</td><td>P: the brows are drawn together and the mouth is closed. P looked over the documents twice</td><td>Q: angry</td><td>None</td></tr>
+<tr><td class="nw">2</td><td>Q: sat down leaving two seats empty</td><td>P: was avoided</td><td>None</td></tr>
+<tr><td class="nw">3</td><td>P: the shoulders rose, and movements of the body became more frequent</td><td>Q: was angry after all</td><td>None</td></tr>
+<tr><td class="nw">4</td><td>R: asked, "Is there anything I can help you with?"</td><td>None</td><td>None</td></tr>
+<tr><td class="nw">5</td><td>P: answered, "I'm not sure how to fill in these documents"</td><td>R: has difficulty with the matter at hand</td><td>P: does not know how to fill in the documents</td></tr>
+</table>
+<p>Summary in ordinary words: P was unsettled about the documents, and this showed in the face. Q thought that P was angry and moved away, and it ended without Q knowing what P was there for. R asked, and so came to know.</p>
+<p>Summary in the three terms: P's projection is the drawn brows and the act of looking over the documents. Q's projection is the distant seat. What can be written as P's core is limited to what P stated, namely wanting to fill in the documents correctly. Q's core is unknown. Between Q and P, only a change on P's side has been recorded, as a visible form.</p>
+<p>When the two summaries are compared, the summary in the three terms differs in having a field in which a core is written as unknown. In ordinary words, however, the content becomes the same if it is added that what Q was thinking is not known. P's answer in the fifth row, too, is words shown to R, and is no evidence that P did not harbor anger as well.</p>
+
+<h2>Appendix C. Values to be fixed before the data are seen</h2>
+<p class="cap">Table C1. Items for which values and reasons are registered (this document gives no values)</p>
+<table class="t">
+<colgroup><col style="width:9.3%"><col style="width:75.0%"><col style="width:15.7%"></colgroup>
+<thead><tr><th class="nw">Number</th><th>What is fixed</th><th>Section</th></tr></thead>
+<tr><td class="nw">V1</td><td>The thresholds δ1, δ2, δ3a, δ3b, δ4, δ5, δ6, m, and e, and the reasons for them</td><td>5</td></tr>
+<tr><td class="nw">V2</td><td>The level of the confidence intervals and how they are obtained. The treatment of the increase in error from examining eight predictions</td><td>5</td></tr>
+<tr><td class="nw">V3</td><td>The numbers of speakers, viewers, and pairs. The procedure for setting the numbers for the later studies from the variance in Study 1</td><td>6.2, 6.3, 6.4</td></tr>
+<tr><td class="nw">V4</td><td>The length of the videos, the times of filming, the wording of the tasks, the length of the rests, and the wording of the explanations in Study 3</td><td>6.2, 6.4</td></tr>
+<tr><td class="nw">V5</td><td>The guide for classifying free descriptions, and the level of agreement between the two classifiers</td><td>6.2</td></tr>
+<tr><td class="nw">V6</td><td>The values of the premises concerning speakers' reports of tension and anger, and the rules for exclusion</td><td>6.2, 6.4</td></tr>
+<tr><td class="nw">V7</td><td>The cutoffs for reports and inferences of anger used in counting misreading and overlooking</td><td>6.3, 6.4</td></tr>
+<tr><td class="nw">V8</td><td>The rule for discontinuing when the proportion of pairs in which Q does not wish to converse is low</td><td>6.3</td></tr>
+<tr><td class="nw">V9</td><td>The stopping value z, and the times at which counts are made</td><td>6.6</td></tr>
+</table>
+
+<h2>Appendix D. Sources of the numerical values in this document</h2>
+<p>This document contains no results of new measurement concerning people.</p>
+<p class="cap">Table D1. Sources of the numerical values</p>
+<table class="t">
+<colgroup><col style="width:36.0%"><col style="width:14.0%"><col style="width:30.4%"><col style="width:19.5%"></colgroup>
+<thead><tr><th>Value</th><th>Section</th><th>Source</th><th>Category</th></tr></thead>
+<tr><td>31 people, 133 people, three ratings</td><td>3.1</td><td>Whitehouse et al. (2022)</td><td>Value from the literature</td></tr>
+<tr><td>17 faces, 4 or 5</td><td>3.3</td><td>Kayyal &amp; Russell (2013)</td><td>Value from the literature</td></tr>
+<tr><td>22 people, <em>d</em> = 0.612</td><td>3.4</td><td>Kobayashi et al. (2025), Experiment 1</td><td>Value from the literature</td></tr>
+<tr><td><em>d</em> = 0.733</td><td>4.2</td><td>Kobayashi et al. (2025), Experiment 3</td><td>Value from the literature</td></tr>
+<tr><td>3 people (cases of impressions)</td><td>3.5</td><td>Fukuda (2013)</td><td>Value from the literature</td></tr>
+<tr><td>3 studies (carried out in Japan)</td><td>9</td><td>Count from the references of this document</td><td>Count made in this document</td></tr>
+<tr><td>Six emotions</td><td>9</td><td>Sato et al. (2019)</td><td>Value from the literature</td></tr>
+<tr><td>Two (seats left empty), twice (looking over the documents)</td><td>1.1, 4.4, Appendix B</td><td>Fictitious example</td><td>Made-up value</td></tr>
+<tr><td>Four links, two routes, four types, eight predictions, three studies, six applications</td><td>Throughout</td><td>Divisions set in this document</td><td>Design setting</td></tr>
+<tr><td>Three minutes, scale from 0 to 100, four times, three conditions</td><td>6</td><td>Design in this document. No measurement provides grounds for it</td><td>Design setting</td></tr>
+<tr><td>0.5, 0.1, 0.25, 0.4, 0.8, 0.95, 10 occasions</td><td>Appendix A</td><td>Values set for the examples of the formulas</td><td>Supposed value</td></tr>
+<tr><td>1, 1.25, 2, 5, 4, 10, 40, 0.001, 0.056, 0.349, 0.776</td><td>Table A1</td><td>From the formulas in Sections A.1 and A.2</td><td>Calculation</td></tr>
+<tr><td>δ1, δ2, δ3a, δ3b, δ4, δ5, δ6, m, e, z, τ, L, U, Δ</td><td>5, 6, Appendix C</td><td>Symbols for which no value is given</td><td>Symbol</td></tr>
+<tr><td>Section, table, figure, and question numbers, versions, dates, bibliographic figures</td><td>Throughout</td><td>This document, published documents, bibliographic records</td><td>Numbers and bibliography</td></tr>
+</table>
+<div class="refs">
+<h2>References</h2>
+<p>Alden, L. E., Taylor, C. T. (2004). Interpersonal processes in social phobia. <em>Clinical Psychology Review, 24</em>(7), 857–882. <a href="https://doi.org/10.1016/j.cpr.2004.07.006">https://doi.org/10.1016/j.cpr.2004.07.006</a></p>
+<p>Aviezer, H., Trope, Y., Todorov, A. (2012). Body Cues, Not Facial Expressions, Discriminate Between Intense Positive and Negative Emotions. <em>Science, 338</em>(6111), 1225–1229. <a href="https://doi.org/10.1126/science.1224313">https://doi.org/10.1126/science.1224313</a></p>
+<p>Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., Pollak, S. D. (2019). Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. <em>Psychological Science in the Public Interest, 20</em>(1), 1–68. <a href="https://doi.org/10.1177/1529100619832930">https://doi.org/10.1177/1529100619832930</a> (A correction has been published: <span class="nb">10.1177/1529100619889954</span>.)</p>
+<p>Betz, N., Hoemann, K., Barrett, L. F. (2019). Words are a context for mental inference. <em>Emotion, 19</em>(8), 1463–1477. <a href="https://doi.org/10.1037/emo0000510">https://doi.org/10.1037/emo0000510</a></p>
+<p>Biesanz, J. C., Neuberg, S. L., Smith, D. M., Asher, T., Judice, T. N. (2001). When Accuracy-Motivated Perceivers Fail: Limited Attentional Resources and the Reemerging Self-Fulfilling Prophecy. <em>Personality and Social Psychology Bulletin, 27</em>(5), 621–629. <a href="https://doi.org/10.1177/0146167201275010">https://doi.org/10.1177/0146167201275010</a></p>
+<p>Blasberg, J. U., Gallistl, M., Degering, M., Baierlein, F., Engert, V. (2023). You look stressed: A pilot study on facial action unit activity in the context of psychosocial stress. <em>Comprehensive Psychoneuroendocrinology, 15</em>, 100187. <a href="https://doi.org/10.1016/j.cpnec.2023.100187">https://doi.org/10.1016/j.cpnec.2023.100187</a></p>
+<p>Blasberg, J. U., Thaler, J., Engert, V. (2026). Losing face? Facial activity during evaluative stress is characterized by rigidity, tension and unpredictability. <em>Psychoneuroendocrinology, 190</em>, 107900. <a href="https://doi.org/10.1016/j.psyneuen.2026.107900">https://doi.org/10.1016/j.psyneuen.2026.107900</a></p>
+<p>Butler, E. A., Egloff, B., Wilhelm, F. H., Smith, N. C., Erickson, E. A., Gross, J. J. (2003). The social consequences of expressive suppression. <em>Emotion, 3</em>(1), 48–67. <a href="https://doi.org/10.1037/1528-3542.3.1.48">https://doi.org/10.1037/1528-3542.3.1.48</a></p>
+<p>de Morree, H. M., Marcora, S. M. (2010). The face of effort: Frowning muscle activity reflects effort during a physical task. <em>Biological Psychology, 85</em>(3), 377–382. <a href="https://doi.org/10.1016/j.biopsycho.2010.08.009">https://doi.org/10.1016/j.biopsycho.2010.08.009</a></p>
+<p>Denrell, J. (2005). Why Most People Disapprove of Me: Experience Sampling in Impression Formation. <em>Psychological Review, 112</em>(4), 951–978. <a href="https://doi.org/10.1037/0033-295x.112.4.951">https://doi.org/10.1037/0033-295x.112.4.951</a></p>
+<p>Dijk, C., Fischer, A. H., Morina, N., van Eeuwijk, C., van Kleef, G. A. (2018). Effects of Social Anxiety on Emotional Mimicry and Contagion: Feeling Negative, but Smiling Politely. <em>Journal of Nonverbal Behavior, 42</em>(1), 81–99. <a href="https://doi.org/10.1007/s10919-017-0266-z">https://doi.org/10.1007/s10919-017-0266-z</a></p>
+<p>Downey, G., Freitas, A. L., Michaelis, B., Khouri, H. (1998). The self-fulfilling prophecy in close relationships: Rejection sensitivity and rejection by romantic partners. <em>Journal of Personality and Social Psychology, 75</em>(2), 545–560. <a href="https://doi.org/10.1037/0022-3514.75.2.545">https://doi.org/10.1037/0022-3514.75.2.545</a></p>
+<p>Eyal, T., Steffel, M., Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. <em>Journal of Personality and Social Psychology, 114</em>(4), 547–571. <a href="https://doi.org/10.1037/pspa0000115">https://doi.org/10.1037/pspa0000115</a></p>
+<p>Feiler, A. R., Powell, D. M. (2016). Behavioral Expression of Job Interview Anxiety. <em>Journal of Business and Psychology, 31</em>(1), 155–171. <a href="https://doi.org/10.1007/s10869-015-9403-z">https://doi.org/10.1007/s10869-015-9403-z</a></p>
+<p>Fetchenhauer, D., Dunning, D. (2010). Why So Cynical?: Asymmetric Feedback Underlies Misguided Skepticism Regarding the Trustworthiness of Others. <em>Psychological Science, 21</em>(2), 189–193. <a href="https://doi.org/10.1177/0956797609358586">https://doi.org/10.1177/0956797609358586</a></p>
+<p>Fukuda, A. (2013). The Impression of Non-high Socially Anxious People that High Socially Anxious Women Have and the Transition of Communication of Them in the First Meeting Scene (abstract of a master’s thesis, in Japanese). <em>Ningen Kagaku Kenkyu (Waseda University), 26</em>(Supplement), 102. <a href="https://waseda.repo.nii.ac.jp/record/22501/files/NingenKagakuKenkyu_26_1_Fukuda.pdf">https://waseda.repo.nii.ac.jp/record/22501/files/NingenKagakuKenkyu_26_1_Fukuda.pdf</a></p>
+<p>Gee, B. A., Antony, M. M., Koerner, N., Aiken, A. (2012). Appearing Anxious Leads to Negative Judgments by Others. <em>Journal of Clinical Psychology, 68</em>(3), 304–318. <a href="https://doi.org/10.1002/jclp.20865">https://doi.org/10.1002/jclp.20865</a></p>
+<p>Harrigan, J. A., O'Connell, D. M. (1996). How do you look when feeling anxious? Facial displays of anxiety. <em>Personality and Individual Differences, 21</em>(2), 205–212. <a href="https://doi.org/10.1016/0191-8869(96)00050-5">https://doi.org/10.1016/0191-8869(96)00050-5</a> (Only the bibliographic details were checked; the content was not consulted.)</p>
+<p>Hassin, R. R., Aviezer, H., Bentin, S. (2013). Inherently Ambiguous: Facial Expressions of Emotions, in Context. <em>Emotion Review, 5</em>(1), 60–65. <a href="https://doi.org/10.1177/1754073912451331">https://doi.org/10.1177/1754073912451331</a></p>
+<p>Hirsch, C., Meynen, T., Clark, D. (2004). Negative self-imagery in social anxiety contaminates social interactions. <em>Memory, 12</em>(4), 496–506. <a href="https://doi.org/10.1080/09658210444000106">https://doi.org/10.1080/09658210444000106</a></p>
+<p>Huang, K., Yeomans, M., Brooks, A. W., Minson, J., Gino, F. (2017). It doesn’t hurt to ask: Question-asking increases liking. <em>Journal of Personality and Social Psychology, 113</em>(3), 430–452. <a href="https://doi.org/10.1037/pspi0000097">https://doi.org/10.1037/pspi0000097</a> (A correction has been published: 10.1037/pspi0000491.)</p>
+<p>Judd, C. M., Westfall, J., Kenny, D. A. (2012). Treating stimuli as a random factor in social psychology: A new and comprehensive solution to a pervasive but largely ignored problem. <em>Journal of Personality and Social Psychology, 103</em>(1), 54–69. <a href="https://doi.org/10.1037/a0028347">https://doi.org/10.1037/a0028347</a></p>
+<p>Jussim, L., Harber, K. D. (2005). Teacher Expectations and Self-Fulfilling Prophecies: Knowns and Unknowns, Resolved and Unresolved Controversies. <em>Personality and Social Psychology Review, 9</em>(2), 131–155. <a href="https://doi.org/10.1207/s15327957pspr0902_3">https://doi.org/10.1207/s15327957pspr0902_3</a></p>
+<p>Kayyal, M. H., Russell, J. A. (2013). Americans and Palestinians judge spontaneous facial expressions of emotion. <em>Emotion, 13</em>(5), 891–904. <a href="https://doi.org/10.1037/a0033244">https://doi.org/10.1037/a0033244</a></p>
+<p>Kobayashi, Y., Tamura, H., Nakauchi, S., Minami, T. (2025). Facial Expression Recognition is Modulated by Approach-Avoidance Behavior. <em>International Journal of Affective Engineering, 24</em>(3), 253–266. <a href="https://doi.org/10.5057/ijae.IJAE-D-24-00049">https://doi.org/10.5057/ijae.IJAE-D-24-00049</a></p>
+<p>Lakens, D. (2017). Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses. <em>Social Psychological and Personality Science, 8</em>(4), 355–362. <a href="https://doi.org/10.1177/1948550617697177">https://doi.org/10.1177/1948550617697177</a></p>
+<p>Ledermann, T., Kenny, D. A. (2017). Analyzing dyadic data with multilevel modeling versus structural equation modeling: A tale of two methods. <em>Journal of Family Psychology, 31</em>(4), 442–452. <a href="https://doi.org/10.1037/fam0000290">https://doi.org/10.1037/fam0000290</a></p>
+<p>MacInnis, C. C., Mackinnon, S. P., MacIntyre, P. D. (2010). The Illusion of Transparency and Normative Beliefs About Anxiety During Public Speaking. <em>Current Research in Social Psychology, 15</em>(4). <a href="https://crisp.org.uiowa.edu/sites/crisp.org.uiowa.edu/files/2020-04/15.4.pdf">https://crisp.org.uiowa.edu/sites/crisp.org.uiowa.edu/files/2020-04/15.4.pdf</a> (No DOI was found.)</p>
+<p>Mann, T. C., Ferguson, M. J. (2015). Can we undo our first impressions? The role of reinterpretation in reversing implicit evaluations. <em>Journal of Personality and Social Psychology, 108</em>(6), 823–849. <a href="https://doi.org/10.1037/pspa0000021">https://doi.org/10.1037/pspa0000021</a></p>
+<p>Marsh, A. A., Ambady, N., Kleck, R. E. (2005). The Effects of Fear and Anger Facial Expressions on Approach- and Avoidance-Related Behaviors. <em>Emotion, 5</em>(1), 119–124. <a href="https://doi.org/10.1037/1528-3542.5.1.119">https://doi.org/10.1037/1528-3542.5.1.119</a></p>
+<p>Neth, D., Martinez, A. M. (2009). Emotion perception in emotionless face images suggests a norm-based representation. <em>Journal of Vision, 9</em>(1), 5. <a href="https://doi.org/10.1167/9.1.5">https://doi.org/10.1167/9.1.5</a></p>
+<p>Neuberg, S. L. (1989). The goal of forming accurate impressions during social interactions: Attenuating the impact of negative expectancies. <em>Journal of Personality and Social Psychology, 56</em>(3), 374–386. <a href="https://doi.org/10.1037/0022-3514.56.3.374">https://doi.org/10.1037/0022-3514.56.3.374</a></p>
+<p>Nosek, B. A., Ebersole, C. R., DeHaven, A. C., Mellor, D. T. (2018). The preregistration revolution. <em>Proceedings of the National Academy of Sciences, 115</em>(11), 2600–2606. <a href="https://doi.org/10.1073/pnas.1708274114">https://doi.org/10.1073/pnas.1708274114</a></p>
+<p>Pearlstein, S. L., Taylor, C. T., Stein, M. B. (2019). Facial Affect and Interpersonal Affiliation: Displays of Emotion During Relationship Formation in Social Anxiety Disorder. <em>Clinical Psychological Science, 7</em>(4), 826–839. <a href="https://doi.org/10.1177/2167702619825857">https://doi.org/10.1177/2167702619825857</a></p>
+<p>Perkins, A. M., Inchley-Mort, S. L., Pickering, A. D., Corr, P. J., Burgess, A. P. (2012). A facial expression for anxiety. <em>Journal of Personality and Social Psychology, 102</em>(5), 910–924. <a href="https://doi.org/10.1037/a0026825">https://doi.org/10.1037/a0026825</a></p>
+<p>Rohrbeck, P., Kersting, A., Suslow, T. (2023). Trait anger and negative interpretation bias in neutral face perception. <em>Frontiers in Psychology, 14</em>, 1086784. <a href="https://doi.org/10.3389/fpsyg.2023.1086784">https://doi.org/10.3389/fpsyg.2023.1086784</a></p>
+<p>Rozin, P., Cohen, A. B. (2003). High frequency of facial expressions corresponding to confusion, concentration, and worry in an analysis of naturally occurring facial expressions of Americans. <em>Emotion, 3</em>(1), 68–75. <a href="https://doi.org/10.1037/1528-3542.3.1.68">https://doi.org/10.1037/1528-3542.3.1.68</a></p>
+<p>Russell, J. A. (1994). Is there universal recognition of emotion from facial expression? A review of the cross-cultural studies. <em>Psychological Bulletin, 115</em>(1), 102–141. <a href="https://doi.org/10.1037/0033-2909.115.1.102">https://doi.org/10.1037/0033-2909.115.1.102</a></p>
+<p>Said, C. P., Sebe, N., Todorov, A. (2009). Structural resemblance to emotional expressions predicts evaluation of emotionally neutral faces. <em>Emotion, 9</em>(2), 260–264. <a href="https://doi.org/10.1037/a0014681">https://doi.org/10.1037/a0014681</a> (A correction has been published: <span class="nb">10.1037/a0016784</span>.)</p>
+<p>Sato, W., Hyniewska, S., Minemoto, K., Yoshikawa, S. (2019). Facial Expressions of Basic Emotions in Japanese Laypeople. <em>Frontiers in Psychology, 10</em>, 259. <a href="https://doi.org/10.3389/fpsyg.2019.00259">https://doi.org/10.3389/fpsyg.2019.00259</a></p>
+<p>Savitsky, K., Gilovich, T. (2003). The illusion of transparency and the alleviation of speech anxiety. <em>Journal of Experimental Social Psychology, 39</em>(6), 618–625. <a href="https://doi.org/10.1016/s0022-1031(03)00056-8">https://doi.org/10.1016/s0022-1031(03)00056-8</a> (Only the bibliographic details were checked; the content is cited as presented in MacInnis et al., 2010.)</p>
+<p>Snyder, M., Tanke, E. D., Berscheid, E. (1977). Social perception and interpersonal behavior: On the self-fulfilling nature of social stereotypes. <em>Journal of Personality and Social Psychology, 35</em>(9), 656–666. <a href="https://doi.org/10.1037/0022-3514.35.9.656">https://doi.org/10.1037/0022-3514.35.9.656</a></p>
+<p>Stinson, D. A., Cameron, J. J., Wood, J. V., Gaucher, D., Holmes, J. G. (2009). Deconstructing the “Reign of Error”: Interpersonal Warmth Explains the Self-Fulfilling Prophecy of Anticipated Acceptance. <em>Personality and Social Psychology Bulletin, 35</em>(9), 1165–1178. <a href="https://doi.org/10.1177/0146167209338629">https://doi.org/10.1177/0146167209338629</a></p>
+<p>Swann, W. B., Ely, R. J. (1984). A battle of wills: Self-verification versus behavioral confirmation. <em>Journal of Personality and Social Psychology, 46</em>(6), 1287–1302. <a href="https://doi.org/10.1037/0022-3514.46.6.1287">https://doi.org/10.1037/0022-3514.46.6.1287</a></p>
+<p>Whitehouse, J., Milward, S. J., Parker, M. O., Kavanagh, E., Waller, B. M. (2022). Signal value of stress behaviour. <em>Evolution and Human Behavior, 43</em>(4), 325–333. <a href="https://doi.org/10.1016/j.evolhumbehav.2022.04.001">https://doi.org/10.1016/j.evolhumbehav.2022.04.001</a></p>
+<p>Wirth, J. H., Sacco, D. F., Hugenberg, K., Williams, K. D. (2010). Eye Gaze as Relational Evaluation: Averted Eye Gaze Leads to Feelings of Ostracism and Relational Devaluation. <em>Personality and Social Psychology Bulletin, 36</em>(7), 869–882. <a href="https://doi.org/10.1177/0146167210370032">https://doi.org/10.1177/0146167210370032</a></p>
+<p>Yu, A., Berg, J. M., Zlatev, J. J. (2021). Emotional acknowledgment: How verbalizing others’ emotions fosters interpersonal trust. <em>Organizational Behavior and Human Decision Processes, 164</em>, 116–135. <a href="https://doi.org/10.1016/j.obhdp.2021.02.002">https://doi.org/10.1016/j.obhdp.2021.02.002</a></p>
+<p>The author’s documents: Mekaru, M. (2026). <em>Definitions of the Three Central Terms</em>, version 1.1; <em>A catalogue of situations in which the three terms do not help or may do harm</em>, version 1.3; <em>Three questions for noticing misreadings between people who are close</em>, version 1; <em>Ledger of Questions</em> (OPEN_QUESTIONS). All are at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">https://github.com/dv9m59gnz8-cyber/wave-core-theory</a>. The DOI that refers to all versions is 10.5281/zenodo.25514334.</p>
+</div>
+
+<div class="box">
+<h2>Declarations</h2>
+<p>The author is the originator of Wave-Core Theory and is preparing a book about it. No funding has been received. The idea that the misreading of a tense face continues by way of the reactions of people nearby, and the attention to asking one question, are the author's. The part of that idea according to which a tense face is read as angry was treated as a hypothesis that needs testing, because no direct support for it was found in the literature. The design in this document is a proposal, and the author has not promised to carry it out. The measurement in Sections 5 and 6 has not been carried out, nor has it been preregistered. A conversational AI (Claude) was used in preparing this document (searching for literature, drafting, design, drawing the figure, and inspection). Since the author does not read English, the content of literature in English was checked by conversational AI. The people, situations, and utterances given as examples are fictitious and were made up for this document. This document has not been peer reviewed. This document is provided under CC BY 4.0.</p>
+</div>
+
+</body>
+</html>
