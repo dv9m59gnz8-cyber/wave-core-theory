@@ -5,7 +5,7 @@
 > 本フォルダの計画と記述について，次の点を明記する。
 >
 > 1. 2026年12月22日の時点で，この検証は一度も実施していない。どれだけの差をもって差とするかの基準は，まだ定めていない（『概要』7.3節）。
-> 2. 本フォルダの計画は，OSF に提出した事前登録（[preregistration-nbies/](../preregistration-nbies/README.ja.md)，https://osf.io/rzmg9 ，承認待ち）とは別の計画である。本フォルダの比較の条件は，事前登録が比べる三方式，いつも固定（F），毎回確認（R），いまだけ固定（H）とは異なる。用語の対応は[用語集](../docs/glossary.ja.md)に示す。
+> 2. 本フォルダの計画は，OSF に提出した事前登録（[preregistration-nbies/](../preregistration-nbies/README.ja.md)，https://osf.io/rzmg9 ，公開済み，DOI 10.17605/OSF.IO/RZMG9）とは別の計画である。本フォルダの比較の条件は，事前登録が比べる三方式，いつも固定（F），毎回確認（R），いまだけ固定（H）とは異なる。用語の対応は[用語集](../docs/glossary.ja.md)に示す。
 > 3. 本フォルダの「P1–P5」は台本に登録した立場の番号であり，『NBIES』と事前登録の予想 P1〜P10 とは別のものである。
 > 4. 台本と計数の規則は，設計段階のキットの仕様（[designs/kit-spec-v0.4.md](../designs/kit-spec-v0.4.md)）に由来する。`lint_love.py` は，そのキットで「愛（love）」の語を観測できる指標と対にして書くという規則を点検するプログラムである。現行の設計仮説の文書は，この語を設計の要素として用いていない。
 > 5. 下の説明文は英語であり，台本（`script-set-a.md`）の本文は主に日本語である。
@@ -19,7 +19,7 @@
 > The following points are stated explicitly.
 >
 > 1. As of 22 December 2026, this test has never been carried out. The criterion for how large a difference counts as a difference has not yet been set (Overview, Section 7.3).
-> 2. This plan is separate from the preregistration submitted to OSF ([preregistration-nbies/](../preregistration-nbies/README.md); https://osf.io/rzmg9, awaiting approval). The conditions compared here differ from the three schemes compared in that preregistration: always fixed (F), confirmed every turn (R), and fixed only for now (H). The correspondence of terms is given in the [glossary](../docs/glossary.md).
+> 2. This plan is separate from the preregistration submitted to OSF ([preregistration-nbies/](../preregistration-nbies/README.md); https://osf.io/rzmg9, public, DOI 10.17605/OSF.IO/RZMG9). The conditions compared here differ from the three schemes compared in that preregistration: always fixed (F), confirmed every turn (R), and fixed only for now (H). The correspondence of terms is given in the [glossary](../docs/glossary.md).
 > 3. "P1–P5" in this folder are the numbers of positions registered in the script; they are distinct from the predictions P1 to P10 of the NBIES document and the preregistration.
 > 4. The script and the counting rules derive from the design-stage kit specification ([designs/kit-spec-v0.4.md](../designs/kit-spec-v0.4.md)). `lint_love.py` checks that kit's rule that the word "love" be written only together with an observable measure. The current documents on design hypotheses do not use this word as an element of design.
 > 5. The description below is in English; the body of the script (`script-set-a.md`) is mainly in Japanese.
