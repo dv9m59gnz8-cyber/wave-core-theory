@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" font-family="Noto Sans, Helvetica, Arial, sans-serif">
 <rect width="900" height="574" fill="#fff"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
-<text x="450" y="44" text-anchor="middle" font-size="21" font-weight="700">Figure 3. Steps of the prompt (version 5)</text>
+<text x="450" y="44" text-anchor="middle" font-size="21" font-weight="700">Figure 3. Steps of the prompt (version 6)</text>
 <rect x="150" y="75" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
 <text x="172" y="104" font-size="18" font-weight="700">1</text>
 <text x="205" y="96" font-size="15">Describe projections</text>
@@ -9,18 +9,18 @@
 <line x1="450" y1="121" x2="450" y2="135" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
 <rect x="150" y="137" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
 <text x="172" y="166" font-size="18" font-weight="700">2</text>
-<text x="205" y="158" font-size="15">Infer cores</text>
-<text x="205" y="175" font-size="12" fill="#555">mark each as inferred; two or more candidates where possible</text>
+<text x="205" y="158" font-size="15">Infer cores of parties with recorded words or actions</text>
+<text x="205" y="175" font-size="12" fill="#555">mark each as inferred and give the grounds</text>
 <line x1="450" y1="183" x2="450" y2="197" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
 <rect x="150" y="199" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
 <text x="172" y="228" font-size="18" font-weight="700">3</text>
 <text x="205" y="220" font-size="15">Trace actions between cores</text>
-<text x="205" y="237" font-size="12" fill="#555">including outside the situation, before and after</text>
+<text x="205" y="237" font-size="12" fill="#555">where there are no grounds, do not supply a connection</text>
 <line x1="450" y1="245" x2="450" y2="259" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
 <rect x="150" y="261" width="600" height="46" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
 <text x="172" y="290" font-size="18" font-weight="700">4</text>
 <text x="205" y="282" font-size="15">Name parties not appearing in the situation</text>
-<text x="205" y="299" font-size="12" fill="#555">and infer their cores</text>
+<text x="205" y="299" font-size="12" fill="#555">write "unknown" for the core if there is no record</text>
 <line x1="450" y1="307" x2="450" y2="321" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
 <rect x="150" y="323" width="600" height="46" rx="5" fill="#f2f2f2" stroke="#111" stroke-width="1.5"/>
 <text x="172" y="352" font-size="18" font-weight="700">5</text>
@@ -36,5 +36,6 @@
 <text x="172" y="476" font-size="18" font-weight="700">7</text>
 <text x="205" y="468" font-size="15">State what can be checked next</text>
 <text x="205" y="485" font-size="12" fill="#555">do not judge where responsibility lies</text>
-<text x="150" y="525" font-size="12.5" fill="#444">Step 5 is the author's idea. An unresolved disagreement is not merged; it is described as a disagreement.</text>
+<text x="150" y="525" font-size="12.5" fill="#444">Before step 1, judge whether the case is one in which the three terms are not used.</text>
+<text x="150" y="544" font-size="12.5" fill="#444">Step 5 is the author's idea. An unresolved disagreement is described as a disagreement, not merged.</text>
 </svg>
