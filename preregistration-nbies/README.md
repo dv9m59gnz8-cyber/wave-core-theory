@@ -3,7 +3,7 @@
 Type: Preregistration (a verification plan fixed before execution)  
 Author: Mekaru Masatsune (銘苅 将永), independent researcher (not affiliated with any university or research institution)  
 Version: Version 1 (22 December 2026). Not peer reviewed.  
-Status: Not conducted. At the time of this document, the OSF registration form has not been filled in and no registration has been made.  
+Status: Not conducted. At the time of this document, the OSF registration form has not been filled in and no registration has been made. [Added 25 December 2026: the plan was afterwards registered on OSF on 22 December 2026 and is public: https://osf.io/rzmg9, https://doi.org/10.17605/OSF.IO/RZMG9. The studies have still not been conducted. The text below has not been changed.]  
 Documents addressed: *Applications and Possibilities of Wave-Core Theory, Version 1* (Mekaru, 2026a) and *NBIES: Design Hypotheses Arising from Combining Lay Questions, Conversational AI, and Wave-Core Theory, and Their History, Version 1* (Mekaru, 2026b). Both are contained in the Zenodo record https://doi.org/10.5281/zenodo.25514335 (Version 1) and https://doi.org/10.5281/zenodo.25514334 (all versions).  
 Repository: https://github.com/dv9m59gnz8-cyber/wave-core-theory 　OSF: https://osf.io/fd6yv/  
 Japanese (authoritative): [README.ja.md](README.ja.md)  
