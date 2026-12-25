@@ -166,8 +166,8 @@ references:
         description: "DOI referring to all versions of the repository"
       - type: url
         value: "https://osf.io/rzmg9"
-        description: "OSF registration (awaiting approval)"
-    notes: "Preregistration. Added in v1.1. English translation included. OSF registration: https://osf.io/rzmg9 (awaiting approval)."
+        description: "OSF registration (public; DOI 10.17605/OSF.IO/RZMG9)"
+    notes: "Preregistration. Added in v1.1. English translation included. OSF registration: https://osf.io/rzmg9 (public; https://doi.org/10.17605/OSF.IO/RZMG9)."
   - type: report
     title: "波核理論の設計仮説の企業・組織への掛け合わせ方：業務の場ごとの適用案と導入の手順 [Combining the Design Hypotheses of Wave-Core Theory with Companies and Organizations: Proposals by Area of Work and Steps for Introduction]"
     authors:

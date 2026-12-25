@@ -14,7 +14,7 @@ Mekaru Masatsune (銘苅 将永), independent researcher (not affiliated with a 
 
 **Main hypotheses.** For the design of conversational AI, three schemes for handling a record of the core are compared: always fixed (F), confirmed every turn (R), and fixed only for now (H). Scheme H keeps the core fixed only while its confirmation remains valid and re-confirms only the parts showing signs of change. The predictions are that H, compared with F and R, reduces the cost up to the end of a task (N1), increases responses that are both useful and new (N2), and both resists manipulation and follows legitimate change in values (N4).
 
-**Status of verification.** All designs and hypotheses are unimplemented and untested. No experiment on the effects of the framework has been carried out. Only a descriptive tabulation of the author's dialogue records and small trials of a prompt can be reported. A plan for testing the hypotheses above was fixed before execution, published as a preregistration, and submitted to OSF (https://osf.io/rzmg9, awaiting approval). It is published for third parties to conduct; the author has no plan to conduct it.
+**Status of verification.** All designs and hypotheses are unimplemented and untested. No experiment on the effects of the framework has been carried out. Only a descriptive tabulation of the author's dialogue records and small trials of a prompt can be reported. A plan for testing the hypotheses above was fixed before execution, published as a preregistration, and submitted to OSF (https://osf.io/rzmg9, public, DOI 10.17605/OSF.IO/RZMG9). It is published for third parties to conduct; the author has no plan to conduct it.
 
 **Map of the documents.**
 

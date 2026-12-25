@@ -8,7 +8,7 @@
 > 2. 2026年12月5日の項は，本枠組みをシミュレーション仮説および量子計算と掛け合わせた返信の連なりを記す。これは X 上の対話の記録であり，現行の文書はこの種の主張をしない。
 > 3. 対話の記録の読み返しから得たとする約12,300件の発見と91件の可能性は，対話型AIによる読み返しの数え上げであり，数え方も一定でない。現行の文書は，これらを根拠として用いていない。
 > 4. 作業に用いた対話型AIの呼び名（Riku は ChatGPT，Eve は Claude を指す。Muse は作業を補助したAIエージェントである）と，X 上の返信を対話型AIに委ねた運用の記録を含む。これらは作業の経緯であり，現行の主張ではない。
-> 5. 2026年11月28日の項は OSF を置き場から外したと記すが，現在は OSF のプロジェクト（https://osf.io/fd6yv/）も用いており，事前登録を OSF に提出している（https://osf.io/rzmg9 ，承認待ち）。
+> 5. 2026年11月28日の項は OSF を置き場から外したと記すが，現在は OSF のプロジェクト（https://osf.io/fd6yv/）も用いており，事前登録を OSF に提出している（https://osf.io/rzmg9 ，公開済み，DOI 10.17605/OSF.IO/RZMG9）。
 > 6. 末尾の「Ahead」は基準線の測定を計画として挙げるが，この測定は2026年12月9日までに実施した（[experiments/](experiments/README.md) の注記を参照）。
 >
 > 2026年12月11日以後の経緯（プロンプトの試行，第1版の文書，Zenodo への保管，事前登録）は本書に含まれない。それらは README と各文書に記す。記述が食い違う場合は，現行の文書を優先する。
@@ -23,7 +23,7 @@
 > 2. The entry for 5 December 2026 records a reply thread that crossed the framework with the simulation hypothesis and quantum computing. This is a record of a dialogue on X; the current documents make no such claims.
 > 3. The roughly 12,300 findings and 91 possibilities said to have been obtained from re-reading the dialogue records are counts produced in re-readings by conversational AI, with counting methods that differed between passes. The current documents do not use them as grounds.
 > 4. The document contains names given to the conversational AI systems used in the work (Riku refers to ChatGPT and Eve to Claude; Muse is an AI agent that assisted the work) and records of the practice of delegating replies on X to a conversational AI. These belong to the history of the work and are not current claims.
-> 5. The entry for 28 November 2026 states that OSF was ruled out as the home of the materials; at present the OSF project (https://osf.io/fd6yv/) is also used, and a preregistration has been submitted to OSF (https://osf.io/rzmg9, awaiting approval).
+> 5. The entry for 28 November 2026 states that OSF was ruled out as the home of the materials; at present the OSF project (https://osf.io/fd6yv/) is also used, and a preregistration has been submitted to OSF (https://osf.io/rzmg9, public, DOI 10.17605/OSF.IO/RZMG9).
 > 6. The closing section "Ahead" lists the baseline measurement as planned; this measurement was carried out by 9 December 2026 (see the note in [experiments/](experiments/README.md)).
 >
 > Events from 11 December 2026 onward (the trials of the prompt, the version 1 documents, archiving on Zenodo, and the preregistration) are not included in this document; they are recorded in the README and in the individual documents. Where the statements diverge, the current documents take precedence.

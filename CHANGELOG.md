@@ -84,7 +84,7 @@ The DOI referring to all versions is [10.5281/zenodo.25514334](https://doi.org/1
 
 ### 3.7 Preregistration (preregistration-nbies/)
 
-Version 1 (22 December 2026). Not revised, so that it remains identical to the text submitted to OSF (https://osf.io/rzmg9, awaiting approval). The spelling 今だけ固定 for scheme H refers to the same thing as いまだけ固定 in the other documents (glossary, Section 8.1).
+Version 1 (22 December 2026). The body has not been revised, so that it remains identical to the text submitted to OSF (https://osf.io/rzmg9, public, DOI 10.17605/OSF.IO/RZMG9). On 25 December 2026 only the location of the OSF registration was added to the "Status" line at the head. The spelling 今だけ固定 for scheme H refers to the same thing as いまだけ固定 in the other documents (glossary, Section 8.1).
 
 ### 3.8 md documents
 
