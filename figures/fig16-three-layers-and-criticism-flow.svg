@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 352" width="505pt" height="352pt" font-family="Noto Serif CJK JP, serif" role="img">
+<title>図16 三層の区分と批判の処理の流れ</title>
+<text x="20" y="11" font-size="9" text-anchor="start" font-weight="700">三層の区分</text>
+<text x="244" y="11" font-size="9" text-anchor="start" font-weight="700">批判の処理の流れ（案）</text>
+<rect x="20" y="18" width="196" height="70" fill="#f2f2f2" stroke="#000" stroke-width="0.8"/>
+<text x="26" y="32.0" font-size="9" text-anchor="start" font-weight="700">（A）語彙</text>
+<text x="26" y="44.5" font-size="9" text-anchor="start">核，共鳴，投影の定義と取り決め</text>
+<text x="26" y="57.0" font-size="9" text-anchor="start">範囲：限定しない（害による例外）</text>
+<text x="26" y="69.5" font-size="9" text-anchor="start">評価：区別，一致，既存の語との比較</text>
+<text x="26" y="82.0" font-size="9" text-anchor="start">台帳 11件：済1，一部7，未2，非該当1</text>
+<rect x="20" y="122" width="196" height="70" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="26" y="136.0" font-size="9" text-anchor="start" font-weight="700">（B）個別の主張</text>
+<text x="26" y="148.5" font-size="9" text-anchor="start">例：再質問の回数が減る（App-H1）</text>
+<text x="26" y="161.0" font-size="9" text-anchor="start">範囲：対象と条件を必ず限定する</text>
+<text x="26" y="173.5" font-size="9" text-anchor="start">評価：反証条件に当たる観察の有無</text>
+<text x="26" y="186.0" font-size="9" text-anchor="start">台帳 7件：済4，一部1，未2</text>
+<rect x="20" y="226" width="196" height="70" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="26" y="240.0" font-size="9" text-anchor="start" font-weight="700">（C）手順と用紙</text>
+<text x="26" y="252.5" font-size="9" text-anchor="start">例：記入用紙，AIへの指示文</text>
+<text x="26" y="265.0" font-size="9" text-anchor="start">範囲：使用する人と場面を限定する</text>
+<text x="26" y="277.5" font-size="9" text-anchor="start">評価：効果，負担，害</text>
+<text x="26" y="290.0" font-size="9" text-anchor="start">台帳 6件：済4，一部1，未1</text>
+<polyline points="150,88 150,115.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="150,120.7 147.3,115.3 152.7,115.3"/>
+<text x="155" y="108" font-size="9" text-anchor="start">語を用いて立てる</text>
+<polyline points="108,122 108,94.7" fill="none" stroke="#000" stroke-width="0.9" stroke-dasharray="3 2"/>
+<polygon points="108,89.3 110.7,94.7 105.3,94.7"/>
+<text x="20" y="102" font-size="9" text-anchor="start">批判後の移動は</text>
+<text x="20" y="113" font-size="9" text-anchor="start">取り下げ（規則2）</text>
+<polyline points="150,192 150,219.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="150,224.7 147.3,219.3 152.7,219.3"/>
+<text x="155" y="212" font-size="9" text-anchor="start">語彙を手順に用いる</text>
+<rect x="312" y="18" width="124" height="32" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="318" y="32.0" font-size="9" text-anchor="start" font-weight="700">批判</text>
+<text x="318" y="44.5" font-size="9" text-anchor="start">台帳に一件ずつ記載する</text>
+<polyline points="340,50 340,58 292,58 292,65.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="292,70.7 289.3,65.3 294.7,65.3"/>
+<polyline points="408,50 408,58 440,58 440,65.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="440,70.7 437.3,65.3 442.7,65.3"/>
+<rect x="244" y="72" width="104" height="70" fill="#fff" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="250" y="86.0" font-size="9" text-anchor="start" font-weight="700">記述の欄</text>
+<text x="250" y="98.5" font-size="9" text-anchor="start">批判の文を三語で書く。</text>
+<text x="250" y="111.0" font-size="9" text-anchor="start">応答にも支持にも</text>
+<text x="250" y="123.5" font-size="9" text-anchor="start">数えない（規則1）</text>
+<text x="250" y="136.0" font-size="9" text-anchor="start">→ ここで終わる</text>
+<rect x="368" y="72" width="136" height="70" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="374" y="86.0" font-size="9" text-anchor="start" font-weight="700">応答の欄</text>
+<text x="374" y="98.5" font-size="9" text-anchor="start">批判の内容を検討する。</text>
+<text x="374" y="111.0" font-size="9" text-anchor="start">動機や核を論じて</text>
+<text x="374" y="123.5" font-size="9" text-anchor="start">検討に代えない（規則4）</text>
+<text x="374" y="136.0" font-size="9" text-anchor="start">無ければ未回答と数える</text>
+<polyline points="440,142 440,151.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="440,156.7 437.3,151.3 442.7,151.3"/>
+<rect x="244" y="158" width="260" height="32" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="250" y="172.0" font-size="9" text-anchor="start" font-weight="700">判断と理由</text>
+<text x="250" y="184.5" font-size="9" text-anchor="start">採る20，一部を採る0，採らない1，保留3</text>
+<polyline points="440,190 440,199.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="440,204.7 437.3,199.3 442.7,199.3"/>
+<rect x="244" y="206" width="260" height="32" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="250" y="220.0" font-size="9" text-anchor="start" font-weight="700">対応（変更した箇所）</text>
+<text x="250" y="232.5" font-size="9" text-anchor="start">済9，一部9，未5，該当しない1</text>
+<polyline points="440,238 440,247.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="440,252.7 437.3,247.3 442.7,247.3"/>
+<rect x="244" y="254" width="260" height="46" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="250" y="268.0" font-size="9" text-anchor="start" font-weight="700">手放す条件1から6の点検（規則3，案）</text>
+<text x="250" y="280.5" font-size="9" text-anchor="start">判定者：著者と起草用のAIを除く二人以上（未定）</text>
+<text x="250" y="293.0" font-size="9" text-anchor="start">期日：未定　判定済み：0</text>
+<polyline points="374,300 374,314 8,314 8,53 13.3,53" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="18.7,53 13.3,55.7 13.3,50.3"/>
+<polyline points="8,157 13.3,157" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="18.7,157 13.3,159.7 13.3,154.3"/>
+<polyline points="8,261 13.3,261" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="18.7,261 13.3,263.7 13.3,258.3"/>
+<text x="20" y="327" font-size="9" text-anchor="start">条件に当たる場合の案：三層のうち該当する層を縮小または撤回する</text>
+<text x="20" y="343" font-size="9" text-anchor="start">三語で記述できた件数は，どの層の支持にも数えない。台帳は，公開文書に著者の側が記載した事項に限る。</text>
+</svg>

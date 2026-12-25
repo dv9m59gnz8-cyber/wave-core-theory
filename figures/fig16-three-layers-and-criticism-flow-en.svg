@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 446.5" width="505pt" height="446.5pt" font-family="Noto Serif, Noto Serif CJK JP, serif" role="img">
+<title>Figure 16. The three layers and the flow for processing criticism</title>
+<text x="20" y="11" font-size="9" font-weight="700">The three layers</text>
+<text x="256" y="11" font-size="9" font-weight="700">Proposed flow for processing criticism</text>
+<rect x="20" y="18" width="214" height="107.5" fill="#f2f2f2" stroke="#000" stroke-width="0.8"/>
+<text x="26" y="32.0" font-size="9" font-weight="700">(A) Vocabulary</text>
+<text x="26" y="44.5" font-size="9">Definitions of core, resonance, and</text>
+<text x="26" y="57.0" font-size="9">projection, and conventions for use</text>
+<text x="26" y="69.5" font-size="9">Scope: unrestricted (exceptions for harm)</text>
+<text x="26" y="82.0" font-size="9">Criteria: distinctions, agreement, and</text>
+<text x="26" y="94.5" font-size="9">comparison with existing terms</text>
+<text x="26" y="107.0" font-size="9">Ledger: 11 entries (done 1, partial 7,</text>
+<text x="26" y="119.5" font-size="9">not done 2, not applicable 1)</text>
+<rect x="20" y="167.5" width="214" height="107.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="26" y="181.5" font-size="9" font-weight="700">(B) Specific claims</text>
+<text x="26" y="194.0" font-size="9">E.g., re-asking becomes less frequent</text>
+<text x="26" y="206.5" font-size="9">(App-H1)</text>
+<text x="26" y="219.0" font-size="9">Scope: object and conditions always restricted</text>
+<text x="26" y="231.5" font-size="9">Criterion: whether an observation meeting</text>
+<text x="26" y="244.0" font-size="9">the falsification condition has occurred</text>
+<text x="26" y="256.5" font-size="9">Ledger: 7 entries (done 4, partial 1,</text>
+<text x="26" y="269.0" font-size="9">not done 2)</text>
+<rect x="20" y="305.0" width="214" height="82.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="26" y="319.0" font-size="9" font-weight="700">(C) Procedures and forms</text>
+<text x="26" y="331.5" font-size="9">E.g., forms to be filled in, prompts for AI</text>
+<text x="26" y="344.0" font-size="9">Scope: persons and situations of use restricted</text>
+<text x="26" y="356.5" font-size="9">Criteria: effects, burden, harm</text>
+<text x="26" y="369.0" font-size="9">Ledger: 6 entries (done 4, partial 1,</text>
+<text x="26" y="381.5" font-size="9">not done 1)</text>
+<polyline points="160,125.5 160,160.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="160,166.2 157.3,160.8 162.7,160.8"/>
+<text x="165" y="143.5" font-size="9">used to make</text>
+<text x="165" y="155.5" font-size="9">claims</text>
+<polyline points="116,167.5 116,132.2" fill="none" stroke="#000" stroke-width="0.9" stroke-dasharray="3 2"/>
+<polygon points="116,126.8 118.7,132.2 113.3,132.2"/>
+<text x="20" y="137.5" font-size="9">Movement after</text>
+<text x="20" y="149.5" font-size="9">criticism counts as</text>
+<text x="20" y="161.5" font-size="9">withdrawal (Rule 2)</text>
+<polyline points="160,275 160,298.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="160,303.7 157.3,298.3 162.7,298.3"/>
+<text x="165" y="288.0" font-size="9">vocabulary</text>
+<text x="165" y="300.0" font-size="9">used in work</text>
+<rect x="316" y="18" width="128" height="45.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="322" y="32.0" font-size="9" font-weight="700">Criticism</text>
+<text x="322" y="44.5" font-size="9">Recorded one by one</text>
+<text x="322" y="57.0" font-size="9">in the ledger</text>
+<polyline points="350,63 350,72 310,72 310,78.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="310,83.7 307.3,78.3 312.7,78.3"/>
+<polyline points="410,63 410,72 446,72 446,78.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="446,83.7 443.3,78.3 448.7,78.3"/>
+<rect x="256" y="85.0" width="112" height="107.5" fill="#fff" stroke="#000" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="262" y="99.0" font-size="9" font-weight="700">Description field</text>
+<text x="262" y="111.5" font-size="9">The text of the</text>
+<text x="262" y="124.0" font-size="9">criticism is written</text>
+<text x="262" y="136.5" font-size="9">in the three terms.</text>
+<text x="262" y="149.0" font-size="9">Counted neither as</text>
+<text x="262" y="161.5" font-size="9">response nor as</text>
+<text x="262" y="174.0" font-size="9">support (Rule 1)</text>
+<text x="262" y="186.5" font-size="9">→ Ends here</text>
+<rect x="378" y="85.0" width="126" height="107.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="384" y="99.0" font-size="9" font-weight="700">Response field</text>
+<text x="384" y="111.5" font-size="9">The content of the</text>
+<text x="384" y="124.0" font-size="9">criticism is examined.</text>
+<text x="384" y="136.5" font-size="9">Discussion of motive</text>
+<text x="384" y="149.0" font-size="9">or core does not take</text>
+<text x="384" y="161.5" font-size="9">its place (Rule 4).</text>
+<text x="384" y="174.0" font-size="9">If there is none, it is</text>
+<text x="384" y="186.5" font-size="9">counted as unanswered</text>
+<polyline points="446,192.5 446,203.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="446,209.2 443.3,203.8 448.7,203.8"/>
+<rect x="256" y="210.5" width="248" height="45.0" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="262" y="224.5" font-size="9" font-weight="700">Judgment and reason</text>
+<text x="262" y="237.0" font-size="9">Accept 20, accept in part 0, do not accept 1,</text>
+<text x="262" y="249.5" font-size="9">reserve judgment 3</text>
+<polyline points="446,255.5 446,266.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="446,272.2 443.3,266.8 448.7,266.8"/>
+<rect x="256" y="273.5" width="248" height="32.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="262" y="287.5" font-size="9" font-weight="700">Action (place changed)</text>
+<text x="262" y="300.0" font-size="9">Done 9, partial 9, not done 5, not applicable 1</text>
+<polyline points="446,306 446,317.3" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="446,322.7 443.3,317.3 448.7,317.3"/>
+<rect x="256" y="324.0" width="248" height="57.5" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="262" y="338.0" font-size="9" font-weight="700">Check of Conditions 1 to 6 (Rule 3, proposed)</text>
+<text x="262" y="350.5" font-size="9">Adjudicators: two or more, excluding the author</text>
+<text x="262" y="363.0" font-size="9">and the AI used for drafting (undecided)</text>
+<text x="262" y="375.5" font-size="9">Dates: undecided. Adjudicated so far: 0</text>
+<polyline points="380,381.5 380,401.5 8,401.5 8,71.75 13.3,71.75" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="18.7,71.75 13.3,74.45 13.3,69.05"/>
+<polyline points="8,221.25 13.3,221.25" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="18.7,221.25 13.3,223.95 13.3,218.55"/>
+<polyline points="8,346.25 13.3,346.25" fill="none" stroke="#000" stroke-width="0.9"/>
+<polygon points="18.7,346.25 13.3,348.95 13.3,343.55"/>
+<text x="20" y="414.5" font-size="9">Proposal if a condition is met: the layer concerned among the three is reduced in scope or withdrawn.</text>
+<text x="20" y="428.5" font-size="9">The number of matters that could be described in the three terms is not counted as support for any layer.</text>
+<text x="20" y="440.5" font-size="9">The ledger is limited to matters that the author’s side recorded in published documents.</text>
+</svg>
