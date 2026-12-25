@@ -1,9 +1,9 @@
-# A catalogue of situations in which the three terms do not help or may do harm: derivation from the presuppositions of the definitions and procedure, signs for recognising each situation, and alternatives (version 1.1, 25 December 2026)
+# A catalogue of situations in which the three terms do not help or may do harm: derivation from the presuppositions of the definitions and procedure, signs for recognising each situation, and alternatives (version 1.2, 25 December 2026)
 
 Type: conceptual analysis (a list of hypotheses). Not based on observation.  
 Author: Masatsune Mekaru (銘苅将永, ORCID iD 0009-0005-9732-0813), independent researcher. A conversational AI was used in preparing this document. Not peer reviewed.  
 Japanese: [limits-catalogue.ja.md](limits-catalogue.ja.md) (authoritative; this English text is an AI-produced translation. It has not been checked by a person who can read the translation; it has been checked only by conversational AI)  
-Revision: the changes from version 1 (23 December 2026) are given under "Record of revision" at the end.
+Revision: the changes from version 1 (23 December 2026) and version 1.1 (25 December 2026) are given under "Record of revision" at the end.
 
 ## Abstract
 
@@ -132,7 +132,7 @@ The example in C-02 is a conflict between two persons. Where a conflict between 
 | D-02 | Spontaneous use in situations distant from those in which the terms were taught | A single task one week later (M5) measures only a near point in time with a task of the same form | Measurement at several points with time, place, and form of task varied |
 | D-03 | Languages other than Japanese, and parties with different languages | The definitions are authoritative in Japanese. For translations into other languages, including English, it has not been confirmed that the translated terms cover the same range in those languages or that the same effects are obtained as in Japanese (Y4 in Table 8 of that paper) | Checking of the translated terms in each language and a comparison with language as a condition |
 | D-04 | Children, and people with difficulties in reading, writing, or abstract words | Participants in the design are adults, and the design presupposes writing on sheets | Design of procedures suited to the population, and ethical review of them |
-| D-05 | Agreement between descriptions when the describer is a conversational AI | No design yet exists for examining agreement when several people describe the same situation (OQ-01 of the ledger of questions). This document takes the same to hold when the describers are conversational AIs | Measurement of agreement between independent descriptions of the same situation |
+| D-05 | Agreement between descriptions when the describer is a conversational AI | A design for measuring agreement when several describers independently describe the same situation has been published, but the measurement has not been carried out (*How far do three-term descriptions of the same situation agree across describers?*, version 1; OQ-01 of the ledger of questions). Besides agreement between people, it covers agreement between conversational AIs, between people and conversational AIs, and between repetitions by the same conversational AI | Measurement of agreement between independent descriptions of the same situation, by that design or by one requiring less effort |
 
 ## 4. Checks before use
 
@@ -224,9 +224,11 @@ Star, S. L., & Griesemer, J. R. (1989). Institutional ecology, 'translations' an
 
 Voelkel, J. G., Chu, J., Stagnaro, M. N., Mernyk, J. S., Redekopp, C., Pink, S. L., Druckman, J. N., Rand, D. G., & Willer, R. (2023). Interventions reducing affective polarization do not necessarily improve anti-democratic attitudes. *Nature Human Behaviour, 7*(1), 55–64. https://doi.org/10.1038/s41562-022-01466-9
 
-The author's documents: Mekaru, M. (2026). *Definitions of the Three Central Terms*, version 1.1; *Three Terms as a Common Descriptive Scheme Across Fields: Comparison with Existing Frameworks, Distinctive Features and Limitations, and a Design for Testing*, version 1; *Ledger of Questions*, version 1; *Kit for Carrying Out the Cross-Field Comparison*, version 1; *Using the Three Terms in Six Situations at Work in Organizations*, version 1.1; *A Procedure for Opening Up Vague Words of Encouragement and Instruction, and the Conditions Under Which They Are Better Left Unopened*, version 1. All are at https://github.com/dv9m59gnz8-cyber/wave-core-theory and https://doi.org/10.5281/zenodo.25514334.
+The author's documents: Mekaru, M. (2026). *Definitions of the Three Central Terms*, version 1.1; *Three Terms as a Common Descriptive Scheme Across Fields: Comparison with Existing Frameworks, Distinctive Features and Limitations, and a Design for Testing*, version 1; *Ledger of Questions*, version 1; *Kit for Carrying Out the Cross-Field Comparison*, version 1; *How far do three-term descriptions of the same situation agree across describers?*, version 1; *Using the Three Terms in Six Situations at Work in Organizations*, version 1.1; *A Procedure for Opening Up Vague Words of Encouragement and Instruction, and the Conditions Under Which They Are Better Left Unopened*, version 1. All are at https://github.com/dv9m59gnz8-cyber/wave-core-theory and https://doi.org/10.5281/zenodo.25514334.
 
 ## Record of revision
+
+Version 1.2 (25 December 2026): the statement in Section 3.4, D-05, that no design yet exists was changed to match the design already published. The statement had been left out of date in version 1.1 as well, which followed the publication of the design on 24 December 2026. One of the author's documents was added. The other entries, the definitions of the three terms, and the eight questions are unchanged.
 
 Version 1.1 (25 December 2026): Section 3.3.1 (why the three terms are not used for conflicts between groups) was added. To match it, one sentence in the abstract, Section 6 (9), 12 references, two of the author's documents, a statement of how far the English version has been checked, and this record were added. The definitions of the three terms, the number of entries (28) and the text of each entry (including C-02), and the eight questions are unchanged from version 1.
 
