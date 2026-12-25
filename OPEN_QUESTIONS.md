@@ -174,6 +174,16 @@ The following question concerns C-07 and Section 3.3.2 of the catalogue brought 
 |---|---|---|---|
 | OQ-66 | Does the procedure of showing a conversational AI's guess to the person for confirmation confirm that the guess is correct, or does it move the person's own view towards the guess? With repetition, does this effect grow stronger or weaker? The catalogue sets side by side a report suggesting that people may be moved and reports suggesting that the power to move them may be small, and sets two rules: what the person says after the showing in agreement with the guess is not counted as evidence strengthening it (words of denial or correction are accepted, and the record is changed), and a guess about which the person said nothing is not treated as accepted. The effects of the two rules are untested. Confirming correctness needs an outside standard, but what that standard would be for a core is not settled, so it may not be possible to answer the first half of the question completely. No design is set out. A design that shows deliberately wrong guesses could harm participants and must not be carried out without ethical review. Related questions are that the confirmation procedure does not determine what should be confirmed (OQ-29), approvals becoming formal repetitions (OQ-32), and the pull back caused by showing the earlier record to the person (OQ-56). The question remains open | 2026-12-25 | A catalogue of situations in which the three terms do not help or may do harm, version 1.3, Section 3.3 (C-07) and Section 3.3.2 |
 
+### 2.16 The misreading of tense faces, and its persistence
+
+The following three questions are listed in the paper placed here on 2026-12-25 ([docs/wave-core-tense-face-v1.en.pdf](docs/wave-core-tense-face-v1.en.pdf)). That tense faces are read as angry is not presupposed; it is the hypothesis to be tested first. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted. People who inflict harm, and conflicts between groups, are outside the scope.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-67 | Are the faces of people who are tense more readily read as angry or in a bad mood than the faces of the same people when calm? If so, does this hold for concentrated faces in general? No measurement has been carried out, and the question remains open | 2026-12-25 | *Are tense faces read as angry?* |
+| OQ-68 | Does a misreading persist because the tension of the person avoided increases, or because the occasion for correction is lost? No measurement has been carried out, and the question remains open | 2026-12-25 | *Are tense faces read as angry?* |
+| OQ-69 | Do a question that names a state and a question that asks openly about the matter at hand differ in the errors of reading and in the burden on the other person? Does the overlooking of anger not increase? No measurement has been carried out, and the question remains open | 2026-12-25 | *Are tense faces read as angry?* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
