@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 330.5" width="505pt" height="330.5pt" font-family="Noto Serif CJK JP, serif" role="img">
+<title>図17 誤読が持続する二つの経路（仮説）</title>
+<text x="4" y="11" font-size="9" text-anchor="start" font-weight="700">経路A　行いの循環</text>
+<text x="276" y="11" font-size="9" text-anchor="start" font-weight="700">経路B　訂正の欠落</text>
+<text x="4" y="28" font-size="9" text-anchor="start">用件など，外からの原因</text>
+<polyline points="44,32 44,40.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="44,45.7 40.8,40.3 47.2,40.3"/>
+<rect x="4" y="46" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="10" y="60" font-size="9" text-anchor="start" font-weight="700">環1</text>
+<text x="10" y="72.5" font-size="9" text-anchor="start">緊張が顔に出る</text>
+<rect x="142" y="46" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="148" y="60" font-size="9" text-anchor="start" font-weight="700">環2</text>
+<text x="148" y="72.5" font-size="9" text-anchor="start">その顔が</text>
+<text x="148" y="85" font-size="9" text-anchor="start">怒りと読まれる</text>
+<rect x="142" y="160" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="148" y="174" font-size="9" text-anchor="start" font-weight="700">環3</text>
+<text x="148" y="186.5" font-size="9" text-anchor="start">読んだ者が</text>
+<text x="148" y="199" font-size="9" text-anchor="start">距離を取る</text>
+<rect x="4" y="160" width="98" height="58" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="10" y="174" font-size="9" text-anchor="start" font-weight="700">環4</text>
+<text x="10" y="186.5" font-size="9" text-anchor="start">本人の緊張が増す</text>
+<text x="10" y="199" font-size="9" text-anchor="start">（避けられたことに</text>
+<text x="10" y="211.5" font-size="9" text-anchor="start">気づいた場合だけ）</text>
+<polyline points="102,75 136.3,75" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="141.7,75 136.3,78.2 136.3,71.8"/>
+<polyline points="142,189 107.7,189" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="102.3,189 107.7,185.8 107.7,192.2"/>
+<polyline points="228,104 228,154.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="228,159.7 224.8,154.3 231.2,154.3"/>
+<polyline points="22,160 22,109.7" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="22,104.3 25.2,109.7 18.8,109.7"/>
+<polyline points="204,160 204,109.7" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 2.5"/>
+<polygon fill="#8a8a8a" points="204,104.3 207.2,109.7 200.8,109.7"/>
+<text x="199" y="123" font-size="9" text-anchor="end">補助の経路：</text>
+<text x="199" y="135" font-size="9" text-anchor="end">離れること自体が</text>
+<text x="199" y="147" font-size="9" text-anchor="end">怒りの読みを強めうる</text>
+<rect x="276" y="24" width="150" height="32.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="282" y="38" font-size="9" text-anchor="start" font-weight="700">環2</text>
+<text x="282" y="50.5" font-size="9" text-anchor="start">その顔が怒りと読まれる</text>
+<polyline points="316,56.5 316,66.8" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="316,72.2 312.8,66.8 319.2,66.8"/>
+<rect x="276" y="72.5" width="150" height="32.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="282" y="86.5" font-size="9" text-anchor="start" font-weight="700">環3</text>
+<text x="282" y="99" font-size="9" text-anchor="start">読んだ者が距離を取る</text>
+<polyline points="316,105 316,115.3" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="316,120.7 312.8,115.3 319.2,115.3"/>
+<rect x="276" y="121" width="184" height="32.5" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="282" y="135" font-size="9" text-anchor="start" font-weight="700">接触が無い</text>
+<text x="282" y="147.5" font-size="9" text-anchor="start">本人の気づきや，緊張の変化は要しない</text>
+<polyline points="316,153.5 316,163.8" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="316,169.2 312.8,163.8 319.2,163.8"/>
+<rect x="276" y="169.5" width="150" height="20" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="282" y="183.5" font-size="9" text-anchor="start" font-weight="700">読みがそのまま残る</text>
+<rect x="438" y="24" width="65" height="45" fill="#fff" stroke="#000" stroke-width="0.8"/>
+<text x="444" y="38" font-size="9" text-anchor="start" font-weight="700">情報</text>
+<text x="444" y="50.5" font-size="9" text-anchor="start">相手の</text>
+<text x="444" y="63" font-size="9" text-anchor="start">用件など</text>
+<polyline points="474,69 474,179.5 446,179.5" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M436,175.5 L444,183.5 M436,183.5 L444,175.5" stroke="#000" stroke-width="1.3"/>
+<text x="504" y="194.5" font-size="9" text-anchor="end">届かない</text>
+<rect x="110" y="262" width="284" height="32.5" fill="#f2f2f2" stroke="#000" stroke-width="0.8"/>
+<text x="116" y="276" font-size="9" text-anchor="start" font-weight="700">一つ尋ねること</text>
+<text x="116" y="288.5" font-size="9" text-anchor="start">どの型で尋ねるかにより，働きは異なりうる</text>
+<polyline points="128,262 128,246 40,246 40,223.7" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="40,218.3 43.2,223.7 36.8,223.7"/>
+<text x="134" y="232" font-size="9" text-anchor="start">緊張を弱める向きと，</text>
+<text x="134" y="244" font-size="9" text-anchor="start">強める向きがありうる</text>
+<polyline points="300,262 300,252 266,252 266,137.25 270.3,137.25" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<polygon fill="#8a8a8a" points="275.7,137.25 270.3,140.45 270.3,134.05"/>
+<text x="308" y="244" font-size="9" text-anchor="start">接触を作り，情報を</text>
+<text x="308" y="256" font-size="9" text-anchor="start">得る機会となりうる</text>
+<text x="4" y="310.5" font-size="9" text-anchor="start">灰色の矢印：本書の段階で検証されていない過程。破線：補助の経路。</text>
+<text x="4" y="322.5" font-size="9" text-anchor="start">緊張した顔が怒りと読まれるかを直接に調べた研究は，見つかっていない。</text>
+</svg>
