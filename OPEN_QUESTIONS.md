@@ -7,6 +7,8 @@ As of: 22 December 2026 (version 1)
 
 This document is an attempt to apply the ideas of the question ledger and the time-stamped record, which the NBIES document and the preregistration treat as elements of design, to the running of this project itself. It is not claimed that this application improves the handling of questions, and its effectiveness has not been tested.
 
+In this document an "open question" is an unresolved question, and a "closed question" is one that has been answered or decided. The terms are not used in the survey-methodology sense of free-response and fixed-choice questions. "Ledger of Questions" is the title of this document (a list of questions); it is distinct from the record of the same name that the NBIES document lists as an element of design (noted 27 December 2026).
+
 ## 1. How this document is kept
 
 - This document gathers, in one list, the questions recorded in the documents of this repository under headings such as open points, limitations, and what has not yet been confirmed. For each question, the document and section in which it is recorded (the source) are given. Questions not found in any source document and raised for the first time here are marked "raised in this document".
