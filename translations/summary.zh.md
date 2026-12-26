@@ -1,5 +1,7 @@
 # 波核理论（Wave-Core Theory）：简短介绍
 
+> Record of 23 December 2026 (release v1.5). This page is no longer updated, and documents added later are not listed here. Current documents (English and Japanese): https://dv9m59gnz8-cyber.github.io/wave-core-theory/
+
 > 本页由人工智能（Claude）从日语和英语翻译而成，尚未经任何懂中文的人核对。作者不懂中文。如有出入，以日语原文为准。欢迎指出译文错误。
 
 ## 是什么

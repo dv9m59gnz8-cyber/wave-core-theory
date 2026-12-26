@@ -1,5 +1,7 @@
 # वेव-कोर सिद्धांत (波核理論): संक्षिप्त परिचय
 
+> Record of 23 December 2026 (release v1.5). This page is no longer updated, and documents added later are not listed here. Current documents (English and Japanese): https://dv9m59gnz8-cyber.github.io/wave-core-theory/
+
 > यह पृष्ठ एक एआई (Claude) द्वारा जापानी और अंग्रेज़ी से अनूदित किया गया है और अभी तक हिन्दी जानने वाले किसी व्यक्ति ने इसकी जाँच नहीं की है। लेखक हिन्दी नहीं पढ़ते। किसी अंतर की स्थिति में जापानी मूल पाठ ही मान्य है। अनुवाद की त्रुटियाँ बताने का स्वागत है।
 
 ## यह क्या है

@@ -1,8 +1,6 @@
-# Short introductions in other languages / 他の言語による短い紹介
+# Short introductions in other languages (record of 23 December 2026)
 
-These pages are AI translations (Claude) of a short introduction. None of them has been checked by a person who reads the language, and the author reads only Japanese. The Japanese texts are authoritative, and the fixed Japanese definitions are given in every page. Corrections are welcome through Issues.
-
-以下は短い紹介の AI（Claude）による訳である。いずれもその言語を読む人による確認を経ておらず，著者は日本語のみを読む。日本語の文書が正文であり，各頁に三語の定義の日本語原文を併記した。訳の誤りの指摘は Issues で受け付ける。
+These eight pages are short introductions translated by an AI system (Claude) on 23 December 2026, at release v1.5. They are kept as a record and are no longer updated. Documents added after that date are not listed in them, and no person who reads these languages has checked them. The current documents are in English and Japanese: start from the [README](../README.md) or the [list of documents](https://dv9m59gnz8-cyber.github.io/wave-core-theory/).
 
 | Language | Page |
 |---|---|

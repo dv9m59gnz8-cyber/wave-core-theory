@@ -1,5 +1,7 @@
 # 파핵 이론(波核理論, Wave-Core Theory): 짧은 소개
 
+> Record of 23 December 2026 (release v1.5). This page is no longer updated, and documents added later are not listed here. Current documents (English and Japanese): https://dv9m59gnz8-cyber.github.io/wave-core-theory/
+
 > 이 페이지는 AI(Claude)가 일본어와 영어에서 번역했으며, 아직 한국어를 아는 사람이 확인하지 않았습니다. 저자는 한국어를 읽지 못합니다. 차이가 있을 경우 일본어 원문이 우선합니다. 번역 오류를 알려 주시면 감사하겠습니다.
 
 ## 무엇인가

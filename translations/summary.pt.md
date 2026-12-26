@@ -1,5 +1,7 @@
 # Teoria Wave-Core (波核理論): uma breve introdução
 
+> Record of 23 December 2026 (release v1.5). This page is no longer updated, and documents added later are not listed here. Current documents (English and Japanese): https://dv9m59gnz8-cyber.github.io/wave-core-theory/
+
 > Esta página foi traduzida do japonês e do inglês por uma IA (Claude) e ainda não foi revisada por nenhuma pessoa que fale português. O autor não lê português. Em caso de divergência, prevalece o texto em japonês. Avisos sobre erros de tradução são bem-vindos.
 
 ## O que é

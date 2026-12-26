@@ -1,5 +1,7 @@
 # نظرية الموجة والنواة (波核理論): مقدمة موجزة
 
+> Record of 23 December 2026 (release v1.5). This page is no longer updated, and documents added later are not listed here. Current documents (English and Japanese): https://dv9m59gnz8-cyber.github.io/wave-core-theory/
+
 > تُرجمت هذه الصفحة من اليابانية والإنجليزية بواسطة ذكاء اصطناعي (Claude)، ولم يراجعها بعدُ أي شخص يتقن العربية. المؤلف لا يقرأ العربية. عند وجود أي اختلاف، يُعتمد النص الياباني الأصلي. نرحب بالإشارة إلى أخطاء الترجمة.
 
 ## ما هي
