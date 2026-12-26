@@ -16,11 +16,11 @@ Mekaru Masatsune (銘苅 将永), independent researcher (not affiliated with a 
 
 **Status of verification.** All designs and hypotheses are unimplemented and untested. No experiment on the effects of the framework has been carried out. Only a descriptive tabulation of the author's dialogue records and small trials of a prompt can be reported. A plan for testing the hypotheses above was fixed before execution, published as a preregistration, and submitted to OSF (https://osf.io/rzmg9, public, DOI 10.17605/OSF.IO/RZMG9). It is published for third parties to conduct; the author has no plan to conduct it.
 
-**Map of the documents.**
+**Documents by purpose.**
 
 | Purpose | Documents |
 |---|---|
-| The whole picture | [Introduction for General Readers](docs/wave-core-introduction-v1.en.pdf); [Overview](docs/wave-core-overview-v1.en.pdf) |
+| The framework as a whole | [Introduction for General Readers](docs/wave-core-introduction-v1.en.pdf); [Overview](docs/wave-core-overview-v1.en.pdf) |
 | Meaning of the terms | [Definitions](docs/three-central-terms-definitions-v1.en.pdf), [glossary](docs/glossary.md) |
 | Design hypotheses | [Applications and Possibilities](docs/wave-core-applications-v1.en.pdf); [NBIES](docs/wave-core-nbies-v1.en.pdf); [Companies and organizations](docs/wave-core-organizations-v1.en.pdf) |
 | Testing and proposing | [Preregistration](preregistration-nbies/README.md); [Guide to proposing applications](PROPOSING_APPLICATIONS.md); [Open questions](OPEN_QUESTIONS.md) |
