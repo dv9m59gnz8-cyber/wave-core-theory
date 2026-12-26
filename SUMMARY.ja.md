@@ -16,14 +16,14 @@
 
 **検証の状況。** 設計と仮説は，いずれも未実装かつ未検証である。枠組みの効果を調べた実験は行っていない。報告できるのは，著者の対話記録の記述的な集計と，プロンプトの小規模な試行に限られる。上の仮説の検証計画は，実施前に固定して事前登録として公開し，OSF に提出した（https://osf.io/rzmg9 ，公開済み，DOI 10.17605/OSF.IO/RZMG9）。著者に実施の予定はなく，第三者による実施と追試のために公開する。
 
-**文書の地図。**
+**目的別の文書一覧。**
 
 | 目的 | 文書 |
 |---|---|
 | 全体を知る | [一般向けの解説](docs/wave-core-introduction-v1.ja.pdf)，[概要](docs/wave-core-overview-v1.ja.pdf) |
 | 語の意味を知る | [定義](docs/three-central-terms-definitions-v1.ja.pdf)，[用語集](docs/glossary.ja.md) |
 | 設計仮説を知る | [応用と可能性](docs/wave-core-applications-v1.ja.pdf)，[NBIES](docs/wave-core-nbies-v1.ja.pdf)，[企業・組織](docs/wave-core-organizations-v1.ja.pdf) |
-| 検証する，提案する | [事前登録](preregistration-nbies/README.ja.md)，[応用の提案の手引き](PROPOSING_APPLICATIONS.ja.md)，[問いの帳](OPEN_QUESTIONS.ja.md) |
+| 検証する，提案する | [事前登録](preregistration-nbies/README.ja.md)，[応用の提案の手引き](PROPOSING_APPLICATIONS.ja.md)，[問いの一覧（原文での呼称：問いの帳）](OPEN_QUESTIONS.ja.md) |
 | 使ってみる | [プロンプト](wave-core-prompt.ja.md)，[使用の手引き](HOW_TO_USE.ja.md) |
 
 `designs/` などの設計段階の記録は，現行の主張ではない。読む順序は [README](README.ja.md) に示す。
