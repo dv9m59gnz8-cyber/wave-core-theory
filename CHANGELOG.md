@@ -387,7 +387,9 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.18 is t
 
 Where other documents, among them Appendix A of version 1 of the paper on unrestricted scope, name version 1.1 of the organization guide or earlier versions of the catalogue, they are left as they are until those documents are themselves revised. The references of version 1.2 of the organization guide give version 1.2 of the catalogue; the two rules of C-07 come from the later version 1.3.
 
-### 3.26 Changes after v1.18 (not yet included in an archived version)
+### 3.26 Addition of the paper "Are tense faces read as angry?", version 1 (included in v1.19)
+
+The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.19 is the one after v1.18 and is not v1.1.
 
 | Document | Date | Change |
 |---|---|---|
@@ -396,6 +398,7 @@ Where other documents, among them Appendix A of version 1 of the paper on unrest
 | Ledger of questions | 25 December 2026 | Added Section 2.16 with OQ-67 to OQ-69. No measurement has been carried out, and the questions are open |
 | Website home page, README.md, README.ja.md, llms.txt, llms-full.txt | 25 December 2026 | Added links to the paper above |
 | Entry pages for first-time readers (start.html, start.ja.html), media/ | 25 December 2026 | Added two short animations (made-up stories; pictures, voices, and scripts made with AI) |
+| .zenodo.json, CITATION.cff | 27 December 2026 | Added the paper above to the description and abstract, and set the version in CITATION.cff to 1.19 |
 
 ## 4. Revision of this document
 
