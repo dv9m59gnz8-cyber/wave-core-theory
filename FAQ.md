@@ -49,3 +49,11 @@ Through the Issues of this repository, including results that do not agree with 
 ## 12. Who is the author?
 
 Mekaru Masatsune (銘苅将永), an independent researcher not affiliated with a university or research institution. The author is the originator of the framework and is preparing a book about it. No funding has been received.
+
+## 13. What is the official name?
+
+Wave-Core Theory in English and 波核理論 (*hakaku riron*) in Japanese. Automatic translation of the English pages into Japanese may show a different name, such as 波動コア理論. It refers to the same framework.
+
+## 14. Why does a file named "v1" contain version 1.1?
+
+The "v1" in a file name shows the first number of the version. The file name is kept when a document is revised within version 1, so that existing links continue to work. When citing, use the version and date printed on the first page of the document.

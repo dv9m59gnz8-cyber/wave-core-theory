@@ -36,11 +36,11 @@ This repository contains (1) the documents that define the framework, (2) a prom
 
 The three terms are defined as follows (from *Definitions of the Three Central Terms*, version 1.1; the definitions are unchanged since version 1). The Japanese sentences are the fixed definitions; the English renderings are translations.
 
-| Term | Definition |
+| Term | Definition (first sentence or sentences) and explanation in ordinary words |
 |---|---|
-| Core (核) | The core is the present central axis of a person or a thing. |
-| Resonance (共鳴) | Resonance is the mutual action of cores on one another, through which a change arises in each. |
-| Projection (投影) | Projection is what comes out. It includes words, actions, and how a thing appears. |
+| Core (核) | The core is the present central axis of a person or a thing. In ordinary words: for a person, what that person now values, what they aim at, the standards they are trying to keep, and their priorities. The theory does not claim that a core exists as an object inside the person. It can change. |
+| Resonance (共鳴) | Resonance is the mutual action of cores on one another, through which a change arises in each. In ordinary words: what one party values or aims at affects what the other values or aims at, and something changes in both. The term does not mean sympathy or agreement; a change that arises through conflict is included. It is not claimed that the term corresponds to physical vibration. |
+| Projection (投影) | Projection is what comes out. It includes words, actions, and how a thing appears. In ordinary words: whatever another person can see or hear. The term does not have the meaning that “projection” has in psychoanalysis. |
 
 A core cannot be observed directly. Only projections pass between parties, and a core can only be inferred from projections. The framework rests on the view that some discrepancies (齟齬) arise from mistaking a projection for the core itself. Its purpose is to increase the opportunities to recognize that confusion.
 
