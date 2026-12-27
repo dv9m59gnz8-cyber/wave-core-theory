@@ -2,7 +2,7 @@
 
 波核理論は，任意の場面を「核」「共鳴」「投影」の三語によって記述するための概念枠組みである。本枠組みは記述法の提案であり，科学理論としての検証は経ていない。
 
-- 初めての読者：日常の場面から始める[案内の頁](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.ja.html)，[一頁の要約](SUMMARY.ja.md)
+- 初めての読者：[波核理論の紹介](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.ja.html)，[一頁の要約](SUMMARY.ja.md)
 - 対話型AIで用いる：[プロンプト](wave-core-prompt.ja.md)，[使用の手引き](HOW_TO_USE.ja.md)
 - [文書の一覧](#3-収録内容)，[ウェブの版](https://dv9m59gnz8-cyber.github.io/wave-core-theory/index.ja.html)，English: [README.md](README.md)
 

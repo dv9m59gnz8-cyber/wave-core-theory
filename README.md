@@ -2,7 +2,7 @@
 
 Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory.
 
-- New here? Start from everyday scenes on the [introductory page](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html), or read the [one-page summary](SUMMARY.md)
+- New here? Read the [introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html), or read the [one-page summary](SUMMARY.md)
 - To use it in a conversational AI: the [prompt](wave-core-prompt.md) and the [guide to use](HOW_TO_USE.md)
 - Whether general readers can understand the framework, what might follow, and a test a reader can take: [Can general readers understand Wave-Core Theory, and what might follow from understanding it?](docs/wave-core-comprehension-v1.en.pdf)
 - Overview of the proposed applications, each with its falsification conditions and present status: [Proposed applications of Wave-Core Theory and their limits](docs/wave-core-proposed-applications-and-limits-v1.en.md)
