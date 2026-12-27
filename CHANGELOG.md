@@ -401,6 +401,15 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.19 is t
 | Entry pages for first-time readers (start.html, start.ja.html), media/ | 25 December 2026 | Added two short animations (made-up stories; pictures, voices, and scripts made with AI) |
 | .zenodo.json, CITATION.cff | 27 December 2026 | Added the paper above to the description and abstract, and set the version in CITATION.cff to 1.19 |
 
+### 3.27 Changes after v1.19 (not yet included in an archived version)
+
+| Document | Date | Change |
+|---|---|---|
+| Can general readers understand Wave-Core Theory, and what might follow from understanding it? Untested hypotheses about comprehension, benefits, and change, with a comprehension test and a programme for testing, version 1 (docs/wave-core-comprehension-v1.en.pdf, .en.md, -fulltext.en.html, -sources.en.md, papers/wave-core-comprehension-v1.en.html; new, English only), Figures 18 to 20 (new) | 27 December 2026 | A consolidated account of published documents with four levels of understanding, a comprehension test, and a proposed order of tests. No data. Not peer reviewed |
+| Proposed applications of Wave-Core Theory and their limits, version 1 (docs/wave-core-proposed-applications-and-limits-v1.en.md; new, English only) | 27 December 2026 | A summary of published documents. No new claim or data |
+| README, SUMMARY, home pages, introductory pages, READING_GUIDE, OPEN_QUESTIONS (Japanese and English) | 27 December 2026 | Replaced non-literal wording with literal wording; restructured the English introductory page; added OQ-70 to OQ-80 |
+| media/ | 27 December 2026 | Added animations without spoken words for the introductory pages |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.

@@ -186,6 +186,24 @@ The following three questions are listed in the paper placed here on 2026-12-25 
 | OQ-68 | Does a misreading persist because the tension of the person avoided increases, or because the occasion for correction is lost? No measurement has been carried out, and the question remains open | 2026-12-25 | *Are tense faces read as angry?* |
 | OQ-69 | Do a question that names a state and a question that asks openly about the matter at hand differ in the errors of reading and in the burden on the other person? Does the overlooking of anger not increase? No measurement has been carried out, and the question remains open | 2026-12-25 | *Are tense faces read as angry?* |
 
+### 2.17 Comprehension of the three terms, and what may follow from it
+
+The following eleven questions are posed in the paper placed here on 2026-12-27 ([docs/wave-core-comprehension-v1.en.pdf](docs/wave-core-comprehension-v1.en.pdf)). None of them has been measured. The material is for adults, and people who inflict harm and conflicts between groups are outside the scope.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-70 | After reading the one-page handout, does a general adult reader reach each of the four levels of understanding? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-71 | Does comprehension differ between the three terms and three neutral terms (state, interaction, output)? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-72 | Does the reader's own rating of understanding agree with the scored level? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-73 | Do the counts expected at each stage rise in the proposed order, and do they rise more with the three terms than with ordinary words or neutral terms? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-74 | Do prior training, first language, the relation between two people, and unequal power change the result? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-75 | What changes, if anything, when only one of two people uses the three terms? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-76 | What changes, if anything, when both people use the three terms? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-77 | Does practice with the fictitious scenes raise the level reached on the comprehension test, compared with reading the handout alone? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-78 | After practice, do readers withhold the three terms in the scenes for which the reference response is non-use? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-79 | Does a benefit specific to the three terms appear only where independent describers agree? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+| OQ-80 | Can scorers outside the author side apply the rubrics with the agreement fixed in advance? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
