@@ -1,0 +1,10 @@
+texts repeated 173 ratings 1548
+same-reader pairs 160 texts 66 readers 34 words median 2.0
+pairs with other-reader pairs 160 66
+same valence within reader 0.906 between readers 0.848
+identical labels 0.78125 0.5721637420972195 any shared 0.8375 0.6310074712514776
+mean squared difference 0.09375 0.18693434884356033 ratio 0.5015129674132629
+95% [[0.0130277  0.24403398]
+ [0.12117734 0.78924266]]
+pairs from thanks 59
+without thanks 101 0.8514851485148515 0.7654864306949635 0.5188606572734775

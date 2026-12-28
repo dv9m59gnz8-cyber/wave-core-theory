@@ -1,0 +1,41 @@
+         val    neg    pos    neu   words  count
+end                                             
+!      0.414  0.160  0.574  0.227  10.010   5317
+.      0.110  0.286  0.396  0.276  14.565  26596
+...    0.036  0.268  0.305  0.337  12.483   1390
+?     -0.002  0.140  0.138  0.284  11.893   3285
+none   0.155  0.254  0.409  0.288  11.703  18217
+other  0.257  0.232  0.489  0.242  12.151   3204
+all val n 44808 period-none -0.033 (0.006)  within subreddit -0.031 (0.006)
+all neg n 44808 period-none 0.022 (0.003)  within subreddit 0.022 (0.003)
+all pos n 44808 period-none -0.011 (0.004)  within subreddit -0.009 (0.004)
+all neu n 44808 period-none -0.004 (0.003)  within subreddit -0.005 (0.003)
+all split n 44808 period-none 0.008 (0.005)  within subreddit 0.009 (0.005)
+<=6 words val n 8469 period-none -0.001 (0.015)  within subreddit -0.006 (0.016)
+<=6 words neg n 8469 period-none 0.016 (0.008)  within subreddit 0.018 (0.008)
+<=6 words pos n 8469 period-none 0.015 (0.009)  within subreddit 0.012 (0.010)
+<=6 words neu n 8469 period-none -0.019 (0.008)  within subreddit -0.018 (0.008)
+<=6 words split n 8469 period-none 0.015 (0.010)  within subreddit 0.015 (0.010)
+/home/claude/osf/rdr1/t4.py:17: RuntimeWarning: invalid value encountered in sqrt
+  b=np.linalg.lstsq(X,y,rcond=None)[0]; e=y-X@b; A=np.linalg.inv(X.T@X); V=A@(X.T*(e**2))@X@A; return b,np.sqrt(np.diag(V))
+>=15 words val n 19332 period-none -0.042 (0.009)  within subreddit -0.038 (0.010)
+>=15 words neg n 19332 period-none 0.022 (0.005)  within subreddit 0.021 (0.005)
+/home/claude/osf/rdr1/t4.py:17: RuntimeWarning: invalid value encountered in sqrt
+  b=np.linalg.lstsq(X,y,rcond=None)[0]; e=y-X@b; A=np.linalg.inv(X.T@X); V=A@(X.T*(e**2))@X@A; return b,np.sqrt(np.diag(V))
+>=15 words pos n 19332 period-none -0.020 (0.006)  within subreddit -0.016 (0.006)
+/home/claude/osf/rdr1/t4.py:17: RuntimeWarning: invalid value encountered in sqrt
+  b=np.linalg.lstsq(X,y,rcond=None)[0]; e=y-X@b; A=np.linalg.inv(X.T@X); V=A@(X.T*(e**2))@X@A; return b,np.sqrt(np.diag(V))
+>=15 words neu n 19332 period-none 0.001 (0.005)  within subreddit -0.001 (0.005)
+/home/claude/osf/rdr1/t4.py:17: RuntimeWarning: invalid value encountered in sqrt
+  b=np.linalg.lstsq(X,y,rcond=None)[0]; e=y-X@b; A=np.linalg.inv(X.T@X); V=A@(X.T*(e**2))@X@A; return b,np.sqrt(np.diag(V))
+>=15 words split n 19332 period-none 0.003 (0.008)  within subreddit 0.005 (0.008)
+          split       
+           mean   size
+words                 
+(0, 4]    0.257   6810
+(4, 8]    0.305  11023
+(8, 12]   0.333  11291
+(12, 16]  0.356  10728
+(16, 20]  0.366   8785
+(20, 40]  0.363   9372
+69 {'val': 0.94, 'neutral': 0.99, 'admiration': 0.94, 'amusement': 0.87, 'anger': 0.89, 'annoyance': 0.97, 'approval': 0.98, 'caring': 0.95, 'confusion': 0.96, 'curiosity': 0.98, 'desire': 0.93, 'disappointment': 0.97, 'disapproval': 0.97, 'disgust': 0.96, 'embarrassment': 0.99, 'excitement': 0.91, 'fear': 0.93, 'gratitude': 0.85, 'grief': 0.9, 'joy': 0.92, 'love': 0.94, 'nervousness': 0.96, 'optimism': 0.96, 'pride': 0.94, 'realization': 0.97, 'relief': 0.76, 'remorse': 0.88, 'sadness': 0.9, 'surprise': 0.89}

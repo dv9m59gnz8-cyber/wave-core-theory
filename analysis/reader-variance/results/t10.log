@@ -1,0 +1,14 @@
+           val  admiration  amusement  anger  annoyance  approval  caring  confusion  curiosity  desire  disappointment  disapproval  disgust  embarrassment  excitement  fear  gratitude  grief   joy  love  nervousness  optimism  pride  realization  relief  remorse  sadness  surprise  neutral
+pearson   0.94        0.94       0.87   0.89       0.97      0.98    0.95       0.96       0.98    0.93            0.97         0.97     0.96           0.99        0.91  0.93       0.85   0.90  0.92  0.94         0.96      0.96   0.94         0.97    0.76     0.88     0.90      0.89     0.99
+spearman  0.93        0.88       0.88   0.83       0.96      0.97    0.91       0.93       0.97    0.92            0.90         0.98     0.91           0.77        0.84  0.86       0.85   0.74  0.94  0.91         0.81      0.93   0.82         0.96    0.78     0.81     0.89      0.84     0.99
+median {'pearson': 0.938, 'spearman': 0.898} min {'pearson': 0.761, 'spearman': 0.744}
+first three, REML val [0.515 0.012 0.473]
+   pairs, no normal model: message 0.521  reader (all pairs) 0.009  reader (equal weight per reader) 0.022
+first three, REML neg [0.415 0.034 0.551]
+   pairs, no normal model: message 0.423  reader (all pairs) 0.020  reader (equal weight per reader) 0.044
+first three, REML neutral [0.236 0.108 0.656]
+   pairs, no normal model: message 0.247  reader (all pairs) 0.088  reader (equal weight per reader) 0.101
+first three, REML annoyance [0.137 0.036 0.827]
+   pairs, no normal model: message 0.140  reader (all pairs) 0.023  reader (equal weight per reader) 0.041
+first three, REML gratitude [0.724 0.007 0.269]
+   pairs, no normal model: message 0.735  reader (all pairs) 0.004  reader (equal weight per reader) 0.018

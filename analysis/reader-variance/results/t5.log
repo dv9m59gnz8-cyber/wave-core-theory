@@ -1,0 +1,10 @@
+sim share five 0.38545742901963487
+first three, REML [0.273 0.024 0.702] [0.005 0.004 0.004]
+all five for all, REML (target) [0.273 0.025 0.702] [0.005 0.004 0.004]
+adaptive, REML [0.275 0.024 0.701] [0.004 0.004 0.004]
+adaptive, pairwise moments [0.255 0.028 0.717] [0.004 0.014 0.013]
+base {'val': array([0.499, 0.011, 0.49 ]), 'neg': array([0.402, 0.031, 0.567]), 'neutral': array([0.244, 0.099, 0.656]), 'anger': array([0.258, 0.01 , 0.732])}
+readers with >=1000 197264 {'val': array([0.502, 0.012, 0.486]), 'neg': array([0.407, 0.026, 0.567]), 'neutral': array([0.247, 0.092, 0.661]), 'anger': array([0.26 , 0.011, 0.729])}
+widest markers {9: 1.67, 79: 1.87, 31: 3.12}
+without very wide markers 205508 {'val': array([0.499, 0.011, 0.49 ]), 'neg': array([0.404, 0.027, 0.569]), 'neutral': array([0.245, 0.097, 0.658]), 'anger': array([0.26, 0.01, 0.73])}
+single-label ratings only 171820 {'val': array([0.466, 0.011, 0.523]), 'neg': array([0.366, 0.031, 0.604]), 'neutral': array([0.225, 0.098, 0.677]), 'anger': array([0.235, 0.011, 0.754])}

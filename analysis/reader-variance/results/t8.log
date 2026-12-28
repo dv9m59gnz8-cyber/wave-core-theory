@@ -1,0 +1,15 @@
+gratitude majority messages 3196 with cue 0.896 | messages with cue 3145 mean share marking the label 0.871 without 0.014
+amusement majority messages 2463 with cue 0.783 | messages with cue 3080 mean share marking the label 0.556 without 0.017
+remorse majority messages 508 with cue 0.931 | messages with cue 1126 mean share marking the label 0.425 without 0.004
+annoyance majority messages 1861 with cue 0.297 | messages with cue 3255 mean share marking the label 0.224 without 0.052
+anger majority messages 1454 with cue 0.468 | messages with cue 2930 mean share marking the label 0.264 without 0.026
+approval majority messages 2560 with cue 0.298 | messages with cue 4694 mean share marking the label 0.202 without 0.074
+interaction 0.1 readers 40 messages 60 ratings 4800 [0.497 0.01  0.1   0.392] [0.049 0.004 0.014 0.04 ]
+interaction 0.1 readers 60 messages 100 ratings 12000 [0.499 0.01  0.1   0.391] [0.037 0.002 0.01  0.03 ]
+interaction 0.1 readers 100 messages 100 ratings 20000 [0.5  0.01 0.1  0.39] [0.036 0.002 0.009 0.029]
+interaction 0.25 readers 40 messages 60 ratings 4800 [0.497 0.01  0.252 0.242] [0.049 0.004 0.025 0.024]
+interaction 0.25 readers 60 messages 100 ratings 12000 [0.5  0.01 0.25 0.24] [0.036 0.003 0.019 0.018]
+interaction 0.25 readers 100 messages 100 ratings 20000 [0.496 0.01  0.252 0.242] [0.04  0.002 0.02  0.02 ]
+interaction 0.4 readers 40 messages 60 ratings 4800 [0.491 0.01  0.407 0.091] [0.048 0.004 0.039 0.009]
+interaction 0.4 readers 60 messages 100 ratings 12000 [0.499 0.01  0.401 0.09 ] [0.036 0.003 0.029 0.007]
+interaction 0.4 readers 100 messages 100 ratings 20000 [0.497 0.01  0.402 0.091] [0.036 0.002 0.029 0.007]
