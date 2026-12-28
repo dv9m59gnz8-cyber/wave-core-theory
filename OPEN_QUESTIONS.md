@@ -204,6 +204,16 @@ The following eleven questions are posed in the paper placed here on 2026-12-27 
 | OQ-79 | Does a benefit specific to the three terms appear only where independent describers agree? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
 | OQ-80 | Can scorers outside the author side apply the rubrics with the agreement fixed in advance? | 2026-12-27 | *Can general readers understand Wave-Core Theory, and what might follow from understanding it?* |
 
+### 2.18 Shares of message and reader in perceived emotion
+
+The following three questions are posed in Sections 4.2 and 4.6 of [Consistent but small](docs/reader-variance-perceived-emotion-v1.en.pdf). They have not been measured.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-81 | How much of the variation that belongs neither to the message nor to the general tendency of the reader is a stable response of the reader to the message, and how much is momentary? | 2026-12-29 | *Consistent but small* |
+| OQ-82 | Does an explicit criterion with examples lower the reader share for a judgement such as dehumanization and leave that for sentiment nearly unchanged? | 2026-12-29 | *Consistent but small* |
+| OQ-83 | Does the reader share for valence stay below .10 when messages come from people the reader knows? | 2026-12-29 | *Consistent but small* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.

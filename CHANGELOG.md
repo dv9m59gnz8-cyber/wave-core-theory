@@ -409,6 +409,8 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.19 is t
 | Proposed applications of Wave-Core Theory and their limits, version 1 (docs/wave-core-proposed-applications-and-limits-v1.en.md; new, English only) | 27 December 2026 | A summary of published documents. No new claim or data |
 | README, SUMMARY, home pages, introductory pages, READING_GUIDE, OPEN_QUESTIONS (Japanese and English) | 27 December 2026 | Replaced non-literal wording with literal wording; restructured the English introductory page; added OQ-70 to OQ-80 |
 | media/ | 27 December 2026 | Added animations without spoken words for the introductory pages |
+| Consistent but small: how much of the emotion read in a short message belongs to the message, to the reader, and to the combination of the two, version 1 (docs/reader-variance-perceived-emotion-v1.en.pdf, .en.md, -fulltext.en.html, papers/reader-variance-perceived-emotion-v1.en.html; new, English only), four figures (figures/rv-fig1 to rv-fig4), programs and results (analysis/reader-variance; new) | 29 December 2026 | A secondary analysis of public data. No new data were collected |
+| OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-81 to OQ-83 |
 
 ## 4. Revision of this document
 
