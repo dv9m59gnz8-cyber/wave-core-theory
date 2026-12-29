@@ -224,6 +224,16 @@ The following three questions are posed in Sections 5 and 6 of [Does a longer ex
 | OQ-85 | Do readers notice that a longer message divides them? | 2026-12-29 | *Does a longer explanation divide its readers?* |
 | OQ-86 | Does one question about the centre bring writer and reader closer than a further explanation of the same length, and does it change the writer's own statement of the centre? | 2026-12-29 | *Does a longer explanation divide its readers?* |
 
+### 2.20 Noticing connections and having a choice
+
+The following three questions are posed in Section 6 of [Can naming what is connected to what turn an automatic response into a choice?](docs/noticing-connections-and-choice-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-87 | Do three questions about what came out, what may have been given priority, and what changed on each side raise the number of true connections found in a record without raising the number of false ones? | 2026-12-29 | *Can naming what is connected to what turn an automatic response into a choice?* |
+| OQ-88 | Do people who state such connections notice an automatic response earlier, and name more kinds of response, than people who look at themselves from outside, make an if-then plan, or record cues only? | 2026-12-29 | *Can naming what is connected to what turn an automatic response into a choice?* |
+| OQ-89 | Does describing the material by the three questions before the search for ideas lead to more original ideas than free description, without a loss of usefulness? | 2026-12-29 | *Can naming what is connected to what turn an automatic response into a choice?* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
