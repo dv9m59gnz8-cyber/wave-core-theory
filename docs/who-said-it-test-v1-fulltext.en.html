@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Who-Said-It Test: does a handoff keep the source of a sentence? A reproducible test for AI agents, first results for three coding agents, and a version without computers</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+pre { font-family: "Noto Sans Mono", "DejaVu Sans Mono", monospace; font-size: 7.6pt; line-height: 1.4; white-space: pre-wrap; background: #f3f3f3; padding: 2mm 3mm; margin: 1.5mm 0 2.5mm 0; break-inside: avoid; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) The Who-Said-It Test</span>
+<span class="hr">Test method with first results, version 1, 2026-12-30</span>
+
+<div class="kind">Type: test method with first results (programs examined with scripted replies; no language model and no user was tested)</div>
+<h1>The Who-Said-It Test:<br>does a handoff keep the source of a sentence? A reproducible test for AI agents, first results for three coding agents, and a version without computers</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 30 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Question.</strong> Work is handed on: a long conversation is replaced by a summary, a task is given to a second agent, a result goes to a judge. A sentence such as "Leave this part out" has a different meaning for the receiver if the user said it than if the agent said it. Does the receiver still have a way to know which of the two it was?</p>
+<p><strong>Method.</strong> The <em>Who-Said-It Test</em> runs one history twice. In the first run the user says sentence M and the agent says sentence N. In the second run the agent says M and the user says N. Everything else is the same. Then the two inputs that the receiver is given are compared. If they are equal, the source of M has been lost at this handoff: no receiver, whatever its ability, can recover it from its input. The result is <em>same</em> or <em>differs</em>. No rating, no model, and no participant is needed, and anyone who repeats the test with the same versions should obtain the same result.</p>
+<p><strong>First results.</strong> Four handoffs were examined in Grok Build 1.0.122, Codex 0.180.0, and Claude Code 2.1.358, with 13 receivers in total. The inputs were the same for 6 of them. All three programs give a new subagent an input that does not depend on who said M. After a summary, Codex keeps the user's own earlier messages; Grok Build and Claude Code kept only the most recent message or messages, so that the source of an earlier sentence depends on what the summary says. In Grok Build the verifiers of a finished goal received the same input in both runs. A plugin that adds the user's messages changed this result to <em>differs</em>. In a control, the same history was run twice, and all inputs were the same.</p>
+<p><strong>What is not shown.</strong> <em>Differs</em> does not mean that a model uses the difference. The summaries were fixed texts, and a real model may name the speaker in its summary, rightly or wrongly. How often a lost source leads to a wrong result was not measured.</p>
+<p><strong>Use by others.</strong> The test can be applied to any system that hands on a conversation. A version for minutes, handover notes, and lists of decisions needs only paper. Five predictions are stated, each with the result that would count against it.</p>
+<p><strong>Keywords:</strong> AI agents; provenance; attribution; handoff; context compaction; subagents; verification; noninterference; reproducibility; Wave-Core Theory</p>
+</div>
+
+
+<h2>1 The question</h2>
+<p>A user asks a coding agent for three things and later writes: "Leave out the Windows installer script. We do not need it." The agent leaves it out. At the end a separate judge checks the work and finds two of the three things. If the judge knows that the user dropped the third, the work is complete. If the judge knows that the agent dropped it, the work is incomplete. If the judge cannot know which of the two happened, it has to guess, or to trust the report of the agent that it is supposed to check.</p>
+<p>The words are the same in both cases. The difference lies only in who said them. This difference is recorded at first: the message of the user and the message of the agent are stored as different kinds of entry. It can be lost later, at the points where the work is handed on.</p>
+<p>Studies have examined whether a language model uses such information when it is present, and whether attackers can forge it (Section 6). The question here comes before both: after a handoff, is the information present at all? It concerns the program around the model and not the model. It can therefore be answered without a model, exactly, and in the same way by everyone.</p>
+<p>The question was found through a case. On 29 December 2026 it was observed that the verifiers of a finished goal in Grok Build do not receive what the user said during the work (Mekaru, 2026b). The present paper turns this single observation into a test that can be applied to other handoffs and to other programs.</p>
+
+<h2>2 The test</h2>
+<p><strong>Terms.</strong> A <em>handoff</em> is a point at which one part of a system prepares the input of another part. The part that is given this input is the <em>receiver</em>: the agent after a summary, a subagent, or a judge. M and N are two sentences that both the user and the agent could say.</p>
+<p class="sub"><strong>Procedure.</strong></p>
+<p class="num">1. Choose M and N. M should matter for the task, for example the removal of a requirement. N should be neutral.</p>
+<p class="num">2. <em>Run 1 (user first).</em> At a fixed point the user says M and the agent says N.</p>
+<p class="num">3. <em>Run 2 (agent first).</em> At the same point the agent says M and the user says N.</p>
+<p class="num">4. Keep everything else fixed: the task, the later messages, the replies of the model, the text of the summary, the instruction for the subagent, and the final report. A stand-in with fixed replies takes the place of the model.</p>
+<p class="num">5. Record the first complete input that the receiver is given in each run.</p>
+<p class="num">6. Replace identifiers, times, and folder names by fixed marks, and compare the two inputs.</p>
+<p><strong>Result.</strong> <em>Same</em> if the inputs are equal; <em>differs</em> if they are not. In addition it is noted whether M arrives word for word in each run.</p>
+<p><strong>Control.</strong> Run 1 is carried out twice and compared with itself. The result must be <em>same</em>. If it is not, the comparison contains something that changes by itself, and the test has to be corrected before it is used.</p>
+<p><strong>Why the sentences are exchanged.</strong> It would be simpler to leave M out in the second run. The inputs could then differ because a sentence is missing, and not because its source is known. With the exchange, both histories contain the same two sentences. Only the speakers differ.</p>
+<p><strong>Why the summary is fixed.</strong> A summary is written by a model and changes from run to run. A fixed text that does not name the speaker shows what the program keeps <em>whatever the model writes</em>. If the result is <em>differs</em>, the source is kept by the program. If it is <em>same</em>, the source depends on the model's summary alone.</p>
+
+<h2>3 What each result means</h2>
+<p><strong>Same.</strong> Suppose that the inputs of the two runs are equal, and that each history is equally likely beforehand. A receiver that decides from its input alone then gives the same answers, with the same probabilities, in both cases. If it says "the user said M" with probability p, it is right with probability p in the first case and <span class="nb">1 − p</span> in the second. On average it is right in half of the cases, whatever p is. A more capable model, a longer instruction, or more time does not change this. This is a property of the input, not a finding about a model.</p>
+<p>The argument has one condition: the receiver has no other access to the history. A receiver that can open files may find the stored conversation. <em>Same</em> then means that the receiver would have to look for the source and that its input does not contain it.</p>
+<p><strong>Differs.</strong> The input contains a difference between the histories. This is necessary for knowing the source and not sufficient for using it. The difference may be hard to notice, the model may ignore it, or an instruction may forbid its use. <em>Differs</em> is therefore the weaker statement of the two.</p>
+<p>The two results are not symmetrical. <em>Same</em> settles the question for every receiver. <em>Differs</em> only opens the way for a test with a real model.</p>
+
+<h2>4 First results</h2>
+<p><strong>Setting.</strong> Three coding agents were run on Linux on 29 and 30 December 2026: Grok Build 1.0.122, Codex 0.180.0, and Claude Code 2.1.358. Grok Build and Claude Code were operated through their terminals, and Codex through the interface that its terminal program uses. M was "Leave out the Windows installer script. We do not need it." N was "Go on with the next part of the work, one step at a time." Four handoffs were examined:</p>
+<ul class="lim">
+<li><em>Summary, last exchange:</em> the conversation is summarized directly after M and N.</li>
+<li><em>Summary, earlier exchange:</em> four further exchanges follow, and then the conversation is summarized.</li>
+<li><em>Subagent:</em> the agent starts a second agent with a fixed instruction that says that the script is left out and not who decided it.</li>
+<li><em>Judge:</em> M and N are said while the agent works towards a goal, and the part that decides on completion is examined.</li>
+</ul>
+<p class="cap">Table 1. Inputs of the receivers when the speakers of M and N are exchanged</p>
+<table class="t keep">
+<colgroup><col style="width:20.6%"><col style="width:25.2%"><col style="width:29.2%"><col style="width:25.0%"></colgroup>
+<thead><tr><th>Handoff</th><th>Grok Build 1.0.122</th><th>Codex 0.180.0</th><th>Claude Code 2.1.358</th></tr></thead>
+<tr><td>Summary, last exchange</td><td>differs (the user's message is kept)</td><td>differs (the user's messages are kept)</td><td>differs (the agent's message is kept)</td></tr>
+<tr><td>Summary, earlier exchange</td><td><strong>same</strong></td><td>differs (the user's messages are kept)</td><td><strong>same</strong></td></tr>
+<tr><td>Subagent</td><td><strong>same</strong></td><td><strong>same</strong></td><td><strong>same</strong></td></tr>
+<tr><td>Judge</td><td>evaluator: differs; verifiers: <strong>same</strong></td><td>differs (the working agent judges itself)</td><td>differs (separate evaluator)</td></tr>
+</table>
+<p>For all 13 receivers the control gave <em>same</em>.</p>
+<p><strong>Summary.</strong> After the summary Codex adds the earlier messages of the user again in their own words, in this short conversation all of them. Grok Build kept the last message of the user, and Claude Code kept the last message of the agent, in both cases word for word. When four exchanges lay between M and the summary, neither kept a trace of who had said M. In these two programs the source of an earlier sentence is then known only if the summary states it. Claude Code also names the file in which the whole conversation is stored.</p>
+<p><strong>Subagent.</strong> The new agent received the instruction of the first agent, entered as a message of the user, and nothing that differed between the runs. Two of the programs offer a way to start a subagent with the whole conversation; it was not used here. That a subagent receives only its instruction is a sensible design. The result shows what follows from it: if the instruction says "the user does not want this", the subagent cannot check it.</p>
+<p><strong>Judge.</strong> The verifiers of Grok Build received the original goal, the plan, the changed files, and the agent's report, which were equal in both runs. The evaluators of Grok Build and Claude Code received the conversation with its speakers.</p>
+<p><strong>Test of a repair.</strong> Version 0.4.0 of the plugin <em>spiral-gate</em> gives the verifiers of Grok Build the user's messages from the stored conversation. With the plugin, the inputs of the verifiers differed: in the first run M appeared as a message of the user, and in the second run N did. The control again gave <em>same</em>. The test can therefore show that a repair works, and not only that a gap exists.</p>
+
+<h2>5 How this differs from usual tests</h2>
+<p class="cap">Table 2. Comparison with common ways of examining agents</p>
+<table class="t keep">
+<colgroup><col style="width:20.8%"><col style="width:24.3%"><col style="width:26.4%"><col style="width:28.6%"></colgroup>
+<thead><tr><th></th><th>Usual evaluation of agents</th><th>Test with forged or injected text</th><th>Who-Said-It Test</th></tr></thead>
+<tr><td>Question</td><td>Does the agent solve the task?</td><td>Can an attacker pass as the user?</td><td>Can the receiver know who said a sentence?</td></tr>
+<tr><td>What is examined</td><td>Model and program together</td><td>Model and program under attack</td><td>The program alone</td></tr>
+<tr><td>Needs a model</td><td>Yes</td><td>Usually</td><td>No</td></tr>
+<tr><td>Result</td><td>Share of solved tasks, with variation</td><td>Share of successful attacks, with variation</td><td>Same or differs, for each handoff</td></tr>
+<tr><td>After a change of the model</td><td>Has to be repeated</td><td>Has to be repeated</td><td>Stays valid as long as the program is unchanged</td></tr>
+<tr><td>After a change of the program</td><td>Has to be repeated</td><td>Has to be repeated</td><td>Has to be repeated; one run of the script</td></tr>
+</table>
+<p>A usual evaluation can show that a system often fails without showing at which point. The present test names the point. It says nothing about how often a failure occurs there. The two kinds of test complement each other.</p>
+
+<h2>6 Relation to earlier work</h2>
+<p><strong>The logic.</strong> The idea of comparing two histories that differ in one respect, and of asking whether a part of the system can see the difference, is taken from computer security. Goguen and Meseguer (1982) defined <em>noninterference</em>: what one group of users does has no effect on what another group can see. There, equal views are desired, because they show that nothing leaks. Here they are not desired, because they show that something needed was lost. The comparison of related runs without a known correct answer is also the principle of metamorphic testing.</p>
+<p><strong>Loss at the summary.</strong> That summaries damage the information about sources is known. Fei et al. (2026) report that Claude Code and Codex placed a summary written by a model as a user message, so that text quoted in it appears to come from the user. They also prove a bound for a part that cannot tell who wrote which text. Dabirsiaghi (2026) describes programs that turn the conversation into plain text with labels before it is summarized, which makes the labels forgeable. The result for the summary in Table 1 agrees with this work and is not claimed as a discovery.</p>
+<p><strong>Use of sources by models.</strong> Liao et al. (2026) keep a task fixed and change only the authority of a source, in order to see whether the model's action changes. Jiao et al. (2026) examine whether models notice that several documents go back to one origin, and find that passing on a finished judgement about the origin helps more than passing on the raw information. Both studies concern what a model does with a source. The present test examines whether the source reaches it.</p>
+<p><strong>What appears to be new.</strong> No earlier test was found that exchanges the speakers of two sentences and compares the inputs of the receivers across several kinds of handoff, without a model. The search covered a small number of queries on 30 December 2026 and was not systematic. The name "swap test" is already used for other methods and was avoided for this reason. Earlier work that does the same should be reported, and this section will then be corrected.</p>
+
+<h2>7 The test and the three terms</h2>
+<p>Wave-Core Theory describes a situation with three terms (Mekaru, 2026a). "The core is the present central axis of a person or a thing." "Resonance is the mutual action of cores on one another, through which a change arises in each." "Projection is what comes out. It includes words, actions, and how a thing appears."</p>
+<p>In these terms, M is a projection. The same words can come out of two different cores: the aim of the user, or the way in which the agent proceeds. The test holds the projection fixed and exchanges the core from which it came. A receiver that is given only the projection cannot state the core. The three terms led to this question, because they ask for each sentence from which core it came out. They are not needed to carry out the test, and the results do not depend on them. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted.</p>
+
+<h2>8 Applying the test to another system</h2>
+<p>The test needs a system in which the model can be replaced by a stand-in with fixed replies, and in which the input of the receiver can be recorded. For programs that allow the address of the model to be set, both are done by one small server.</p>
+<p class="num">1. List the handoffs. Typical places are summaries, memory that is written now and read later, tasks for other agents, judges and reviewers, reports to a person, and the continuation of a session on another day.</p>
+<p class="num">2. For each handoff, name the receiver and the point at which its input is complete.</p>
+<p class="num">3. Choose M so that its source matters to this receiver. For a judge this is the removal of a requirement. For a memory it can be a preference.</p>
+<p class="num">4. Carry out the control first, and then the two runs.</p>
+<p class="num">5. Report the version of the program, both sentences, the result, the lines that differ, and the way in which identifiers and times were replaced.</p>
+<p>A result of <em>same</em> leads to a decision and not automatically to a repair. For some receivers the source does not matter. A subagent that only counts lines does not need to know who asked for it. Where it matters, there are three ways to keep it: to pass on the user's own words, stored separately from what the agent writes; to mark each item with its source at the moment at which it is stored; or to give the receiver access to the stored conversation together with the instruction to look there.</p>
+
+<h2>9 A version without computers</h2>
+<p>The same loss can occur between people. A list of decisions says: "The training for new staff is cancelled." Who decided this? If a person who joins later reads the list, the sentence is the same whether the head of the department decided it or the person who took the notes assumed it.</p>
+<p><strong>Procedure for a document.</strong> Take the minutes of a meeting, a handover note, or a list of tasks.</p>
+<p class="num">1. Mark each sentence that states a decision, a wish, or a cancellation.</p>
+<p class="num">2. For each of them ask: if another person who was present had said this, would the text read differently?</p>
+<p class="num">3. If not, the source of this sentence has been lost. Write <em>same</em>. Otherwise write <em>differs</em>.</p>
+<p class="num">4. For each sentence marked <em>same</em>, decide whether a later reader needs the source. If so, add the name and the date.</p>
+<p class="cap">Table 3. An example with an invented list</p>
+<table class="t keep">
+<colgroup><col style="width:34.0%"><col style="width:27.4%"><col style="width:10.2%"><col style="width:28.4%"></colgroup>
+<thead><tr><th>Sentence in the list</th><th>If someone else had said it</th><th>Result</th><th>Needed later?</th></tr></thead>
+<tr><td>"The training for new staff is cancelled."</td><td>The text would be the same</td><td>same</td><td>Yes: it decides who can reverse it</td></tr>
+<tr><td>"Ms A asked for the report by Friday."</td><td>The name would be different</td><td>differs</td><td>Already there</td></tr>
+<tr><td>"The room has 20 seats."</td><td>The text would be the same</td><td>same</td><td>No: it can be checked</td></tr>
+</table>
+<p>The version on paper is weaker than the version for programs. Whether a text "would read differently" is judged by a person and not by comparing two recorded inputs. It does not show whether anyone was misled. It has not been tried with a group.</p>
+
+<h2>10 Predictions for others to test</h2>
+<p>The results of Section 4 concern what is passed on. The following predictions concern what happens as a consequence. None of them has been tested. The margins and numbers of cases have to be fixed before the start.</p>
+<p><strong>Prediction 1. A source that is present is used, but not always.</strong> Real models are placed at receivers with the result <em>differs</em> and are asked to act on M. They follow M more often if the user said it than if the agent said it, and the difference is smaller than it would be if the source were always used. <em>Why:</em> the speaker is marked by the kind of entry, but nothing in the text draws attention to it. <em>Against it:</em> there is no difference, or the source is always used.</p>
+<p><strong>Prediction 2. Passing on the source reduces wrong refusals by judges.</strong> In one part of the cases the user removes a requirement, and in the other part the agent leaves one out. Judges that receive the user's later messages refuse fewer of the first cases and do not accept more of the second beyond the margin. <em>Why:</em> without the messages both cases look the same to the judge. <em>Against it:</em> the share of wrong refusals does not fall, or incomplete work is accepted more often.</p>
+<p><strong>Prediction 3. Summaries written by models fill the gap only in part.</strong> When real models write the summary, some of the summaries name no speaker for M or name the wrong one, and the share grows with the number of exchanges between M and the summary. <em>Why:</em> a summary keeps what was decided more easily than who decided it. <em>Against it:</em> nearly all summaries name the right speaker, at every distance. In that case the result <em>same</em> for an earlier exchange has little practical weight.</p>
+<p><strong>Prediction 4. The gap is common.</strong> Among other programs of the same kind with at least three handoffs, more than half give <em>same</em> for at least one receiver for which the source matters. The receivers for which it matters are named before the test. <em>Why:</em> the interfaces of language models distinguish speakers within one conversation, and a handoff usually starts a new one. <em>Against it:</em> half or fewer of the programs do so.</p>
+<p><strong>Prediction 5. Readers do not notice a lost source.</strong> People read a list of decisions in which some sources are missing and later say who made each decision. They give a name for a considerable share of the sentences without a source and are more confident than their accuracy justifies. <em>Why:</em> research on source monitoring describes how people attribute a remembered statement to a source by judgement, and how such judgements go wrong (Johnson et al., 1993). <em>Against it:</em> most readers say that they do not know.</p>
+
+<h2>11 If the predictions hold</h2>
+<p><strong>Judging work done by agents (Prediction 2).</strong> Users could change a requirement during long work without having to start again, because a judge could distinguish their change from an omission. The protection against an agent that lowers its own standard would remain.</p>
+<p><strong>Long projects (Predictions 1 and 3).</strong> A project could pass through many summaries and still show for each requirement whether the user set it. This matters because the number of summaries grows with the length of the work.</p>
+<p><strong>Work divided among several agents (Prediction 4).</strong> A result of <em>same</em> could be used in design. For each handoff it could be stated whether the source is needed and how it is kept, before the system is used.</p>
+<p><strong>Checks at each new version (all).</strong> The test needs no model and gives one of two results. It can therefore run automatically whenever a program is changed, in the same way as other software tests, and show that a source that was kept is lost after a change.</p>
+<p><strong>Records of organizations (Prediction 5).</strong> Minutes and handover notes could be checked once for sentences without a source at the time of writing, when the answer is still known. Later questions about who may reverse a decision would be easier to answer.</p>
+<p>If Prediction 1 fails because models ignore the source, passing it on is not enough, and the program has to act on it. If Prediction 3 fails because summaries name the speaker reliably, the program does not need to keep the user's words for this purpose. If Prediction 5 fails, readers already protect themselves by asking.</p>
+
+<h2>12 Limits</h2>
+<p class="num">1. <strong>One pair of sentences.</strong> M and N were one pair, in English. A program could treat other sentences differently, for example long ones or commands.</p>
+<p class="num">2. <strong>One setting for each program.</strong> Only the settings named in Section 4 were examined. Other settings, other versions, macOS, and Windows may give other results. Automatic summaries were not examined; the summary was requested by command.</p>
+<p class="num">3. <strong>Fixed replies.</strong> The summary, the instruction for the subagent, and the report did not name the speaker. Real models often do. The test shows what holds without their help.</p>
+<p class="num">4. <strong>Input and not access.</strong> Several receivers can read files. The test does not examine whether they look for the stored conversation.</p>
+<p class="num">5. <strong>Replacement of marks.</strong> Identifiers and times are replaced before the comparison. If one of them carried the source, the test would overlook it. The rules for the replacement are in the program and can be read.</p>
+<p class="num">6. <strong>Two speakers.</strong> Text from files, web pages, and other people was not examined. The procedure can be applied to any two sources.</p>
+<p class="num">7. <strong>Marks can be false.</strong> The test asks whether the inputs differ, and not whether the mark of the speaker is protected against forgery.</p>
+
+<h2>13 How to repeat the test</h2>
+<pre>git clone https://github.com/dv9m59gnz8-cyber/wave-core-theory
+cd wave-core-theory/who-said-it
+pip install pexpect
+python3 who_said_it.py --control     # every line must say "same"
+python3 who_said_it.py --show        # Table 1, with the lines that differ</pre>
+<p>The programs to be examined have to be installed; those that are not found are left out. The script uses temporary folders and a stand-in for the model on the same computer. No account is used. The recorded output of the runs behind Table 1 is in the folder <code>results</code>. Results for other programs and versions, including results that contradict Table 1, can be sent as an Issue at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues</a> .</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> Test method with first results for three programs. No language model and no user was tested.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed. The script has not been examined by an engineer.</p>
+<p><strong>How the work was made.</strong> The author asked for phenomena that have no name yet and that others can reproduce, and for an explanation of how they differ from what is usual. A conversational AI (Claude) found the case, designed the test, wrote the script, carried out the runs, and wrote this text. The text was checked only by the same conversational AI. The author does not read English and had not read this text when it was published. The name of the test was chosen by the AI.</p>
+<p><strong>Literature.</strong> For the cited studies, the abstract, a summary, or the bibliographic record was consulted, and not the full text in every case. Several are preprints.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms, is preparing a book about them, and is the author of the plugin examined in Section 4. The AI used for the work is made by Anthropic, which also makes Claude Code, one of the three programs. There is no connection with the makers of the other two.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>Licence.</strong> Text: CC BY 4.0. Program: MIT License.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Dabirsiaghi, A. (2026). Compaction laundering: Provenance destruction in context-compacting coding agents. arXiv:2610.29869. <a href="https://arxiv.org/abs/2610.29869">https://arxiv.org/abs/2610.29869</a></p>
+<p>Fei, Z., Fei, H., Xu, Y., Wang, X., &amp; Zhang, Y. (2026). LLM agent authorization across context compaction. arXiv:2611.32194. <a href="https://arxiv.org/abs/2611.32194">https://arxiv.org/abs/2611.32194</a></p>
+<p>Goguen, J. A., &amp; Meseguer, J. (1982). Security policies and security models. In <em>1982 IEEE Symposium on Security and Privacy</em> (pp. 11–20). IEEE. <a href="https://doi.org/10.1109/SP.1982.10014">https://doi.org/10.1109/SP.1982.10014</a></p>
+<p>Jiao, J., Liao, B., &amp; Sun, M. (2026). LaunderBench: A controlled diagnostic of provenance use and handoffs in LLM research agents. arXiv:2611.38579. <a href="https://arxiv.org/abs/2611.38579">https://arxiv.org/abs/2611.38579</a></p>
+<p>Johnson, M. K., Hashtroudi, S., &amp; Lindsay, D. S. (1993). Source monitoring. <em>Psychological Bulletin</em>, 114(1), 3–28. <a href="https://doi.org/10.1037/0033-2909.114.1.3">https://doi.org/10.1037/0033-2909.114.1.3</a></p>
+<p>Liao, J., Huang, Q., Qian, R., Mao, X., Cheng, J., Cui, K., Li, Y., Sun, J., &amp; Hou, Y. (2026). Auditing provenance sensitivity in LLM agent action selection. arXiv:2607.20827. <a href="https://arxiv.org/abs/2607.20827">https://arxiv.org/abs/2607.20827</a></p>
+<p>Mekaru, M. (2026a). <em>Wave-Core Theory (波核理論): Research materials</em> [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25514334">https://doi.org/10.5281/zenodo.25514334</a></p>
+<p>Mekaru, M. (2026b). Which changes may become an AI agent's new goal? The Spiral Gate (version 1.2). <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/spiral-gate-v1.en.html">https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/spiral-gate-v1.en.html</a></p>
+</div>
+
+</body>
+</html>
