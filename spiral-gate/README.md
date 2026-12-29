@@ -1,6 +1,6 @@
 # Spiral Gate
 
-A plugin for Grok Build that applies these rules to a goal file is in a separate repository: [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate).
+A plugin for Grok Build, Codex, and Claude Code that applies these rules to a goal file is in a separate repository: [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate).
 
 Six rules for deciding which changes may become an AI agent's new goal, as a program for Python 3.8 or later without dependencies. Described in [Which changes may become an AI agent's new goal?](../docs/spiral-gate-v1.en.pdf).
 
