@@ -7,7 +7,7 @@ Wave-Core Theory is a conceptual framework for describing any given situation wi
 - How the documents of this project are made, and what the author and the conversational AI each contribute: [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf)
 - What may change in one conversation, over a year, and if everyone did so by default, when a dated record in three terms is kept: [Asking again, or asking with three terms and a dated record?](docs/asking-again-or-with-a-record-v1.en.pdf); [model](long-run-model/README.md)
 - Which changes may become an AI agent's new goal, with a small program: [The Spiral Gate](docs/spiral-gate-v1.en.pdf); [program](spiral-gate/README.md)
-- The Spiral Gate as a plugin for Grok Build, which asks the user before the goal file changes: [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate)
+- The Spiral Gate as a plugin for Grok Build, Codex, and Claude Code, which asks the user before the goal file changes, gives the agent the goal again after a summary, and shows the changes of several projects in one ledger: [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate)
 - How a noticed connection might make an automatic response open to choice, with reasons and limits: [Can naming what is connected to what turn an automatic response into a choice?](docs/noticing-connections-and-choice-v1.en.pdf)
 - A hypothesis to test, with a version for about ten people: [Does a longer explanation divide its readers?](docs/longer-explanation-divided-readers-v1.en.pdf)
 - A result from data: how much of a perceived emotion belongs to the message and how much to the reader (207,814 public ratings): [Consistent but small](docs/reader-variance-perceived-emotion-v1.en.pdf)
