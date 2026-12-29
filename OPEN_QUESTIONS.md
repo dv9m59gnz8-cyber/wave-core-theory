@@ -236,7 +236,7 @@ The following three questions are posed in Section 6 of [Can naming what is conn
 
 ### 2.21 Changes of an agent's goal, and the way these documents are made
 
-OQ-90 and OQ-91 are posed in Section 8 of [The Spiral Gate](docs/spiral-gate-v1.en.pdf), OQ-92 in Section 5 of [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf). They have not been tested.
+OQ-90 and OQ-91 are posed in Section 9 of [The Spiral Gate](docs/spiral-gate-v1.en.pdf), OQ-92 in Section 5 of [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf). They have not been tested.
 
 | No. | Question | Recorded | Source |
 |---|---|---|---|
