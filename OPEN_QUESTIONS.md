@@ -234,6 +234,16 @@ The following three questions are posed in Section 6 of [Can naming what is conn
 | OQ-88 | Do people who state such connections notice an automatic response earlier, and name more kinds of response, than people who look at themselves from outside, make an if-then plan, or record cues only? | 2026-12-29 | *Can naming what is connected to what turn an automatic response into a choice?* |
 | OQ-89 | Does describing the material by the three questions before the search for ideas lead to more original ideas than free description, without a loss of usefulness? | 2026-12-29 | *Can naming what is connected to what turn an automatic response into a choice?* |
 
+### 2.21 Changes of an agent's goal, and the way these documents are made
+
+OQ-90 and OQ-91 are posed in Section 8 of [The Spiral Gate](docs/spiral-gate-v1.en.pdf), OQ-92 in Section 5 of [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-90 | In recorded sessions of AI agents, what share of the changes of plan came from the agent alone, and what share of these never returned? | 2026-12-29 | *The Spiral Gate* |
+| OQ-91 | Does holding changes that come from the agent alone reduce unconfirmed changes of the goal, with fewer questions than one confirmation for each distinct change? | 2026-12-29 | *The Spiral Gate* |
+| OQ-92 | Do experts judge hypotheses worked out with the three terms to be testable more often than hypotheses worked out with three neutral questions, or without such questions? | 2026-12-29 | *How the documents are made* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.

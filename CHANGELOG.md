@@ -426,7 +426,12 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-84 to OQ-86 |
 | Can naming what is connected to what turn an automatic response into a choice? Seven possibilities, the reasons proposed for them, and tests for others to run, version 1 (docs/noticing-connections-and-choice-v1.en.pdf, .en.md, -fulltext.en.html, papers/noticing-connections-and-choice-v1.en.html; new, English only) | 29 December 2026 | Hypotheses and design for testing. No experiment was carried out |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-87 to OQ-89 |
-| .zenodo.json, CITATION.cff | 29 December 2026 | Added the two papers above to the description and abstract, and set the version in CITATION.cff to 1.21 |
+| Which changes may become an AI agent's new goal? The Spiral Gate: rules, a reproducible program, and tests for others to run, version 1 (docs/spiral-gate-v1.en.pdf, .en.md, -fulltext.en.html, papers/spiral-gate-v1.en.html; new, English only) | 29 December 2026 | Design proposal with a program (not tested with agents or users) |
+| How the documents of this project are made: from a simple question to a hypothesis that others can test, version 1 (docs/how-these-documents-are-made-v1.en.pdf, .en.md, -fulltext.en.html, papers/how-these-documents-are-made-v1.en.html; new, English only) | 29 December 2026 | Description of a working method (no evaluation of its effect) |
+| spiral-gate/ (spiral_gate.py, test_spiral_gate.py, compare_rules.py, README.md; new) | 29 December 2026 | The program described in the first of these papers. MIT License |
+| The two papers on longer explanations and on noticing connections (docs/) | 29 December 2026 | Before the release: the declaration on how the work was made reworded to state what the author asked and what the conversational AI worked out. No other change |
+| OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the two papers above and OQ-90 to OQ-92 |
+| .zenodo.json, CITATION.cff | 29 December 2026 | Added the four papers of this section to the description and abstract, and set the version in CITATION.cff to 1.21 |
 
 ## 4. Revision of this document
 
