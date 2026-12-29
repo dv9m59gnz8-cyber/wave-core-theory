@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Does a longer explanation divide its readers? Hypotheses, predictions, and tests for others to run</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) Longer explanation</span>
+<span class="hr">Hypotheses and design, version 1, 2026-12-29</span>
+
+<h1>Does a longer explanation divide its readers?<br>Hypotheses, predictions, and tests for others to run</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 29 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Question.</strong> When a message may be misread, a common response is to explain more. This paper asks when that response has the opposite effect, so that a longer message is taken in more different ways than a short one.</p>
+<p><strong>Proposal.</strong> Each statement added to a message can be taken by a reader as its main point. The first hypothesis is that added statements divide readers when they offer a different main point, and not because of the number of words. The second is that readers do not fully notice the division. The third is that one question about the main point brings writer and reader closer than a further explanation of the same length. Three rival explanations are stated: the amount of text, the weakening of a judgement by irrelevant information, and mixed content.</p>
+<p><strong>Tests.</strong> Seven predictions are derived. An experiment with six versions of each message is designed to distinguish the first hypothesis from its rivals, and a second experiment compares a question with a further explanation. For each prediction the result that would count against it is stated in advance. A version that a group of about ten people can carry out with paper is included.</p>
+<p><strong>Status.</strong> The hypotheses have not been tested, and the author is not in a position to run the experiments. Researchers, teachers, and organizations are invited to test them. Section 7 sets out what might become possible in work messages, public notices, conversational AI, translation, and teaching if the predictions hold. Section 8 states what would be learned if they fail.</p>
+<p><strong>Keywords:</strong> misunderstanding; message length; explanation; perceived emotion; common ground; text-based communication; conversational AI; hypothesis; preregistration</p>
+</div>
+
+
+<h2>1 The question</h2>
+<p>A person who expects to be misread usually writes more. Reasons, background, and reservations are added so that the reader can understand. The practice assumes that more information leaves less room for different readings.</p>
+<p>The assumption is not always safe. A message with one statement gives its readers one thing to respond to. A message with six statements gives them six, and nothing in the message need say which one matters most to the writer. Two readers can understand every sentence correctly and still take different sentences as the point.</p>
+<p>This paper treats the assumption as a question with an answer that can be found by experiment. It states hypotheses, derives predictions, and says in advance which results would count against them. It reports no experiment. Section 2.2 describes one exploratory look at public data that took place before the paper was written.</p>
+
+<h2>2 What is known</h2>
+<h3>2.1 Previous work</h3>
+<p>Writers of electronic mail overestimate how well its tone will be understood (Kruger et al., 2005). Readers are also confident: in three experiments, confidence in reading the emotion of electronic mail was high and was not justified by accuracy (Riordan &amp; Trichtinger, 2017). Pollmann and Roos (2025) reached a more favourable result for everyday messages between people who know each other. They found no sign of systematic misunderstanding: the average ratings of senders and receivers were close, although the correlation between paired ratings was moderate (r = .33 and .38). Message length did not predict misreading in the first of their two studies and could not be examined in the second.</p>
+<p>Results on length and agreement between readers point in different directions. Nakamura et al. (2026) examined human coding of political texts and found that longer texts went with more disagreement among coders; of the six features they examined, length was the only one with a statistically significant association. The authors regard the evidence on such general features as inconclusive. Chun et al. (2026) found almost no relation between length and agreement in 300 short scenarios (rank correlations of −.04 for the context and −.06 for the utterance). Schmidt et al. (2018) found no significant influence of length on agreement in 200 speeches from historical German plays.</p>
+<p>These studies compared different texts that happened to differ in length. None of them lengthened the same message in different ways. The mixed results are compatible with an effect of length that depends on what is added. They may also come from differences in material and measures. The first reading is a conjecture, and it is the starting point of this paper.</p>
+<p>Two further lines of work bear on the question. Information that is irrelevant to a judgement weakens the effect of relevant information, which is known as the dilution effect (Nisbett et al., 1981). In conversation, people use questions and signs of acceptance to establish that they have understood each other well enough for the purpose at hand (Clark &amp; Brennan, 1991). Writing provides few such signs. Eyal et al. (2018) found that asking another person improved the accuracy of judgements about that person, whereas trying to imagine the person's point of view did not.</p>
+<h3>2.2 An exploratory look at public data</h3>
+<p>Before this paper was written, the author's AI assistant tabulated two public corpora in which several people had judged the same comments: GoEmotions (Demszky et al., 2020) and Measuring Hate Speech (Kennedy et al., 2020). In the first, two readers differed on whether a comment was positive, negative, or neither in 29% of pairs for comments of 3 or 4 words and in 45% for comments of 21 to 30 words. The second pointed in the same direction, but after a correction for chance agreement the decline in agreement ended at about 15 words, and agreement was slightly higher for longer comments. Readers in the first corpus also marked long comments as "very unclear" less often than short ones; three of the 82 readers supplied three quarters of these marks. The three categories were derived from the emotion labels that readers chose. Other features of the comments were tabulated as well; only length is reported in detail here.</p>
+<p>One result does not favour the first hypothesis. Among comments of similar length, those with two or more sentences produced slightly less disagreement than those with one sentence (about 3 percentage points), except at 21 to 30 words, where there was no difference. The number of sentences is only a rough indication of the number of possible main points.</p>
+<p>The hypotheses and predictions below were written after this look. Hypotheses 1 and 2, and Predictions 1, 2, and 5 in particular, are not independent of it. The look is not a test: the long and short comments were different comments by different writers, and their difference may come from what people choose to write at length. The programs are public (see Declarations).</p>
+
+<h2>3 The terms used</h2>
+<p>The paper uses three terms from Wave-Core Theory, a set of terms for describing situations proposed by the author (Mekaru, 2026).</p>
+<ul class="lim">
+<li><strong>Core.</strong> The core is the present central axis of a person or a thing.</li>
+<li><strong>Resonance.</strong> Resonance is the mutual action of cores on one another, through which a change arises in each.</li>
+<li><strong>Projection.</strong> Projection is what comes out. It includes words, actions, and how a thing appears.</li>
+</ul>
+<p>A message is a projection. The core of its writer is not visible in it and has to be inferred. In this paper the <em>centre</em> of a message means the one part that a given person takes as mattering most. It is something a person can mark on paper, and it can differ between the writer and each reader. The centre is the observable quantity in the tests. It is not claimed to be the core itself.</p>
+<p>The terms suggested the hypotheses, but the hypotheses can be stated and tested without them. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted.</p>
+
+<h2>4 Hypotheses</h2>
+<p><strong>Hypothesis 1 (choice of centre).</strong> Adding statements to a message increases disagreement among its readers about what the writer feels, to the extent that the added statements can be taken as a different centre. Words that offer no different centre do not increase it.</p>
+<p><strong>Hypothesis 2 (unnoticed division).</strong> Readers do not fully notice the increase. Their confidence, and their estimate of how many others read the message as they do, fall less than actual agreement, or do not fall.</p>
+<p><strong>Hypothesis 3 (one question).</strong> When writer and reader differ on the centre, one question about it brings them closer than a further explanation of the same length. The reason proposed is that a further explanation adds statements, whereas a question lets each side see where the other's centre lies.</p>
+<p>Three other explanations would also produce more disagreement about longer messages.</p>
+<p><strong>Rival A (amount).</strong> Every additional word is a further chance of a lapse or a difference in reading. What is added does not matter.</p>
+<p><strong>Rival B (dilution).</strong> Irrelevant material weakens the impression of the relevant part. Some readers then report no feeling where they would have reported one.</p>
+<p><strong>Rival C (mixed content).</strong> A long message contains several feelings, and readers report different ones even when they agree on the centre.</p>
+<p>The explanations do not exclude each other. The tests are meant to show how much each contributes.</p>
+
+<h2>5 First experiment: six versions of one message</h2>
+<h3>5.1 Versions</h3>
+<p>Each basic message is short and has one centre, which its writer has marked. Six versions are made from it. Table 1 gives an example, written for this paper.</p>
+<p class="cap">Table 1. Six versions of one message. The example is made up.</p>
+<table class="t keep">
+<colgroup><col style="width:29.3%"><col style="width:70.7%"></colgroup>
+<thead><tr><th>Version</th><th>What is added to "Thank you for the report."</th></tr></thead>
+<tr><td>1. Short</td><td>Nothing</td></tr>
+<tr><td>2. Same centre</td><td>"It was a real help. It saved me a lot of time this week. I am grateful for the care you took."</td></tr>
+<tr><td>3. Neutral</td><td>"It arrived on Tuesday. I opened it on the office computer. It is now in the shared folder with all the others."</td></tr>
+<tr><td>4. Other centre</td><td>"Some of the figures on page three look different from last month. I also wonder about the deadline. It was very short."</td></tr>
+<tr><td>5. Other centre, centre stated</td><td>Version 4, followed by "Of all this, the first sentence is what matters most to me."</td></tr>
+<tr><td>6. Other centre, control</td><td>Version 4, followed by "Of all this, the first sentence is what I wrote before lunch."</td></tr>
+</table>
+<p>Versions 2, 3, and 4 are matched in number of words and of sentences. The added sentences in versions 5 and 6 are matched with each other, and both direct attention to the first sentence. Neither names a feeling. A sentence such as "What matters most is my thanks" would tell readers the answer to the question about feeling, and an effect of it would not support the hypothesis. Several control sentences should be used, and the sentence they point to should not always be the first. Many basic messages are needed, with different feelings and centres, because a result for one message may be due to its wording. Before the experiment, people who do not take part in it judge whether the added statements offer the same centre, no centre, or a different one, and what feeling each statement carries when it is read alone. Messages on which few readers agree in version 1 leave little room for a fall and are replaced. This selection uses readers who do not take part in the experiment.</p>
+<h3>5.2 Procedure</h3>
+<p>Each participant reads every basic message once, in one of the six versions, and answers four questions.</p>
+<p class="num">1. What does the writer feel: something positive, something negative, or neither?</p>
+<p class="num">2. Which one part of the message matters most to the writer? (Mark it.)</p>
+<p class="num">3. How sure are you of your answer to question 1?</p>
+<p class="num">4. Of ten other readers, how many would give the same answer to question 1 as you?</p>
+<p>Half of the participants answer question 2 before question 1 and half after it, because marking a part may change the feeling that is reported. The order of the messages is random, and the versions are distributed so that each reader sees every version equally often.</p>
+<h3>5.3 Predictions and results that would count against them</h3>
+<p>The measure of agreement is the proportion of pairs of readers of the same version who give the same answer to question 1. A correction for chance agreement is reported as well, since versions may differ in how often each answer is given.</p>
+<p><strong>Prediction 1.</strong> Agreement is lower for version 4 than for version 1. <em>Against it:</em> no difference, or higher agreement for version 4.</p>
+<p><strong>Prediction 2.</strong> Agreement is lower for version 4 than for versions 2 and 3, although the number of words is the same. <em>Against it:</em> version 4 is not lower than both. If it is lower than version 2 but not lower than version 3, the result fits Rival B. If versions 2, 3, and 4 are equal, the comparison with version 1 decides: if all three are also lower than version 1, Rival A is supported; if they equal version 1, lengthening has no effect.</p>
+<p><strong>Prediction 3.</strong> Agreement is higher for version 5 than for version 6 and higher than for version 4. <em>Against it:</em> version 5 is not higher than both. If version 5 exceeds only version 6, the control sentence may itself have lowered agreement.</p>
+<p><strong>Prediction 4.</strong> Among readers of version 4, two who marked the same part agree more often on the feeling than two who marked different parts. <em>Against it:</em> no difference. This result would support Rival C.</p>
+<p><strong>Prediction 5.</strong> From version 1 to version 4, the difference between the estimate in question 4 and the actual agreement increases, and confidence in question 3 does not fall in proportion. The prediction can be tested only if agreement falls. <em>Against it:</em> readers lower their estimates as much as agreement falls.</p>
+<p>Two checks on the marks in question 2 come before any interpretation. The marks should be spread over more parts in version 4 than in versions 2 and 3, and should fall on the stated sentence more often in version 5 than in version 6. If the first check fails, the versions did not vary the centre. If the second fails, readers did not take up the statement. In either case the corresponding prediction has not been tested.</p>
+<p>Table 2 shows the pattern expected under each explanation.</p>
+<p class="cap">Table 2. Expected change in agreement under each explanation.</p>
+<table class="t keep">
+<colgroup><col style="width:27.0%"><col style="width:13.0%"><col style="width:17.5%"><col style="width:25.0%"><col style="width:17.4%"></colgroup>
+<thead><tr><th>Comparison</th><th>Choice of centre</th><th>Amount (A)</th><th>Dilution (B)</th><th>Mixed content (C)</th></tr></thead>
+<tr><td>Version 2 against 1</td><td>None</td><td>Lower</td><td>None</td><td>None</td></tr>
+<tr><td>Version 3 against 1</td><td>None</td><td>Lower</td><td>Lower, through more answers of "neither"</td><td>None</td></tr>
+<tr><td>Version 4 against 2 and 3</td><td>Lower</td><td>None</td><td>Lower than 2</td><td>Lower</td></tr>
+<tr><td>Version 5 against 6</td><td>Higher</td><td>None</td><td>None or slightly higher</td><td>None or slightly higher</td></tr>
+<tr><td>Same part marked against different parts</td><td>Higher</td><td>None or slightly higher</td><td>None</td><td>None</td></tr>
+</table>
+<p>Prediction 1 follows from all four explanations and does not distinguish them. The comparison of version 4 with versions 2 and 3 does not distinguish the choice of centre from mixed content. That distinction rests on versions 5 and 6 and, more weakly, on Prediction 4. A small difference between versions 5 and 6 would also be compatible with Rivals B and C.</p>
+<p>Prediction 4 is weaker evidence than the others. Readers mark the part themselves, and a reader may choose a part that fits a feeling already formed. The comparison of versions 5 and 6 does not have this weakness, because chance decides who sees the stated centre.</p>
+<h3>5.4 Analysis</h3>
+<p>The predictions, the number of participants and messages, the measure, and the rules for leaving out data are registered before collection. The numbers should be set by simulation from a pilot study, with both readers and messages treated as random. No number is proposed here, because the variation between messages of this kind is not known to the author. A result counts for a prediction only if it holds across messages and not only on average over a few.</p>
+
+<h2>6 Second experiment: a question or a further explanation</h2>
+<h3>6.1 Procedure</h3>
+<p>Pairs of people take part, one as the writer and one as the reader. The writer describes, in a message of about six sentences, a real but not sensitive request or opinion. The writer marks the centre of the message, and the reader, without seeing the mark, marks the part that seems central. Each also writes one sentence beginning "What matters most here is ...". Pairs whose marks differ are divided at random among the conditions and are not told that their marks differ. Pairs whose marks agree are counted and take no further part.</p>
+<ul class="lim">
+<li><strong>Explanation.</strong> The writer adds a further paragraph without knowing what the reader marked.</li>
+<li><strong>Question.</strong> The reader asks, "What matters most to you here?" The writer answers and may ask the same in return.</li>
+<li><strong>Stated centre.</strong> Without being asked, the writer adds one sentence that says what matters most.</li>
+<li><strong>Waiting.</strong> Neither sends anything for the same length of time.</li>
+</ul>
+<p>The three active conditions are given the same time and the same maximum number of words. Afterwards each person writes the sentence again and states what the other person's sentence is likely to be. People who do not know the condition judge how close the sentences of a pair are, before and after. The waiting condition shows how much the sentences change without any exchange. The accuracy of each person's guess about the other is a secondary measure.</p>
+<h3>6.2 Predictions</h3>
+<p><strong>Prediction 6.</strong> The sentences of a pair come closer in the question condition than in the explanation condition. <em>Against it:</em> no difference, or a larger gain from the explanation. The advice to ask would then have no support from this experiment. If the question does no better than the stated centre, the gain comes from naming the centre and not from asking.</p>
+<p><strong>Prediction 7.</strong> In the question condition, the writer's own sentence also changes more often than in the explanation condition. <em>Against it:</em> only the reader's sentence changes, or the writer changes equally often or less often than in the explanation condition.</p>
+<p>Prediction 7 is the one that comes from the definition of resonance, which requires a change on each side. If understanding is a transfer from writer to reader, only the reader should change. If it is an action in both directions, the writer should at times discover, on being asked, that something else mattered more. A change may also come from being prompted to rephrase. The judges therefore count only changes in what is said to matter, and not changes in wording. A change is not automatically an improvement. Participants are therefore asked whether the new sentence fits better than the old one.</p>
+<h3>6.3 Conditions for both experiments</h3>
+<p>Participants are told that the study concerns how messages are read, agree to take part, and can stop at any time. In the first experiment the messages are written for the study. In the second, writers are asked not to choose a matter that concerns health, conflict with the other person, or a third person who can be recognized, and both people see their own answers before deciding whether the record may be used. Rules on review by an ethics committee differ between countries and institutions and have to be followed where the study is carried out.</p>
+<h3>6.4 A version for a small group</h3>
+<p>A class, a team, or a family can carry out a short form of the first experiment with paper and about ten people.</p>
+<p class="num">1. One person writes a message of six sentences and secretly marks the sentence that matters most.</p>
+<p class="num">2. Everyone else reads it and marks one sentence without speaking.</p>
+<p class="num">3. Each reader writes down what the writer feels and guesses how many of the others marked the same sentence. The marks are then counted.</p>
+<p class="num">4. The writer adds one sentence that says which sentence matters most, and a second group of readers, who have not seen the first version, does the same. The answers of the two groups are compared.</p>
+<p>The result shows whether the readers of this message were divided and whether they expected to be. Ten people and one message cannot show whether the hypotheses are true in general. The exercise is useful as an experience of the question and as a source of messages for a larger study.</p>
+
+<h2>7 What might become possible</h2>
+<p>The following possibilities depend on the predictions named in each case. None of them has been shown.</p>
+<p><strong>Work messages (Predictions 2 and 3).</strong> Advice on writing may recommend being complete or being brief. If the predictions hold, length alone does not decide how far readers agree. Additions that serve one centre would not reduce agreement, and a short statement of the centre would raise it in messages with several possible centres. Whether the statement should come first or last is a separate question that the design above leaves open. An organization could test this at low cost by adding one line, "What matters most here", to handover notes and requests, and by comparing how often it has to ask again.</p>
+<p><strong>Public and medical notices (Predictions 3 and 5).</strong> A notice becomes longer when cautions are added. If added cautions divide readers without their noticing, a notice can become less reliable while each sentence in it is correct. Tests of notices could then include a step in which readers mark the most important sentence. Agreement on that mark would be a measure of a notice that is simple to obtain. Cautions needed for safety should not be removed on the strength of this hypothesis.</p>
+<p><strong>Conversational AI (Predictions 3, 5, and 6).</strong> Conversational AI systems can produce long answers at no effort to the user. If the predictions hold, part of the difficulty in using such answers may lie in the number of possible centres, apart from any errors. A system could state which part of its answer matters most. It could also ask one question about what matters to the user before it writes at length. Both changes can be compared with present behaviour by the measures in Sections 5 and 6.</p>
+<p><strong>Translation and summaries (Prediction 4).</strong> A translation can be correct in each sentence and move the centre. If readers who agree on the centre also agree on the feeling, a comparison of the parts marked by readers of the original and of the translation would reveal a shift that a check of each sentence misses.</p>
+<p><strong>Teaching and discussion (Predictions 6 and 7).</strong> If one question achieves more than a further explanation, and if it changes both sides, exercises in asking what matters to the other person would deserve a larger place. A dispute in which both sides keep adding reasons would be one setting for a test, limited to matters that carry no risk for the participants.</p>
+<p><strong>Measurement (Prediction 4).</strong> Studies that ask people to label texts usually record the label only. Recording the part that led to the label would show whether two readers disagree about the feeling or about the centre. The two kinds of disagreement call for different remedies.</p>
+
+<h2>8 If the predictions fail</h2>
+<p>A failure would be informative in each case. If versions 2, 3, and 4 divide readers equally and more than version 1, the amount of text matters, and the advice to be brief gains support. If long messages do not divide readers at all when the same message is lengthened, the association found in existing collections of texts more probably comes from the kind of content that people write at length. If a stated centre does not help, the problem more probably lies in the feelings expressed than in the choice of a main point. If an explanation works as well as a question, writers can continue to do what they do now, with better grounds.</p>
+<p>The following rules apply to a study that has enough participants and messages to detect a difference that would matter in practice, and in which the checks in Section 5.3 succeeded.</p>
+<ul class="lim">
+<li>Hypothesis 1 should be abandoned if Prediction 2 fails. If Prediction 2 holds and Prediction 3 fails, the choice of centre is not supported as the cause, and Rival C is the better explanation.</li>
+<li>Hypothesis 2 should be abandoned if agreement falls from version 1 to version 4 and Prediction 5 fails. If agreement does not fall, Hypothesis 2 has not been tested.</li>
+<li>Hypothesis 3 should be abandoned if Prediction 6 fails. If only Prediction 7 fails, Hypothesis 3 can stand, but the claim that the change occurs on both sides is not supported.</li>
+</ul>
+
+<h2>9 Limitations</h2>
+<p class="num">1. No experiment has been carried out. The practical suggestions in Section 7 are matters to be tested and not recommendations.</p>
+<p class="num">2. The search of the literature was limited. Studies that lengthened the same message and measured agreement among readers may exist without being known to the author.</p>
+<p class="num">3. The centre is measured by a mark or a sentence. A message can have two parts of equal weight, or none that matters to its writer, and the procedure then forces a choice.</p>
+<p class="num">4. The versions in Table 1 are artificial. Messages between people who know each other rest on a shared history, and Pollmann and Roos (2025) found no systematic misunderstanding there.</p>
+<p class="num">5. Agreement among readers is not the same as accuracy. Readers can agree and all be wrong about the writer. The first experiment measures agreement, and only the second brings in the writer.</p>
+<p class="num">6. A stated centre can be wrong or insincere. The experiments assume a writer who marks the centre honestly.</p>
+<p class="num">7. The examples are in English, and the hypotheses may hold differently in languages that place the main point elsewhere in a message.</p>
+
+<h2>10 Request</h2>
+<p>The author invites anyone with the means to test these predictions to do so, in whole or in part, and to change the materials where that improves them. No permission is needed. Results against the predictions are as welcome as results for them. Results, corrections, and earlier studies that answer the question can be sent as an Issue at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">https://github.com/dv9m59gnz8-cyber/wave-core-theory</a> .</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> Hypotheses and design for testing. No experiment was carried out.</p>
+<p><strong>Data.</strong> Section 2.2 used GoEmotions (<a href="https://github.com/google-research/google-research/tree/master/goemotions">https://github.com/google-research/google-research/tree/master/goemotions</a>) and Measuring Hate Speech (<a href="https://huggingface.co/datasets/ucberkeley-dlab/measuring-hate-speech">https://huggingface.co/datasets/ucberkeley-dlab/measuring-hate-speech</a>). The programs and result tables are in the folder <code>analysis/message-length-exploration</code> of the repository. The tabulation has not been checked by a person.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>Use of conversational AI.</strong> The author set the direction of the work and the three terms. The hypotheses were developed, and the text and the programs were written, with a conversational AI system (Claude), and they were checked only by conversational AI. The author does not read English and had not read this text when it was posted.</p>
+<p><strong>Literature.</strong> For the cited studies, the abstract, the relevant passage, or the bibliographic record was consulted, and not the full text in every case.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms in Section 3 and is preparing a book about them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>Licence.</strong> CC BY 4.0.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Chun, J., Sussman, H., Mangine, A., Kocaman, M., Sidorko, K., Koirala, A., McCloud, A., Eisenbeis, G., Akanwe, W., Gassama, M., Gonzalez Chirinos, E., Enright, A.-D., Dunson, P., Ng, T., von Rosenstiel, A., &amp; Idowu, G. (2026). <em>CEI: A benchmark for evaluating pragmatic reasoning in language models</em>. arXiv:2603.09993. <a href="https://arxiv.org/abs/2603.09993">https://arxiv.org/abs/2603.09993</a></p>
+<p>Clark, H. H., &amp; Brennan, S. E. (1991). Grounding in communication. In L. B. Resnick, J. M. Levine, &amp; S. D. Teasley (Eds.), <em>Perspectives on socially shared cognition</em> (pp. 127–149). American Psychological Association. <a href="https://doi.org/10.1037/10096-006">https://doi.org/10.1037/10096-006</a></p>
+<p>Demszky, D., Movshovitz-Attias, D., Ko, J., Cowen, A., Nemade, G., &amp; Ravi, S. (2020). GoEmotions: A dataset of fine-grained emotions. In <em>Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics</em> (pp. 4040–4054). <a href="https://doi.org/10.18653/v1/2020.acl-main.372">https://doi.org/10.18653/v1/2020.acl-main.372</a></p>
+<p>Eyal, T., Steffel, M., &amp; Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. <em>Journal of Personality and Social Psychology</em>, 114(4), 547–571. <a href="https://doi.org/10.1037/pspa0000115">https://doi.org/10.1037/pspa0000115</a></p>
+<p>Kennedy, C. J., Bacon, G., Sahn, A., &amp; von Vacano, C. (2020). <em>Measuring a hate speech spectrum with faceted Rasch item response theory and perspective-aware, explainable-by-design deep learning</em> (version 2, 2026; first posted under another title). arXiv:2009.10277. <a href="https://arxiv.org/abs/2009.10277">https://arxiv.org/abs/2009.10277</a></p>
+<p>Kruger, J., Epley, N., Parker, J., &amp; Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? <em>Journal of Personality and Social Psychology</em>, 89(6), 925–936. <a href="https://doi.org/10.1037/0022-3514.89.6.925">https://doi.org/10.1037/0022-3514.89.6.925</a></p>
+<p>Mekaru, M. (2026). <em>Wave-Core Theory (波核理論): Research materials</em> [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25514334">https://doi.org/10.5281/zenodo.25514334</a></p>
+<p>Nakamura, K., Tan, J. L., &amp; Yean, G. (2026). <em>Observational equivalence of LLM and human annotation</em>. arXiv:2609.22133. <a href="https://arxiv.org/abs/2609.22133">https://arxiv.org/abs/2609.22133</a></p>
+<p>Nisbett, R. E., Zukier, H., &amp; Lemley, R. E. (1981). The dilution effect: Nondiagnostic information weakens the implications of diagnostic information. <em>Cognitive Psychology</em>, 13(2), 248–277. <a href="https://doi.org/10.1016/0010-0285(81)90010-4">https://doi.org/10.1016/0010-0285(81)90010-4</a></p>
+<p>Pollmann, M. M. H., &amp; Roos, C. A. (2025). "I get u". People correctly interpret the tone of text messages and emails. <em>Computers in Human Behavior Reports</em>, 18, 100689. <a href="https://doi.org/10.1016/j.chbr.2025.100689">https://doi.org/10.1016/j.chbr.2025.100689</a></p>
+<p>Riordan, M. A., &amp; Trichtinger, L. A. (2017). Overconfidence at the keyboard: Confidence and accuracy in interpreting affect in e-mail exchanges. <em>Human Communication Research</em>, 43(1), 1–24. <a href="https://doi.org/10.1111/hcre.12093">https://doi.org/10.1111/hcre.12093</a></p>
+<p>Schmidt, T., Burghardt, M., &amp; Dennerlein, K. (2018). Sentiment annotation of historic German plays: An empirical study on annotation behavior. In <em>Proceedings of the Workshop on Annotation in Digital Humanities 2018</em> (pp. 47–52). <a href="https://ceur-ws.org/Vol-2155/schmidt.pdf">https://ceur-ws.org/Vol-2155/schmidt.pdf</a></p>
+</div>
+
+</body>
+</html>
