@@ -222,7 +222,7 @@ The author invites anyone with the means to test these predictions to do so, in 
 
 **Review.** The paper has not been peer reviewed.
 
-**Use of conversational AI.** The author set the direction of the work and the three terms. The hypotheses were developed, and the text and the programs were written, with a conversational AI system (Claude), and they were checked only by conversational AI. The author does not read English and had not read this text when it was posted.
+**How the work was made.** The author set the direction, supplied the three terms, and asked that whatever depends on measurement be written as predictions and procedures for others to test. A conversational AI system (Claude) combined the subject with the theory, worked out the hypotheses, and wrote the text and the programs. The hypotheses are predictions that arose in this way and are not findings. Text and programs were checked only by conversational AI. The author does not read English and had not read this text when it was posted.
 
 **Literature.** For the cited studies, the abstract, the relevant passage, or the bibliographic record was consulted, and not the full text in every case.
 

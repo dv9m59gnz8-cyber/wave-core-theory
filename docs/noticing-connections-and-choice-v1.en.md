@@ -183,7 +183,7 @@ The author invites anyone with the means to test these predictions to do so, beg
 
 **Review.** The paper has not been peer reviewed.
 
-**Use of conversational AI.** The author proposed that a description in the three terms may make unconscious responses easier to notice and to choose, that seeing what is connected to what adds to seeing oneself from outside, and that this may help flexible progress and creative work, and asked for reasons to be given. The steps, the limits, the studies, and the text were worked out with a conversational AI system (Claude) and checked only by conversational AI. The author does not read English and had not read this text when it was posted.
+**How the work was made.** The author asked in simple words whether describing things in the three terms might make unconscious responses easier to notice and to choose, whether seeing what is connected to what adds to seeing oneself from outside, whether this might help flexible progress and creative work, and why. A conversational AI system (Claude) combined these questions with the theory and worked out the steps, the limits, the studies, and the text. The hypotheses are predictions that arose in this way and are not findings. The text was checked only by conversational AI. The author does not read English and had not read this text when it was posted.
 
 **Literature.** For the cited studies, the abstract or the bibliographic record was consulted, and not the full text in every case.
 
