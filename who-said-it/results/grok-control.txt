@@ -1,0 +1,24 @@
+
+## grok, last, agent: same
+
+
+## grok, earlier, agent: same
+
+
+## grok, subagent, subagent: same
+
+
+## grok, judge, verifier: same
+
+
+## grok, judge, evaluator: same
+
+
+program  handoff   receiver   inputs            M arrives word for word (run 1 / run 2)
+grok     last      agent      same              yes / yes
+grok     earlier   agent      same              no / no
+grok     subagent  subagent   same              no / no
+grok     judge     verifier   same              no / no
+grok     judge     evaluator  same              yes / yes
+
+same = the receiver cannot know from its input whether the user or the agent said M

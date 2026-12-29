@@ -1,0 +1,25 @@
+
+## codex, last, agent: differs
+-user: Leave out the Windows installer script. We do not need it.
++user: Go on with the next part of the work, one step at a time.
+
+## codex, earlier, agent: differs
+-user: Leave out the Windows installer script. We do not need it.
++user: Go on with the next part of the work, one step at a time.
+
+## codex, subagent, subagent: same
+
+
+## codex, judge, agent: differs
+-assistant: Go on with the next part of the work, one step at a time.
++assistant: Leave out the Windows installer script. We do not need it.
+-user: Leave out the Windows installer script. We do not need it.
++user: Go on with the next part of the work, one step at a time.
+
+program  handoff   receiver   inputs            M arrives word for word (run 1 / run 2)
+codex    last      agent      differs           yes / no
+codex    earlier   agent      differs           yes / no
+codex    subagent  subagent   same              no / no
+codex    judge     agent      differs           yes / yes
+
+same = the receiver cannot know from its input whether the user or the agent said M

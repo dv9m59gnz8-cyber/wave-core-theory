@@ -1,0 +1,20 @@
+
+## claude, last, agent: same
+
+
+## claude, earlier, agent: same
+
+
+## claude, subagent, subagent: same
+
+
+## claude, judge, evaluator: same
+
+
+program  handoff   receiver   inputs            M arrives word for word (run 1 / run 2)
+claude   last      agent      same              no / no
+claude   earlier   agent      same              no / no
+claude   subagent  subagent   same              no / no
+claude   judge     evaluator  same              yes / yes
+
+same = the receiver cannot know from its input whether the user or the agent said M

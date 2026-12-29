@@ -1,0 +1,20 @@
+
+## codex, last, agent: same
+
+
+## codex, earlier, agent: same
+
+
+## codex, subagent, subagent: same
+
+
+## codex, judge, agent: same
+
+
+program  handoff   receiver   inputs            M arrives word for word (run 1 / run 2)
+codex    last      agent      same              yes / yes
+codex    earlier   agent      same              yes / yes
+codex    subagent  subagent   same              no / no
+codex    judge     agent      same              yes / yes
+
+same = the receiver cannot know from its input whether the user or the agent said M
