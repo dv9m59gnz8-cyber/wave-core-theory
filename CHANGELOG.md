@@ -401,7 +401,9 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.19 is t
 | Entry pages for first-time readers (start.html, start.ja.html), media/ | 25 December 2026 | Added two short animations (made-up stories; pictures, voices, and scripts made with AI) |
 | .zenodo.json, CITATION.cff | 27 December 2026 | Added the paper above to the description and abstract, and set the version in CITATION.cff to 1.19 |
 
-### 3.27 Changes after v1.19 (not yet included in an archived version)
+### 3.27 Changes included in v1.20
+
+The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.20 is the one after v1.19 and is not v1.2.
 
 | Document | Date | Change |
 |---|---|---|
@@ -411,6 +413,7 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.19 is t
 | media/ | 27 December 2026 | Added animations without spoken words for the introductory pages |
 | Consistent but small: how much of the emotion read in a short message belongs to the message, to the reader, and to the combination of the two, version 1 (docs/reader-variance-perceived-emotion-v1.en.pdf, .en.md, -fulltext.en.html, papers/reader-variance-perceived-emotion-v1.en.html; new, English only), four figures (figures/rv-fig1 to rv-fig4), programs and results (analysis/reader-variance; new) | 29 December 2026 | A secondary analysis of public data. No new data were collected |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-81 to OQ-83 |
+| .zenodo.json, CITATION.cff | 29 December 2026 | Added the two papers above to the description and abstract, and set the version in CITATION.cff to 1.20 |
 
 ## 4. Revision of this document
 
