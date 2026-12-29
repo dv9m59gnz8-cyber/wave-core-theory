@@ -442,6 +442,7 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | long-run-model/ (model.py, test_model.py, README.md; new) | 29 December 2026 | The model described in the paper above. MIT License |
 | [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) (separate repository; new) | 29 December 2026 | Plugin for Grok Build that applies the rules of the Spiral Gate to one file, GOAL.md. 31 tests; run in Grok Build 1.0.122 with scripted model replies. MIT License |
 | [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) 0.3.0 (separate repository) | 29 December 2026 | Also runs in Codex and Claude Code. The goal returns after the conversation is summarized, and a ledger shows the goal changes of several projects. 59 tests; run in Grok Build 1.0.122, Codex 0.180.0, and Claude Code 2.1.358 with scripted model replies. MIT License |
+| Which changes may become an AI agent's new goal? The Spiral Gate: rules, a reproducible program, and tests for others to run, version 1.1 (docs/spiral-gate-v1.en.pdf, .en.md, -fulltext.en.html, papers/spiral-gate-v1.en.html) | 29 December 2026 | New Section 12: the rules in Grok Build, Codex, and Claude Code, eight conditions for a correct record of agreement, the goal after a summary, and Prediction 5. The abstract, Section 13, and the declarations were adapted. The file names keep "v1" |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-93 to OQ-95 |
 
 ## 4. Revision of this document
