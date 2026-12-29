@@ -414,11 +414,19 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.20 is t
 | media/ | 27 December 2026 | Added animations without spoken words for the introductory pages |
 | Consistent but small: how much of the emotion read in a short message belongs to the message, to the reader, and to the combination of the two, version 1 (docs/reader-variance-perceived-emotion-v1.en.pdf, .en.md, -fulltext.en.html, papers/reader-variance-perceived-emotion-v1.en.html; new, English only), four figures (figures/rv-fig1 to rv-fig4), programs and results (analysis/reader-variance; new) | 29 December 2026 | A secondary analysis of public data. No new data were collected |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-81 to OQ-83 |
+| .zenodo.json, CITATION.cff | 29 December 2026 | Added the two papers above to the description and abstract, and set the version in CITATION.cff to 1.20 |
+
+### 3.28 Changes included in v1.21
+
+The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is the one after v1.20.
+
+| Document | Date | Change |
+|---|---|---|
 | Does a longer explanation divide its readers? Hypotheses, predictions, and tests for others to run, version 1 (docs/longer-explanation-divided-readers-v1.en.pdf, .en.md, -fulltext.en.html, papers/longer-explanation-divided-readers-v1.en.html; new, English only), an exploratory tabulation (analysis/message-length-exploration; new) | 29 December 2026 | Hypotheses and design for testing. No experiment was carried out |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-84 to OQ-86 |
 | Can naming what is connected to what turn an automatic response into a choice? Seven possibilities, the reasons proposed for them, and tests for others to run, version 1 (docs/noticing-connections-and-choice-v1.en.pdf, .en.md, -fulltext.en.html, papers/noticing-connections-and-choice-v1.en.html; new, English only) | 29 December 2026 | Hypotheses and design for testing. No experiment was carried out |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-87 to OQ-89 |
-| .zenodo.json, CITATION.cff | 29 December 2026 | Added the two papers above to the description and abstract, and set the version in CITATION.cff to 1.20 |
+| .zenodo.json, CITATION.cff | 29 December 2026 | Added the two papers above to the description and abstract, and set the version in CITATION.cff to 1.21 |
 
 ## 4. Revision of this document
 
