@@ -244,6 +244,16 @@ OQ-90 and OQ-91 are posed in Section 9 of [The Spiral Gate](docs/spiral-gate-v1.
 | OQ-91 | Does holding changes that come from the agent alone reduce unconfirmed changes of the goal, with fewer questions than one confirmation for each distinct change? | 2026-12-29 | *The Spiral Gate* |
 | OQ-92 | Do experts judge hypotheses worked out with the three terms to be testable more often than hypotheses worked out with three neutral questions, or without such questions? | 2026-12-29 | *How the documents are made* |
 
+### 2.22 Continuing with a dated record in three terms
+
+The following questions are posed in Sections 8 and 9 of [Asking again, or asking with three terms and a dated record?](docs/asking-again-or-with-a-record-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-93 | Do the three terms together with a dated record give more than the sum of what each gives alone, and more than neutral questions with the same instructions? | 2026-12-29 | *Asking again, or asking with three terms and a dated record?* |
+| OQ-94 | At what length does a dated record save tokens in actual systems that store unchanged text, and what does it lose in detail? | 2026-12-29 | *Asking again, or asking with three terms and a dated record?* |
+| OQ-95 | Do people who hold the three terms in mind, without giving them to the system, reach results of the same quality in fewer turns? | 2026-12-29 | *Asking again, or asking with three terms and a dated record?* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.

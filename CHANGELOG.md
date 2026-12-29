@@ -434,6 +434,14 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the two papers above and OQ-90 to OQ-92 |
 | .zenodo.json, CITATION.cff | 29 December 2026 | Added the four papers of this section to the description and abstract, and set the version in CITATION.cff to 1.21 |
 
+### 3.29 Changes after v1.21
+
+| Document | Date | Change |
+|---|---|---|
+| Asking again, or asking with three terms and a dated record? Predictions for one conversation, one year, and use by everyone, version 1 (docs/asking-again-or-with-a-record-v1.en.pdf, .en.md, -fulltext.en.html, papers/asking-again-or-with-a-record-v1.en.html; new, English only) | 29 December 2026 | Hypotheses and a cost model with assumed values (no measurement) |
+| long-run-model/ (model.py, test_model.py, README.md; new) | 29 December 2026 | The model described in the paper above. MIT License |
+| OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-93 to OQ-95 |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
