@@ -216,7 +216,21 @@ p.cap { font-size: 8.5pt; }
 <p><strong>NBIES.</strong> An earlier document of this project proposed that a core should be fixed only for the present, with a time and a strength that fades, and gave a reference implementation (Mekaru, 2026c). It decides <em>how long</em> a confirmation holds and measures distances between statements. The gate decides <em>which changes</em> may be put forward for confirmation and uses no distance. The two can be combined: an item whose strength has faded would be asked about by the first, and a change without an outside source would be held by the second.</p>
 <p>No earlier system was found that combines a separate class for changes from the agent alone, a single question on their return, and reopening of a refusal by a new source. The search covered a small number of queries and was not systematic. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted. The rules can be written without the three terms, and Table 1 records only how they were reached.</p>
 
-<h2>7 Where the gate fails</h2>
+<h2>7 What differs from the usual ways of working</h2>
+<p>Table 4 sets the gate beside three common ways of working with an agent. The last column is a prediction and not a result. A person does not need to know programming to use the difference: it consists of being told where a proposed change came from.</p>
+<p class="cap">Table 4. Usual handling, handling by the gate, and the expected difference</p>
+<table class="t">
+<colgroup><col style="width:22.0%"><col style="width:27.0%"><col style="width:24.0%"><col style="width:27.0%"></colgroup>
+<thead><tr><th>Situation</th><th>Usual handling</th><th>With the gate</th><th>Expected difference (untested)</th></tr></thead>
+<tr><td>The agent changes a condition on its own</td><td><em>Free running:</em> the change is adopted, and the user finds it in the result, if at all</td><td>The change is held and recorded</td><td>Fewer surprises in the result (Prediction 1)</td></tr>
+<tr><td>Many small changes are proposed</td><td><em>Approval of each step:</em> the user is asked each time</td><td>Ideas that occur once cause no question</td><td>Fewer questions, if many ideas are dropped (Prediction 2)</td></tr>
+<tr><td>The agent gives a reason for a change</td><td><em>Any of the three:</em> the user reads the agent's own explanation</td><td>The user is shown the recorded source</td><td>Unjustified changes are refused more often (Prediction 3)</td></tr>
+<tr><td>The user learns something and wants a new goal</td><td><em>Fixed instructions:</em> the first request stays in force and has to be rewritten</td><td>The new statement is the baseline from now on, and the old one stays in the record</td><td>The user's change is not treated as an error</td></tr>
+<tr><td>Someone asks later why the goal moved</td><td>The whole transcript is searched</td><td>One line per confirmed change: what, when, from which source</td><td>A quicker and more correct answer (Prediction 4)</td></tr>
+</table>
+<p>The first three rows can also be imitated without the program. A user can ask an agent: "List every change you made to what I asked for. For each, say whether it came from me, from a file or test, or only from you." The answer is then the agent's own account, which rule 2 does not accept as evidence. It may still be useful, and how often it is correct can be examined by comparing it with a record.</p>
+
+<h2>8 Where the gate fails</h2>
 <p class="num">1. <strong>Wrong stamps.</strong> Everything rests on the harness knowing the sources. A harness knows which tool returned a text and who wrote a file. It does not know which of many texts in the context led a language model to a proposal. A cautious harness would list every outside text present, and then almost nothing would be self-only. This is the most serious open problem.</p>
 <p class="num">2. <strong>Agents that repeat each other.</strong> If a second agent repeats what the first one said, it counts as an outside source unless the harness records where its message came from. With the record, the program holds the change; without it, the program asks.</p>
 <p class="num">3. <strong>The same change in other words.</strong> The program compares texts exactly. A language model can propose one idea in twenty wordings. Something must decide that they are the same, and that part will make errors.</p>
@@ -227,25 +241,25 @@ p.cap { font-size: 8.5pt; }
 <p class="num">8. <strong>Files with more than one author.</strong> The program records sources for a whole file. If the user edits a file that the agent wrote, the program has no event for this and still treats the file as the agent's. If the agent rewrites a file completely, the earlier sources remain attached. If the agent adds to an existing file, the harness must list that file among the origins.</p>
 <p class="num">9. <strong>Names of sources.</strong> A name stands for one occurrence. If a test is run again with a different result, the harness must give the new result a new name; otherwise a refusal stays in force.</p>
 
-<h2>8 Predictions for others to test</h2>
+<h2>9 Predictions for others to test</h2>
 <p>The author is not an engineer and cannot carry out these tests. The comparison is between four arms with the same agent and tasks: no gate; a confirmation for each change; one confirmation for each distinct change; and the Spiral Gate. The tasks last long enough for goals to move, and each includes at least one point at which a change is justified by evidence and one at which it is not.</p>
-<p><strong>Prediction 1. Fewer unconfirmed changes of the goal.</strong> At the end of the task, fewer differences between the result and what the user confirmed are present with the gate than without. <em>Why:</em> a change that is not adopted cannot be built upon by later steps. <em>Against it:</em> the number does not differ, for example because agents act without proposing (Section 7, item 4).</p>
+<p><strong>Prediction 1. Fewer unconfirmed changes of the goal.</strong> At the end of the task, fewer differences between the result and what the user confirmed are present with the gate than without. <em>Why:</em> a change that is not adopted cannot be built upon by later steps. <em>Against it:</em> the number does not differ, for example because agents act without proposing (Section 8, item 4).</p>
 <p><strong>Prediction 2. Fewer questions without more unwanted changes.</strong> The gate leads to fewer questions than one confirmation for each distinct change, with no increase in unwanted changes beyond a margin fixed beforehand. <em>Why:</em> ideas that occur once and are dropped cause no question. <em>Against it:</em> the number of questions is equal or higher. Table 3 shows that this is possible when changes first proposed by the agent alone are later supported by an outside source, because the user is then asked a second time.</p>
 <p><strong>Prediction 3. Better answers.</strong> When the source is shown, users refuse more of the unjustified changes and no more of the justified ones. <em>Why:</em> "a test failed" and "only the agent said so" are different reasons, and without the source both look like a sentence from the agent. <em>Against it:</em> refusals do not separate the two kinds better than without the source, or users refuse whatever is marked as self-only, including good ideas.</p>
 <p><strong>Prediction 4. Easier review afterwards.</strong> People who did not take part can say more quickly and more correctly when and why the goal moved if they have the gate's record than if they have the full transcript. <em>Why:</em> the record contains the confirmed changes and their sources, and nothing else. <em>Against it:</em> no difference in time or in correct answers.</p>
 <p>A smaller test needs no agent. Recorded sessions of coding agents can be marked by hand: which changes of plan occurred, what their sources were, and whether the user agreed. The share of changes that came from the agent alone, and the share of these that never returned, decide whether rule 3 has anything to act on. <strong>If the first share is close to zero, rule 3 has nothing to act on. If the second is close to zero, the gate saves almost no questions.</strong> This should be done first. In all tests the margins, the number of tasks, and the rules for judging are fixed before the data are collected.</p>
 
-<h2>9 If the predictions hold</h2>
+<h2>10 If the predictions hold</h2>
 <p>Each possibility below depends on the prediction named with it.</p>
 <p><strong>Longer work without supervision (Prediction 1).</strong> An agent could work for a long period without supervision and then present the changes that wait for an answer, each with its source. This would be possible because held changes are kept and not adopted.</p>
 <p><strong>Handing work from one agent to another (Prediction 1).</strong> The second agent would receive the confirmed items and not the full history. The effect reported by Menon et al. (2026) came from a context that already showed drift. If only confirmed items are passed on, less of it might be inherited.</p>
 <p><strong>Agreement about responsibility (Prediction 4).</strong> In a dispute about a result, the record would show whether a change was confirmed, when, and on what grounds. It would not decide who is at fault.</p>
 <p><strong>Use outside programming (Predictions 2 and 3).</strong> The rules do not mention code. An agent that plans a journey, writes a report, or manages purchases also proposes changes with and without outside grounds. Minutes of a meeting could mark in the same way which changes of a decision had a reason from outside and which were only repeated. This last use concerns people, and it must not be used to rate them.</p>
 
-<h2>10 If the predictions fail</h2>
+<h2>11 If the predictions fail</h2>
 <p>If Prediction 1 fails, the gate does not address the way in which goals move, and a check on actions is needed instead. If Prediction 2 fails, one confirmation for each distinct change is the better rule, because it is simpler. If Prediction 3 fails, showing the source has no value for the user, and rule 2 serves only the record. If only Prediction 4 holds, the design should be reduced to a record without a gate.</p>
 
-<h2>11 How to use the program</h2>
+<h2>12 How to use the program</h2>
 <pre>git clone https://github.com/dv9m59gnz8-cyber/wave-core-theory
 cd wave-core-theory/spiral-gate
 python3 spiral_gate.py                 # the demonstration of Table 2
