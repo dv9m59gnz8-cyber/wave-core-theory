@@ -27,6 +27,7 @@
 | v1.18 | 2026年12月25日 | [10.5281/zenodo.25620292](https://doi.org/10.5281/zenodo.25620292) | v1.17 の内容のうち，組織の六つの場面における三語の用い方の手引きと用紙の冊子を第1.2版（引き継ぎの節と用紙F4 の改め。実務の手引きの案であり，組織で一度も使われていない）に，三語が役に立たない場面と害になりうる場面の目録を第1.3版に改め，問いの帳に OQ-66 を加えたもの。新しい論文は無い。組織の用紙は，この版のものを使ってほしい |
 | v1.19 | 2026年12月27日 | [10.5281/zenodo.25665640](https://doi.org/10.5281/zenodo.25665640) | v1.18 の内容に，論文『緊張した顔は怒りと読まれるか――誤読が持続する二つの経路と，一つの問いの働きを調べる検証の設計』第1版（日英。先行研究の整理，仮説の提案，検証の設計であり，測定は未実施で，最初の仮説には直接の裏づけが無い），図17（日英），問いの帳の OQ-67 から OQ-69，入口のページの二つの短いアニメーション（作り話）を加えたもの |
 | v1.20 | 2026年12月29日 | [10.5281/zenodo.25744383](https://doi.org/10.5281/zenodo.25744383) | v1.19 の内容に，論文『Consistent but small: how much of the emotion read in a short message belongs to the message, to the reader, and to the combination of the two』第1版（英語のみ。公開データの再分析であり，三語の証拠ではない），図4点，プログラム，結果の表，論文『Can general readers understand Wave-Core Theory, and what might follow from understanding it?』第1版（英語のみ。未検証の仮説，理解の試験，検証の計画であり，データはない），図18から図20，応用の案とその限界のまとめ 第1版（英語のみ），問いの帳の OQ-70 から OQ-83を加えた |
+| v1.21 | 2026年12月29日 | [10.5281/zenodo.25749785](https://doi.org/10.5281/zenodo.25749785) | v1.20 の内容に，論文『Which changes may become an AI agent's new goal? The Spiral Gate: rules, a reproducible program, and tests for others to run』第1版（英語のみ。設計の提案であり，エージェントおよび利用者による検証は行っていない）とそのプログラム（spiral-gate/），文書『How the documents of this project are made』第1版（英語のみ。作業の方法の記述），論文『Does a longer explanation divide its readers?』第1版および論文『Can naming what is connected to what turn an automatic response into a choice?』第1版（いずれも英語のみ。仮説と検証の設計のみ），問いの帳の OQ-84 から OQ-92を加えた |
 
 保管の版の番号（v1.0，v1.1，v1.2）は，各文書の版（概要の第1.1版，プロンプトの第6版など）とは別のものである。文書ごとの版と保管の版との対応は [CHANGELOG.ja.md](CHANGELOG.ja.md) に示す。
 
@@ -63,6 +64,8 @@
 「緊張した顔は怒りと読まれるか」第1版（2026年12月25日。先行研究の整理，仮説の提案，検証の設計であり，測定は未実施である）と図17は，保管の版 v1.19 に収める。v1.19 は v1.18 の次の版であり，v1.1 とは別の版である。引用する場合は，版と日付を「第1版，2026年12月25日」，種別を［仮説の提案と検証の設計］とし，すべての版を指す DOI（10.5281/zenodo.25514334）を添える。
 
 「Consistent but small」第1版（2026年12月29日。公開データの再分析。英語のみ）とその図，プログラム，結果の表，および「Can general readers understand Wave-Core Theory, and what might follow from understanding it?」第1版（2026年12月27日。未検証の仮説と検証の計画。英語のみ）と図18から図20は，保管の版 v1.20 に収める。v1.20 は v1.19 の次の版であり，v1.2 とは別の版である。引用するときは，版と日付を，前者は「Version 1, December 29, 2026」，後者は「Version 1, December 27, 2026」とし，すべての版を指す DOI（10.5281/zenodo.25514334）を添える。
+
+「Which changes may become an AI agent's new goal?」，「How the documents of this project are made」，「Does a longer explanation divide its readers?」，「Can naming what is connected to what turn an automatic response into a choice?」の各第1版（2026年12月29日。英語のみ）は，保管の版 v1.21 に収める。v1.21 は v1.20 の次の版であり，v1.2 とは別の版である。引用するときは，版と日付を「Version 1, December 29, 2026」とし，すべての版を指す DOI（10.5281/zenodo.25514334）を添える。
 
 「組織の六つの場面における三語の用い方」第1.2版（2026年12月25日。実務の手引きの案であり，組織で一度も使われていない）と用紙の冊子，「三語が役に立たない場面と害になりうる場面の目録」第1.3版（2026年12月25日）は，保管の版 v1.18 に収める。v1.18 は v1.17 の次の版であり，v1.1 とは別の版である。引用する場合は，版と日付を，手引きでは「第1.2版，2026年12月25日」，目録では「第1.3版，2026年12月25日」とし，種別を，手引きでは［実務の手引きの案］，目録では［概念の分析］として，すべての版を指す DOI（10.5281/zenodo.25514334）を添える。用紙の冊子は，手引き 第1.2版の付録A（用紙F4 の短い形は付録E）として引用する。前の版を引用する場合は，その版を収めた保管の版の DOI を用いる（手引き 第1.1版と目録 第1.1版は v1.15，10.5281/zenodo.25615407，目録 第1.2版は v1.17，10.5281/zenodo.25617921）。
 
