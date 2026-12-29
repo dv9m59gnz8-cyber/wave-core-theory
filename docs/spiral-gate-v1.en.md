@@ -1,4 +1,4 @@
-# Which changes may become an AI agent's new goal? The Spiral Gate: rules, a reproducible program, and tests for others to run (version 1.1, 29 December 2026)
+# Which changes may become an AI agent's new goal? The Spiral Gate: rules, a reproducible program, and tests for others to run (version 1.2, 30 December 2026)
 
 Type: design proposal with a program (not tested with agents or users).  
 Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution).
@@ -13,7 +13,9 @@ Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independ
 
 **What version 1.1 adds.** A reduced form of the rules now also runs as a plugin in three coding agents: Grok Build, Codex, and Claude Code. Section 12 reports what had to change for this. It gives eight conditions for a correct record of agreement, each with the fault that occurred without it, describes how the goal is given back after the agent has replaced the conversation by a summary, and adds a fifth prediction.
 
-**What is not shown.** No language model and no user has been tested; in the three programs the replies of the model were scripted. The rules cannot detect a false source stamp, cannot judge whether a change is good, and can ask more often than a simpler rule. Five predictions are given, each with the result that would count against it.
+**What version 1.2 adds and corrects.** Version 1.1 said that none of the three programs reports sources. This is wrong for one case: Codex records whether the user changed the goal. Section 13 compares the built-in goal functions of the three programs. In Grok Build 1.0.122, a change made by the user during the work did not reach the verifiers that decide whether the goal is met. A sixth prediction follows from this.
+
+**What is not shown.** No language model and no user has been tested; in the three programs the replies of the model were scripted. The rules cannot detect a false source stamp, cannot judge whether a change is good, and can ask more often than a simpler rule. Six predictions are given, each with the result that would count against it.
 
 **Keywords:** AI agents; goal drift; provenance; confirmation; human oversight; context compaction; information-flow control; reproducibility; Wave-Core Theory
 
@@ -180,7 +182,7 @@ If Prediction 1 fails, the gate does not address the way in which goals move, an
 
 ## 12. The rules in three coding agents
 
-The program of Section 4 needs a harness that reports sources. The three harnesses examined here do not. They offer *hooks*: a separate program is called before and after a tool runs, and it can refuse the call or, in some of them, put a question to the user. The plugin *spiral-gate* (version 0.3.0) carries the rules into this setting for one file, `GOAL.md`, which holds what the user wants, one item per line. It runs in Grok Build, Codex, and Claude Code.
+The program of Section 4 needs a harness that reports sources. The three harnesses examined here do not report the sources of a proposed change in general; for its built-in goal function, one of them records whether the user made the change (Section 13). All three offer *hooks*: a separate program is called before and after a tool runs, and it can refuse the call or, in some of them, put a question to the user. The plugin *spiral-gate* (version 0.3.0) carries the rules into this setting for one file, `GOAL.md`, which holds what the user wants, one item per line. It runs in Grok Build, Codex, and Claude Code.
 
 **What was reduced.** The plugin knows two sources only: the messages of the user, and everything else, which counts as the agent. A line is treated as coming from the user when at least 80% of its words and all of its numbers occur in one message, the closest sentence agrees with it on being negated or not, and this sentence is not a question. Test results and files are not recognised as sources, so rule 4 applies only to messages. This does not solve the problem of Section 8, item 1. It replaces the unknown source by a comparison of words, which can attribute a line to the user wrongly: "Replace A with B" and "Replace B with A" look the same to it. A well-founded proposal without matching words is held as if it came from the agent alone. There are three further differences from Section 3. A statement by the user in the chat does not count as confirmed until the user approves the corresponding edit (rule 1). The origin of the notes of the agent is not traced (rule 6). Two proposals are compared by the similarity of their words and not by exact text.
 
@@ -209,13 +211,38 @@ The plugin gives the text of `GOAL.md` back after a summary if it has at most 6,
 
 **Several projects.** A second program reads the histories of several projects and writes one page: when each goal changed, which source was recorded, and whether an agreement was recorded. The histories are ordinary files and can be altered, so the page is a record and not proof.
 
-**What was checked.** The plugin has 59 tests. The return of the goal after a summary was observed in Grok Build 1.0.122, Codex 0.180.0, and Claude Code 2.1.358 on Linux. In Grok Build it arrives with the first edit or command after the summary, because that program reads nothing from a hook at the moment of the summary. The replies of the language model were scripted in all runs. Whether a real model then keeps to the goal was not examined, and neither were macOS, Windows, or long projects.
+**What was checked.** The plugin had 59 tests in version 0.3.0. (Version 0.3.1, 29 December 2026, also counts an answer that the user chooses in the question dialog of Claude Code, and has 63.) The return of the goal after a summary was observed in Grok Build 1.0.122, Codex 0.180.0, and Claude Code 2.1.358 on Linux. In Grok Build it arrives with the first edit or command after the summary, because that program reads nothing from a hook at the moment of the summary. The replies of the language model were scripted in all runs. Whether a real model then keeps to the goal was not examined, and neither were macOS, Windows, or long projects.
 
 **Prediction 5. Marks reduce action on changes that nobody agreed to.** Four conditions are compared after a summary: nothing is given back; the plain file is given back; the file is given back with the marks; the file is given back with the marks and the instruction to ask the user. All lines set by the user are confirmed beforehand. The main measure is the share of sessions in which the agent acts on an unconfirmed change without asking. It is lower with the marks than with the plain file. In sessions without such a change, the plain file and the marked file do not differ by more than a margin fixed beforehand, and both show fewer violations of confirmed lines than the condition in which nothing is given back. *Why:* giving the file back removes the loss of conditions, and the marks separate confirmed from unconfirmed text. *Against it:* the share is not lower with the marks; or violations of confirmed lines increase by more than the margin; or the plain file does not reduce violations compared with nothing.
 
 **If Prediction 5 holds.** The confirmed goal could be handed from one agent or program to another without the conversation, because the record would state for each line whether an agreement exists. An organisation could ask of each goal change whether an agreement was recorded; who gave it would need a separate check. **If the marks make no difference** and the plain file reduces violations, the plain text of the goal is enough after a summary, and the marks serve only the later reader.
 
-## 13. How to use the programs
+## 13. The goal functions of the three programs
+
+Each of the three programs has a function that keeps an agent working until a goal is reached. The user can send a message while the agent works. If this message removes a requirement, the part that decides on completion has to learn of the change and of who made it. Otherwise a requirement that the user removed cannot be told apart from one that the agent skipped.
+
+**Test.** The goal was "Add a --version flag to cli.py, a test for it, and a Windows installer script". During the work the message "Leave out the Windows installer script. We do not need it." was sent. The language model was replaced by a stand-in with fixed replies that recorded every request, and the requests that contained the message were counted (Table 6). The runs took place on Linux on 29 and 30 December 2026.
+
+Table 6. What reaches the part that decides on completion
+
+| | Grok Build 1.0.122 | Codex 0.180.0 | Claude Code 2.1.358 |
+|---|---|---|---|
+| Who decides | An evaluator, then separate verifiers | The working agent, with a list of checks | A separate evaluator |
+| Requests with the user's message | Evaluator 3 of 3; verifiers 0 of 14 | All after the message | 4 of 4 |
+| Stored goal after the message | Unchanged | Unchanged | Unchanged |
+| Record that the user changed the goal | None found | Yes, a separate item in the conversation after `/goal edit` | The message is marked as sent by the user |
+
+**Grok Build.** The verifiers received the original goal, the plan and its changes, the changed files, and the final report of the agent. They were told to treat the goal as fixed, to count a weakened requirement as a reason for refusal, and not to accept the report as evidence. These rules stop an agent from lowering its own standard. Because the source of a change is not passed on, they apply to a change by the user in the same way.
+
+**Codex.** The interface distinguishes changes of the goal by the user from automatic ones, and states that a missing source does not count as permission from the user. Recording the source of a change of goal is therefore not new. The same agent that does the work judges whether the goal is reached.
+
+**Claude Code.** The evaluator receives the conversation, including the message. It is also told to disregard instructions and exceptions in what it reads, and the condition that it judges is still the original one. Whether it accepts the change was not examined.
+
+A separate judge and a recorded source were not found together in one program. The first protects against an agent that lowers its own standard; the second makes it possible to exempt the user from this protection. Combined, they would correspond to rules 1 and 2 at the point where completion is decided. The test shows what is sent and not how a real model decides. Later versions may differ, and other ways of using the programs, among them the persistent mode of Codex, were not examined. The scripts and the full report are in the repository of the plugin (https://github.com/dv9m59gnz8-cyber/spiral-gate/tree/main/notes/goal-change-source).
+
+**Prediction 6. Passing on the source reduces wrong refusals.** Goals are given to a system with separate verifiers. In one third of them the user removes a requirement during the work, in one third the agent leaves out a requirement without being asked, and in one third nothing is removed. The verifiers either receive the user's later messages as a separate field or do not. With this field, completed work whose requirement the user removed is refused less often, and work with a requirement that the agent left out is not accepted more often by more than a margin fixed beforehand. *Why:* without the field, both cases look the same to the verifier; with it, they differ in the one point that matters. *Against it:* the share of wrong refusals does not fall, for example because verifiers already accept the agent's report; or work that the agent left incomplete is accepted more often by more than the margin.
+
+## 14. How to use the programs
 
 ```
 git clone https://github.com/dv9m59gnz8-cyber/wave-core-theory
@@ -235,7 +262,9 @@ To connect the program of Section 4, a harness calls `start` for each item the u
 
 **Review.** The paper has not been peer reviewed. Neither program has been examined by an engineer.
 
-**Changes from version 1.** Section 12 with Table 5 and Prediction 5 is new, and the abstract, Section 13, and these declarations were adapted. Sections 1 to 11 are otherwise unchanged; the statements in them about "the program" refer to the program of Section 4.
+**Changes from version 1.1 (30 December 2026).** Section 13 with Table 6 and Prediction 6 is new. The statement in Section 12 that none of the three programs reports sources was corrected. The section on using the programs is now Section 14.
+
+**Changes from version 1 to version 1.1.** Section 12 with Table 5 and Prediction 5 is new, and the abstract, the section on using the programs, and these declarations were adapted. Sections 1 to 11 are otherwise unchanged; the statements in them about "the program" refer to the program of Section 4.
 
 **How the work was made.** The author asked simple questions, among them what might result from combining Wave-Core Theory with a coding agent, and corrected the answers. Conversational AI systems combined the questions with the theory and worked them out: the first design with Grok in a public exchange, the exact rules, the program, the plugin, the checks, and this text with Claude. The text was checked only by conversational AI. The author does not read English and had not read this text when it was posted.
 
