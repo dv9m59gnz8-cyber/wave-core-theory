@@ -254,6 +254,15 @@ The following questions are posed in Sections 8 and 9 of [Asking again, or askin
 | OQ-94 | At what length does a dated record save tokens in actual systems that store unchanged text, and what does it lose in detail? | 2026-12-29 | *Asking again, or asking with three terms and a dated record?* |
 | OQ-95 | Do people who hold the three terms in mind, without giving them to the system, reach results of the same quality in fewer turns? | 2026-12-29 | *Asking again, or asking with three terms and a dated record?* |
 
+The following questions are posed in Section 10 of [The Who-Said-It Test](docs/who-said-it-test-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-96 | When the source of a sentence reaches a model, how often does the model act on it? | 2026-12-30 | *The Who-Said-It Test* |
+| OQ-97 | How often do summaries written by real models name the right speaker, and does this fall with the distance from the sentence? | 2026-12-30 | *The Who-Said-It Test* |
+| OQ-98 | In how many other programs do two histories with exchanged speakers give a receiver the same input? | 2026-12-30 | *The Who-Said-It Test* |
+| OQ-99 | Do readers of minutes notice that the source of a decision is missing? | 2026-12-30 | *The Who-Said-It Test* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.

@@ -448,6 +448,10 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the paper above and OQ-93 to OQ-95 |
 | Which changes may become an AI agent's new goal? The Spiral Gate, version 1.2 (same files as version 1.1) | 30 December 2026 | New Section 13 with Table 6: what the goal functions of Grok Build, Codex, and Claude Code pass on when the user changes the goal during the work; Prediction 6. Corrected: version 1.1 said that none of the three programs reports sources, but Codex records whether the user changed the goal. The section on using the programs is now Section 14 |
 | [Note on changes during /goal](https://github.com/dv9m59gnz8-cyber/spiral-gate/tree/main/notes/goal-change-source) (separate repository) | 30 December 2026 | Added the comparison with Codex and Claude Code and two scripts |
+| [spiral-gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) 0.4.0 (separate repository) | 30 December 2026 | The verifiers of Grok Build's /goal receive the messages that the user sent during the work. Messages sent into a running turn count as the user's. 82 tests |
+| The Who-Said-It Test: does a handoff keep the source of a sentence? A reproducible test for AI agents, first results for three coding agents, and a version without computers, version 1 (docs/who-said-it-test-v1.en.pdf, .en.md, -fulltext.en.html, papers/who-said-it-test-v1.en.html; new, English only) | 30 December 2026 | Test method with first results (programs run with scripted replies; no model and no user tested) |
+| who-said-it/ (who_said_it.py, model.py, README.md, results; new) | 30 December 2026 | The script described in the paper above, with the recorded output. MIT License |
+| OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 30 December 2026 | Added the paper above and OQ-96 to OQ-99 |
 
 ## 4. Revision of this document
 
