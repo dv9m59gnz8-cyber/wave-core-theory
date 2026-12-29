@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Can naming what is connected to what turn an automatic response into a choice? Seven possibilities, the reasons proposed for them, and tests for others to run</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) Noticing, connection, and choice</span>
+<span class="hr">Hypotheses and design, version 1, 2026-12-29</span>
+
+<h1>Can naming what is connected to what turn an automatic response into a choice?<br>Seven possibilities, the reasons proposed for them, and tests for others to run</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 29 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Question.</strong> Much everyday behaviour is repeated in the same settings, and some of it occurs without a decision. Advice on self-control often recommends looking at oneself from outside. This paper asks whether something further is needed: seeing which cue, which priority, which response, and which effect on another person are connected.</p>
+<p><strong>Proposal.</strong> The three terms core, resonance, and projection ask a person to write down separately what came out, what may have been given priority, and what changed on each side, and then to state the connections. The paper proposes a chain of four steps from this separation to a state in which more than one response is available. It derives seven possibilities, among them noticing a response earlier, changing the form of a plan while keeping its aim, and finding new combinations in creative work. A reason is given for each.</p>
+<p><strong>Limits set in advance.</strong> Research shows that attention to oneself, giving reasons, and putting thoughts into words can also do harm. The paper names six limits: four conditions under which the opposite effect is expected, one in which no effect may follow, and the risk of stating connections that do not exist.</p>
+<p><strong>Tests.</strong> Three studies are described; they test some of the seven possibilities and not all. They compare the three terms with neutral words, with looking from outside, with if-then plans, with a diary of cues, and with a free diary. For each of six predictions the result that would count against it is stated.</p>
+<p><strong>Status.</strong> Nothing in this paper has been tested. It is not a treatment and is not a method for people in distress.</p>
+<p><strong>Keywords:</strong> habit; automatic response; noticing; choice; self-distancing; creativity; functional fixedness; analogy; hypothesis; preregistration</p>
+</div>
+
+
+<h2>1 The question</h2>
+<p>Diary studies found that about 45% of everyday behaviours tended to be repeated in the same place almost every day (Neal et al., 2006). Many such responses are useful, and a person could not decide on each of them. Some are unwanted. A sharp reply, a promise made before the calendar has been checked, or the same solution to every new problem may occur although nothing prevented another response.</p>
+<p>Three things can be missing in such a case. The person may not notice the response while it is under way. The person may notice it and see no other response. Or the person may not know what the response is connected to: which cue sets it off, what it protects, and what it does to other people.</p>
+<p>Advice to look at oneself from outside addresses the first of these. The author's expectation is that it does not by itself address the third. A person can see from outside that a sharp answer was given and still not see that it follows a particular cue, that it serves a particular priority, and that it changes the next message. This paper states that expectation as hypotheses that can fail.</p>
+<p>The word "unconscious" is avoided in the hypotheses, because people have limited access to the processes behind their own behaviour. In a well-known review, Nisbett and Wilson (1977) concluded that reports about such processes often rest on general beliefs about what causes behaviour, and not on observation. The claim here is narrower. A <em>connection</em> means a statement such as "after cue A, response B follows, and then C happens to the other person". A connection can be written down before it is checked, and records can show it to be wrong. The question is whether people come to state more connections that hold.</p>
+
+<h2>2 The terms</h2>
+<p>The three terms belong to Wave-Core Theory, a set of terms for describing situations proposed by the author (Mekaru, 2026).</p>
+<ul class="lim">
+<li><strong>Core.</strong> The core is the present central axis of a person or a thing.</li>
+<li><strong>Resonance.</strong> Resonance is the mutual action of cores on one another, through which a change arises in each.</li>
+<li><strong>Projection.</strong> Projection is what comes out. It includes words, actions, and how a thing appears.</li>
+</ul>
+<p>Applied to a small event, the terms ask three questions. What came out, in words or actions that another person could have seen? What may I have been giving priority to? What changed in me, and what changed in the other? The answer to the second question is an inference, including when it concerns oneself. Table 1 gives an example.</p>
+<p class="cap">Table 1. One event written in three ways. The example is made up.</p>
+<table class="t keep">
+<colgroup><col style="width:14.8%"><col style="width:16.1%"><col style="width:17.9%"><col style="width:51.2%"></colgroup>
+<thead><tr><th class="nw"></th><th>Diary</th><th>View from outside</th><th>Three terms with connections</th></tr></thead>
+<tr><td class="nw">Text</td><td>"I snapped at a colleague again. I was tired."</td><td>"Someone at a desk reads a message and writes a sharp reply."</td><td>Projection: "Do it yourself, then." Possible core: finishing before six o'clock. Change in me: I stopped reading the later messages. Change in the other: the next question went to someone else. Connection (open, seen once): a request after five o'clock may be followed by a sharp reply, and the reply may be followed by questions going elsewhere.</td></tr>
+<tr><td class="nw">What it adds</td><td>A cause that is general</td><td>Distance</td><td>A cue, a priority, and a consequence, each of which can be checked</td></tr>
+</table>
+<p>The terms are not required for this purpose. Other words can ask the same questions, and Section 6 includes a condition with neutral words. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted.</p>
+
+<h2>3 The proposed chain</h2>
+<p>The chain has four steps. Each can fail, and a failure at one step stops the rest.</p>
+<p><strong>Step 1. Separating.</strong> The event is divided into what came out, what may have been given priority, and what changed. <em>Reason:</em> everyday descriptions often do not distinguish these parts. "I was angry" can refer to an action, a state, or a judgement. The assumption, for which no study is cited here, is that parts that are not distinguished are harder to change one at a time.</p>
+<p><strong>Step 2. Connecting.</strong> The parts are joined again in an explicit statement with a cue. <em>Reason:</em> habits are described in research as responses activated by cues in the context in which they were repeated (Neal et al., 2006). If this is so, knowing the cue is more useful than knowing the feeling, because the cue can be watched for.</p>
+<p><strong>Step 3. Noticing at the time.</strong> The stated connection is met again, and the person recognizes the cue or the beginning of the response before it is complete. <em>Reason:</em> in diary studies and an experiment, Quinn et al. (2010) found that strong habits were controlled best by watching for the unwanted response. In that work the response itself was watched, and the benefit was attributed to stronger inhibition. That watching for the cue has the same benefit, and that it leads to other responses and not only to stopping, are assumptions of this paper.</p>
+<p>Two lines of earlier work are close to Steps 2 and 3. Behaviour therapy has long recorded what precedes and what follows an unwanted response, and habit reversal trains people to become aware of the response and its beginnings (Azrin &amp; Nunn, 1973). This part of the proposal is not new. Verhoeven et al. (2014) asked participants to keep a diary of the cues of their unhealthy snacking for a week. Snacking decreased whether or not an if-then plan was added. Recording cues may therefore be sufficient, and the additional questions about priority and effect on others must show a benefit beyond it.</p>
+<p><strong>Step 4. More than one response.</strong> With the priority written separately from the response, the person can ask what else would serve the same priority. <em>Reason:</em> as long as the two are not distinguished, giving up the response seems to mean giving up the priority. Once they are separate, several responses can serve one priority. In Table 1, "I will look at this tomorrow at nine" protects finishing before six as well as the sharp reply did. This reason has a limit. According to Neal et al. (2006), a habit, once formed, does not depend on an active goal. For a strong habit there may be no present priority to find, and a stated priority may be a later explanation. Step 4 is therefore expected mainly for responses that still serve an aim.</p>
+<p>The state after Step 4 is what the author calls being able to choose. It has an observable side: at the time of the event the person can name at least two responses, and across events the response is not always the same. Being able to choose does not mean choosing well, and it includes choosing the usual response.</p>
+<p><strong>Difference from looking from outside.</strong> Self-distancing changes the standpoint from which an event is viewed. Kross and Ayduk (2011) describe how it can help people reflect on negative experiences without becoming more upset. It does not ask for a cue, a priority, or an effect on the other person. The two can be combined. The proposal here is that distance helps a person notice that a response occurs, and connection states its cue, its priority, and its effect, and that Step 4 depends mainly on the second.</p>
+
+<h2>4 Seven possibilities and why they might occur</h2>
+<p>Each possibility is stated with its reason and with an observation that would speak against it.</p>
+<p><strong>4.1 A response is noticed earlier.</strong> People might notice an automatic response before it is complete, and not only afterwards. <em>Why:</em> a written connection names the cue, and the cue comes first in time. <em>Against it:</em> people who have written connections report noticing no earlier than people who kept a diary.</p>
+<p><strong>4.2 More than one response becomes available.</strong> People might name a second and a third response at the time of the event. <em>Why:</em> a priority written apart from its usual response can be served in other ways. <em>Against it:</em> the number of responses named for a new event does not differ from that of people who only looked from outside.</p>
+<p><strong>4.3 Plans can be changed without being abandoned.</strong> When a plan meets an obstacle, people might change its form sooner and keep its aim. <em>Why:</em> a plan is a projection, and the aim it serves is nearer to a core. When the two are written separately, a change of form no longer looks like a loss of the aim. The same separation shows when the aim itself has changed, which is a different case and calls for a different decision. <em>Against it:</em> people who have separated aim and form hold on to a failing form as long as others do.</p>
+<p><strong>4.4 New combinations in creative work.</strong> Two routes are proposed. The first is separation. A thing is usually seen together with its use, and this blocks other uses. In a study by McCaffrey (2012), people trained to describe the parts of an object without reference to their use solved 67% more problems of this kind than people without the training. Asking what a thing appears to be, separately from what it is for, may be a similar operation; this has not been tested. The second is connection. Comparing two cases makes their common structure easier to see and to use in a third case (Gentner et al., 2003). A description that always asks for the same three parts makes unlike cases comparable: a conversation, a piece of music, and a machine can be compared by what is kept, what comes out, and what changes on each side. <em>Against it:</em> ideas produced after such descriptions are judged no more original and no more useful than ideas produced after free description for the same length of time.</p>
+<p><strong>4.5 One's own part in an exchange becomes visible.</strong> In a repeated quarrel or misunderstanding, people might see what their own response sets off. <em>Why:</em> the definition of resonance requires a change on each side, so the description is incomplete until one's own change and one's own effect have been written. A description of the other person alone is therefore incomplete in these terms. This does not mean that both sides are equally responsible. The description is not suitable where one person threatens, controls, or harms the other. <em>Against it:</em> the share of statements about one's own contribution does not rise, or it rises together with unjustified self-blame.</p>
+<p><strong>4.6 Effects at a distance are considered earlier.</strong> In a family, a team, or a project, people might ask sooner who else will be affected. <em>Why:</em> a connection that ends in a change in another person invites the question of what follows from that change. <em>Against it:</em> the people named as affected are the same as those named without the description.</p>
+<p><strong>4.7 What was noticed once is used again elsewhere.</strong> Something noticed at work might be recognized at home or in a creative task. <em>Why:</em> the connection is written in general parts and not only in the details of the event, and comparing cases with a common structure has been found to help transfer (Gentner et al., 2003). Describing a single event in general parts may not be enough. <em>Against it:</em> the gain is limited to the kind of event that was practised.</p>
+<p>The possibilities depend on each other in one respect. If 4.1 and 4.2 fail, there is little reason to expect the rest, except for 4.4, which does not require noticing a habit.</p>
+
+<h2>5 When no benefit, or the opposite, is to be expected</h2>
+<p>Noticing is not always an advantage. The following conditions are stated beforehand, so that they cannot be added later to explain a failure.</p>
+<p><strong>5.1 Practised skills.</strong> Attention to the steps of a practised movement can disturb it (Beilock &amp; Carr, 2001). A player in the middle of a piece should not describe the parts of the movement. The proposal is limited to description before or after the activity.</p>
+<p><strong>5.2 Problems solved by sudden insight.</strong> Schooler et al. (1993) found that putting one's thinking into words interfered with solving insight problems. This finding speaks directly against 4.4 if the description is made during the search for an idea. The evidence is mixed: Gilhooly et al. (2010) found that verbalizing did not affect insight problems differently from other problems, and that it impaired spatial problems more than verbal ones. The proposal is therefore limited to describing the material before the search or the result after it, and Study 2 tests the difference.</p>
+<p><strong>5.3 Matters of taste.</strong> People who analysed the reasons for their preferences made choices that agreed less with expert judgement (Wilson &amp; Schooler, 1991). Where a feeling is a good guide, writing down a priority may replace it with one that is merely easy to state.</p>
+<p><strong>5.4 Low mood.</strong> Attention directed to oneself goes together with negative mood on average (Mor &amp; Winquist, 2002). An earlier paper in this project withdrew a form for people to use alone on their own central axis, because it could do harm. The same reason applies here. Nothing in this paper is offered for use by people in low mood or distress, alone or with others, and the terms are not to be applied to another person's suffering. A person whose low mood persists should speak to a doctor or another qualified professional.</p>
+<p><strong>5.5 Influence from others.</strong> The author had expected that people who are aware of their own core are less easily swayed. Reid et al. (2019) found that affirming one's own values did not reduce the tendency to follow the amounts that others ate or drank. Affirming values is not the same as noticing a connection, but the result is a reason not to expect that awareness alone changes behaviour.</p>
+<p><strong>5.6 Connections that do not exist.</strong> A method that asks for connections will produce them, including false ones. Two events that followed each other once can be written as cause and effect. This is the most serious objection to the proposal, since a false connection that feels like an insight is harder to correct than no connection. Three rules follow for the studies. A connection is written with a cue that another person could observe. It is counted as open until it has been met again on at least a few occasions, including occasions on which it could have failed. And the statement "I see no connection" is always an allowed answer. Study 3 measures false connections directly.</p>
+
+<h2>6 Tests</h2>
+<h3>6.1 Study 1: noticing and choosing</h3>
+<p>Adults without current distress choose one small and harmless habit, such as answering messages at once or saying yes to requests before checking the calendar. They are divided at random into six groups, which spend the same time on writing each day for two weeks.</p>
+<p class="num">1. <strong>Three terms.</strong> Core, resonance, projection, and one connection.</p>
+<p class="num">2. <strong>Neutral words.</strong> The same questions, including one connection, with the words aim, interaction, and output.</p>
+<p class="num">3. <strong>Outside view.</strong> The event is described as an observer would see it.</p>
+<p class="num">4. <strong>If-then plan.</strong> "If this cue occurs, I will do that." Plans of this kind had a medium-to-large effect on reaching goals in a review of 94 tests (Gollwitzer &amp; Sheeran, 2006).</p>
+<p class="num">5. <strong>Diary.</strong> Free description.</p>
+<p class="num">6. <strong>Cue diary.</strong> Only the cue and the response are recorded.</p>
+<p>Signals sent at random times ask whether the response has just occurred, whether it was noticed before, during, or after, what else the person could have done, and what the person did. At the end, everyone reads descriptions of new events, some of the kind practised and some of a different kind, and writes down what they could do. The first set tests 4.2 and the second tests 4.7. Judges who do not know the groups count responses that differ in kind.</p>
+<p><strong>Prediction 1.</strong> Groups 1 and 2 notice the response before it is complete more often than groups 3 and 5. No prediction is made for groups 4 and 6, because an if-then plan and a cue diary also name a cue. <em>Against it:</em> no difference larger than the smallest effect fixed beforehand, or a difference in the other direction.</p>
+<p><strong>Prediction 2.</strong> Groups 1 and 2 name more kinds of response to new events than groups 3, 4, 5, and 6. The comparisons with groups 4 and 6 matter most. Group 6 shows whether the additional questions add anything to recording cues. Group 4 is of interest because an if-then plan ties one response to one cue. It may change behaviour more and widen choice less. <em>Against it:</em> any of the comparison groups names as many or more.</p>
+<p><strong>Prediction 3.</strong> Groups 1 and 2 do not differ by more than a margin fixed beforehand. The mechanism in Section 3 lies in the questions and not in the words, so this is what the author's own reasoning implies. <em>Against it:</em> one group does better. A better result for group 1 would be a first indication that the terms themselves contribute. A better result for group 2 would be a reason to drop them for this purpose.</p>
+<p>Mood and self-blame are measured each day. People with current distress are screened out by a standard questionnaire and are told where to find help. The study stops for a person whose mood falls by an amount set beforehand, and a qualified person contacts them. A group whose average mood is lower than that of the diary group by more than a margin fixed beforehand counts as evidence of harm, whatever the other results.</p>
+<h3>6.2 Study 2: creative tasks</h3>
+<p>Participants receive two kinds of task: problems that are usually solved by sudden insight, and open tasks such as designing a use for a given object or a plan for an event. They describe the material in one of three ways (by the three questions of Section 2, freely, or not at all) and at one of two times (before the search for ideas, or during it). The group without description has no time of description, so there are five conditions. Total working time is equal, the time spent describing is recorded, and verbal and spatial problems are balanced.</p>
+<p><strong>Prediction 4.</strong> For open tasks, describing the material before the search by the three questions leads to ideas judged more original, with no loss of usefulness, than free description. <em>Against it:</em> no difference larger than the smallest effect fixed beforehand, or a loss of usefulness.</p>
+<p><strong>Prediction 5.</strong> For insight problems, describing during the search lowers the number solved, whichever way it is done. <em>Against it:</em> no loss. The limit in Section 5.2 would then be unnecessary.</p>
+<h3>6.3 Study 3: true and false connections</h3>
+<p>Participants read a constructed record of thirty days in the life of an imaginary person. The record contains a small number of real connections, built in by the experimenters, and a number of events that occur together only by chance. One group works with the three questions and the rules of Section 5.6, one with the three questions without the rules, and one with free notes. Because the true connections are known, both the connections found and the connections invented can be counted.</p>
+<p><strong>Prediction 6.</strong> The three questions raise the number of true connections found. Without the rules they raise the number of false ones as well, and with the rules they do not. <em>Against it:</em> true connections do not increase, or false connections increase under the rules as well. In the second case the method should not be recommended. The rules may also make people more cautious and so lower true and false connections together. The analysis therefore separates the ability to distinguish true from false connections from the general readiness to report one.</p>
+<p>Study 3 should come first. It needs no one to observe himself or herself, it carries little risk, and a poor result would be a reason not to carry out the other two. A good result would not show that people judge their own lives equally well.</p>
+<p>The three studies do not test every possibility. Predictions 1, 2, and 4 concern 4.1, 4.2, and 4.4, and the events of a different kind in Study 1 concern 4.7. Possibilities 4.3, 4.5, and 4.6 are not tested here. No study separates Step 1 from Step 2, so the claim that Step 4 depends mainly on connection also remains untested.</p>
+<h3>6.4 A version for a small group</h3>
+<p>Four to ten people who know each other can try the idea with a record that belongs to none of them, for example an invented week with a few planted connections, prepared by one person. The others look for connections, first freely and then with the three questions, and compare what they found with what was planted. The exercise shows how easily false connections arise. It does not show that the method works.</p>
+<p>For all studies, the numbers of participants, the margins, and the judges' rules are fixed and registered before collection. Approval by an ethics committee is obtained before collection where the rules require it.</p>
+
+<h2>7 If the predictions hold</h2>
+<p><strong>Learning from mistakes.</strong> Reviews of a mistake often end with the advice to be more careful. If connections can be stated and checked, a review could end with a cue to watch for and two other responses that serve the same aim.</p>
+<p><strong>Creative training.</strong> Exercises could alternate between describing without use, comparing unlike cases by the same three questions, and a period of work without description. The order would follow from the results of Study 2.</p>
+<p><strong>Conversational AI.</strong> A system could help a person state a connection, ask on which occasions it failed, and offer a second and third response without recommending one. It could also strengthen false connections by agreeing with them. The rules of Section 5.6 would have to be built in and tested.</p>
+<p><strong>Work in groups.</strong> A plan could be written with its aim separate from its form, and with the people whose work changes when the form changes. Whether this makes changes easier can be observed.</p>
+<p><strong>Teaching.</strong> Pupils could practise on stories and invented records before anything concerning themselves. Whether practice of this kind transfers is the subject of 4.7.</p>
+
+<h2>8 If the predictions fail</h2>
+<p>If false connections increase even under the rules, the proposal should be withdrawn as a practical method. If true connections do not increase, the three questions have no advantage over free notes for finding connections. If Predictions 1 and 2 fail, separating and connecting do not add to what looking from outside or keeping a diary achieves, including a diary of cues, and the simpler methods should be preferred. If an if-then plan leads to as many different responses as the three questions do, it is the better tool, because it is simpler and better tested. If neutral words do better than the three terms (Prediction 3), the terms should be dropped for this purpose. If describing during the search does no harm (Prediction 5), the limit in Section 5.2 should be removed. If Prediction 4 fails, the similarity to the technique of McCaffrey (2012) was superficial.</p>
+<p>A failure of the predictions would not touch the definitions in Section 2, which only fix the use of words. It would remove a reason for using them.</p>
+
+<h2>9 Limitations</h2>
+<p class="num">1. No study has been carried out. The seven possibilities are the author's expectations with reasons, and the reasons are taken from research on related but different procedures.</p>
+<p class="num">2. The cited studies were chosen because they bear on the steps. The search was not systematic, and research on mindfulness, on cognitive therapy, and on self-monitoring contains further evidence that a full review would have to weigh. For example, mindfulness practice has been reported to reduce cognitive rigidity (Greenberg et al., 2012), which suggests that flexibility may increase without any statement of connections.</p>
+<p class="num">3. Noticing is reported by the person concerned. Reports can be wrong, and being asked about noticing may itself increase it. All groups in Study 1 are therefore asked equally often.</p>
+<p class="num">4. More possible responses are not always better. A person who has many may hesitate. In a study of eating habits, making a second plan led to more unhealthy eating than making one plan or none (Vinkers et al., 2015). Study 1 counts responses and should also record how hard the choice was.</p>
+<p class="num">5. Circumstances limit choice. Someone who must answer at once because of a superior's order does not lack awareness. The proposal must not be used to turn lack of time, money, or power into a failure to notice.</p>
+<p class="num">6. The proposal was formed in Japanese and in dialogue with a conversational AI system. It may contain assumptions that do not hold elsewhere.</p>
+
+<h2>10 Request</h2>
+<p>The author invites anyone with the means to test these predictions to do so, beginning with Study 3, and to change the materials where that improves them. No permission is needed. Results against the predictions are as welcome as results for them. Results, corrections, and earlier studies that answer the question can be sent as an Issue at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">https://github.com/dv9m59gnz8-cyber/wave-core-theory</a> .</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> Hypotheses and design for testing. No experiment was carried out, and no data were analysed.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>Use of conversational AI.</strong> The author proposed that a description in the three terms may make unconscious responses easier to notice and to choose, that seeing what is connected to what adds to seeing oneself from outside, and that this may help flexible progress and creative work, and asked for reasons to be given. The steps, the limits, the studies, and the text were worked out with a conversational AI system (Claude) and checked only by conversational AI. The author does not read English and had not read this text when it was posted.</p>
+<p><strong>Literature.</strong> For the cited studies, the abstract or the bibliographic record was consulted, and not the full text in every case.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms and is preparing a book about them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>Licence.</strong> CC BY 4.0.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Azrin, N. H., &amp; Nunn, R. G. (1973). Habit-reversal: A method of eliminating nervous habits and tics. <em>Behaviour Research and Therapy</em>, 11(4), 619–628. <a href="https://doi.org/10.1016/0005-7967(73)90119-8">https://doi.org/10.1016/0005-7967(73)90119-8</a></p>
+<p>Beilock, S. L., &amp; Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? <em>Journal of Experimental Psychology: General</em>, 130(4), 701–725. <a href="https://doi.org/10.1037/0096-3445.130.4.701">https://doi.org/10.1037/0096-3445.130.4.701</a></p>
+<p>Gentner, D., Loewenstein, J., &amp; Thompson, L. (2003). Learning and transfer: A general role for analogical encoding. <em>Journal of Educational Psychology</em>, 95(2), 393–408. <a href="https://doi.org/10.1037/0022-0663.95.2.393">https://doi.org/10.1037/0022-0663.95.2.393</a></p>
+<p>Gilhooly, K. J., Fioratou, E., &amp; Henretty, N. (2010). Verbalization and problem solving: Insight and spatial factors. <em>British Journal of Psychology</em>, 101(1), 81–93. <a href="https://doi.org/10.1348/000712609X422656">https://doi.org/10.1348/000712609X422656</a></p>
+<p>Gollwitzer, P. M., &amp; Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. <em>Advances in Experimental Social Psychology</em>, 38, 69–119. <a href="https://doi.org/10.1016/S0065-2601(06)38002-1">https://doi.org/10.1016/S0065-2601(06)38002-1</a></p>
+<p>Greenberg, J., Reiner, K., &amp; Meiran, N. (2012). "Mind the trap": Mindfulness practice reduces cognitive rigidity. <em>PLoS ONE</em>, 7(5), e36206. <a href="https://doi.org/10.1371/journal.pone.0036206">https://doi.org/10.1371/journal.pone.0036206</a></p>
+<p>Kross, E., &amp; Ayduk, O. (2011). Making meaning out of negative experiences by self-distancing. <em>Current Directions in Psychological Science</em>, 20(3), 187–191. <a href="https://doi.org/10.1177/0963721411408883">https://doi.org/10.1177/0963721411408883</a></p>
+<p>McCaffrey, T. (2012). Innovation relies on the obscure: A key to overcoming the classic problem of functional fixedness. <em>Psychological Science</em>, 23(3), 215–218. <a href="https://doi.org/10.1177/0956797611429580">https://doi.org/10.1177/0956797611429580</a></p>
+<p>Mekaru, M. (2026). <em>Wave-Core Theory (波核理論): Research materials</em> [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25514334">https://doi.org/10.5281/zenodo.25514334</a></p>
+<p>Mor, N., &amp; Winquist, J. (2002). Self-focused attention and negative affect: A meta-analysis. <em>Psychological Bulletin</em>, 128(4), 638–662. <a href="https://doi.org/10.1037/0033-2909.128.4.638">https://doi.org/10.1037/0033-2909.128.4.638</a></p>
+<p>Neal, D. T., Wood, W., &amp; Quinn, J. M. (2006). Habits—A repeat performance. <em>Current Directions in Psychological Science</em>, 15(4), 198–202. <a href="https://doi.org/10.1111/j.1467-8721.2006.00435.x">https://doi.org/10.1111/j.1467-8721.2006.00435.x</a></p>
+<p>Nisbett, R. E., &amp; Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. <em>Psychological Review</em>, 84(3), 231–259. <a href="https://doi.org/10.1037/0033-295X.84.3.231">https://doi.org/10.1037/0033-295X.84.3.231</a></p>
+<p>Quinn, J. M., Pascoe, A., Wood, W., &amp; Neal, D. T. (2010). Can't control yourself? Monitor those bad habits. <em>Personality and Social Psychology Bulletin</em>, 36(4), 499–511. <a href="https://doi.org/10.1177/0146167209360665">https://doi.org/10.1177/0146167209360665</a></p>
+<p>Reid, A. E., Field, M., Jones, A., DiLemma, L. C. G., &amp; Robinson, E. (2019). Social modelling of health behaviours: Testing self-affirmation as a conformity-reduction strategy. <em>British Journal of Health Psychology</em>, 24(3), 651–667. <a href="https://doi.org/10.1111/bjhp.12374">https://doi.org/10.1111/bjhp.12374</a></p>
+<p>Schooler, J. W., Ohlsson, S., &amp; Brooks, K. (1993). Thoughts beyond words: When language overshadows insight. <em>Journal of Experimental Psychology: General</em>, 122(2), 166–183. <a href="https://doi.org/10.1037/0096-3445.122.2.166">https://doi.org/10.1037/0096-3445.122.2.166</a></p>
+<p>Verhoeven, A. A. C., Adriaanse, M. A., de Vet, E., Fennis, B. M., &amp; de Ridder, D. T. D. (2014). Identifying the 'if' for 'if-then' plans: Combining implementation intentions with cue-monitoring targeting unhealthy snacking behaviour. <em>Psychology &amp; Health</em>, 29(12), 1476–1492. <a href="https://research-portal.uu.nl/en/publications/identifying-the-if-for-if-then-plans-combining-implementation-int/">https://research-portal.uu.nl/en/publications/identifying-the-if-for-if-then-plans-combining-implementation-int/</a></p>
+<p>Vinkers, C. D. W., Adriaanse, M. A., Kroese, F. M., &amp; de Ridder, D. T. D. (2015). Better sorry than safe: Making a Plan B reduces effectiveness of implementation intentions in healthy eating goals. <em>Psychology &amp; Health</em>, 30(7), 821–838. <a href="https://research-portal.uu.nl/en/publications/better-sorry-than-safe-making-a-plan-b-reduces-effectiveness-of-i/">https://research-portal.uu.nl/en/publications/better-sorry-than-safe-making-a-plan-b-reduces-effectiveness-of-i/</a></p>
+<p>Wilson, T. D., &amp; Schooler, J. W. (1991). Thinking too much: Introspection can reduce the quality of preferences and decisions. <em>Journal of Personality and Social Psychology</em>, 60(2), 181–192. <a href="https://doi.org/10.1037/0022-3514.60.2.181">https://doi.org/10.1037/0022-3514.60.2.181</a></p>
+</div>
+
+</body>
+</html>
