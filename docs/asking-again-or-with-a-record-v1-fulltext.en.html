@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asking again, or asking with three terms and a dated record? Predictions for one conversation, one year, and use by everyone</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+pre { font-family: "Noto Sans Mono", "DejaVu Sans Mono", monospace; font-size: 7.6pt; line-height: 1.4; white-space: pre-wrap; background: #f3f3f3; padding: 2mm 3mm; margin: 1.5mm 0 2.5mm 0; break-inside: avoid; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) Asking again, or with a record</span>
+<span class="hr">Hypotheses and model, version 1, 2026-12-29</span>
+
+<div class="kind">Type: hypotheses, a cost model with assumed values, and tests for others to run (no measurement)</div>
+<h1>Asking again, or asking with three terms and a dated record?<br>Predictions for one conversation, one year, and use by everyone</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 29 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Question.</strong> People continue a matter with a conversational AI by asking the next question. This paper asks what would change if the matter were instead described with the three terms of Wave-Core Theory and kept in a short dated record, first in one conversation, then over a year, and finally if everyone did so by default.</p>
+<p><strong>Main hypothesis.</strong> The terms are proposed to have three roles: to connect fields and parties, to make a matter clearer by separating what is usually mixed, and to combine with a partner such as a dated record or a record of sources. Terms and partner each contribute something, and both together are expected to give more than the sum of the two. The hypothesis can fail, and a two-by-two comparison is given.</p>
+<p><strong>Two ways of using the terms.</strong> They can be built into a system, or a person can hold them in mind. The second adds no text for the system to read.</p>
+<p><strong>Cost.</strong> A model with assumed values gives three results. A record costs more in short conversations. If the system rereads the whole conversation at the full amount each time, a record becomes cheaper from turn 12. If stored text is reread at one tenth of the amount, a record that changes at every turn becomes cheaper only from turn 118, while one begun at turn 21 and rewritten every 20 turns adds nothing up to turn 20, costs more for eight turns, and saves after that. In the model the saving comes from the record; the three terms are not represented in it.</p>
+<p><strong>Everyone.</strong> If everyone used a record by default, the total could fall or rise. A record that is always added raises it when almost all conversations are short, and any saving disappears if use grows enough. Uniform questions may also make results more alike.</p>
+<p><strong>Status.</strong> Nothing was measured. Seven predictions are stated with the results that would count against them.</p>
+<p><strong>Keywords:</strong> conversational AI; multi-turn dialogue; memory; token cost; prompt caching; rebound effect; interaction effect; Wave-Core Theory</p>
+</div>
+
+
+<h2>1 The question</h2>
+<p>The simplest way to use a conversational AI is to ask, read the answer, and ask again. The conversation itself then serves as the basis of the next answer. It contains what the person decided, what the system assumed, what was dropped, and what has since changed, and nothing marks which is which.</p>
+<p>There is evidence that this basis is weak. Laban et al. (2025) compared fully specified single requests with requests given step by step and found an average drop in performance of 39% across six tasks. In a study with simulated state-tracking dialogues, accuracy with the full history fell from about 0.6 in the first five turns to about 0.1 after turn 20, while an exact summary of the state produced by a program kept it at about 0.65 to 0.71 in turns 21 to 100 (Şenol, 2026). A summary written in practice is not exact.</p>
+<p>Earlier documents of this project compared schemes for confirming what the user wants (Mekaru, 2026b) and described how a question is handed to experts (Mekaru, 2026c). They did not set ordinary continued asking beside asking with the three terms, and they did not consider long periods or use by many people. This paper does both.</p>
+
+<h2>2 Ways of continuing</h2>
+<p>Four ways that differ in what the system receives are compared, so that an effect can be traced to its cause. A fifth differs only in the person.</p>
+<p class="cap">Table 1. Ways of continuing a matter</p>
+<table class="t keep">
+<colgroup><col style="width:25.0%"><col style="width:50.0%"><col style="width:25.0%"></colgroup>
+<thead><tr><th>Way</th><th>What the system is given at each turn</th><th>What it isolates</th></tr></thead>
+<tr><td>A. Ordinary</td><td>The whole conversation</td><td></td></tr>
+<tr><td>B. Record only</td><td>A short dated record of what was decided, and the recent turns</td><td>The effect of the record</td></tr>
+<tr><td>C. Record with neutral questions</td><td>As B; the record is ordered by neutral questions with the same instructions as D: What is the aim now, and when was it confirmed? What changed on each side? What was produced? What is open?</td><td>The effect of ordering</td></tr>
+<tr><td>D. Record with the three terms</td><td>As C, with the three terms in place of the neutral words</td><td>The effect of the terms</td></tr>
+<tr><td>E. Terms in mind</td><td>As A. The person has practised the three terms and asks in ordinary language</td><td>The effect on the person's questions</td></tr>
+</table>
+<p>The three terms are defined as follows (Mekaru, 2026a).</p>
+<ul class="lim">
+<li><strong>Core.</strong> The core is the present central axis of a person or a thing.</li>
+<li><strong>Resonance.</strong> Resonance is the mutual action of cores on one another, through which a change arises in each.</li>
+<li><strong>Projection.</strong> Projection is what comes out. It includes words, actions, and how a thing appears.</li>
+</ul>
+<p>Table 2 shows how the entries differ for one constructed case: a person plans a course with a conversational AI over several weeks.</p>
+<p class="cap">Table 2. The same point of the matter in four forms. The example is made up.</p>
+<table class="t keep">
+<colgroup><col style="width:6.5%"><col style="width:93.5%"></colgroup>
+<thead><tr><th class="nw">Way</th><th>Content</th></tr></thead>
+<tr><td class="nw">A</td><td>Forty turns. In turn 6 the course was for beginners. In turn 31 the person mentioned that half the applicants have experience. The system still writes for beginners</td></tr>
+<tr><td class="nw">B</td><td>3 March: course for beginners. Applicants have experience. Draft 2 written</td></tr>
+<tr><td class="nw">C</td><td>Aim: a course that nobody leaves early (confirmed 3 March). Changes: the list of applicants changed the plan from one level to two; the system's draft changed the person's view of the length. Produced: draft 2, written for beginners. Open: does "for beginners" still hold?</td></tr>
+<tr><td class="nw">D</td><td>Core of the person: a course that nobody leaves early (confirmed 3 March). Resonance: the list of applicants changed the plan of the person from one level to two; the system's draft changed the person's view of the length. Projection: draft 2, written for beginners. Open: does "for beginners" still hold?</td></tr>
+</table>
+<p>Ways C and D differ from way B in three respects. The aim is dated and held only for the present, so an old decision is a candidate for a new question. A change is asked for on each side, so the influence of the system on the person is written down as well. What was produced is kept apart from the aim, so a draft is not mistaken for it. In way C the same instructions are written in neutral words. The comparison between C and D therefore shows whether the words matter beyond the instructions they carry.</p>
+
+<h2>3 The main hypothesis: three roles, and more together than apart</h2>
+<p>The author proposes that the terms have three roles.</p>
+<ul class="lim">
+<li><strong>Connecting.</strong> The same three questions can be put to a person, a program, or a plan. They can therefore serve between fields, and between a person and a conversational AI, as a common form.</li>
+<li><strong>Clarifying.</strong> An aim, an influence, and an outcome are often expressed in one sentence. Separating them can make a matter easier to understand and a question easier to ask.</li>
+<li><strong>Combining.</strong> Together with something that has a mechanism of its own, the terms can lead to a procedure that neither part contains.</li>
+</ul>
+<p>The third role is the subject of the main hypothesis. In two earlier cases the pattern was the same. Together with the time of confirmation, the terms led to a record in which decisions expire (Mekaru, 2026b). Together with a stamp of origin, they led to a rule that holds back changes coming from an AI agent alone (Mekaru, 2026d). In both, the terms said what to separate, and the partner supplied something that can act: a date can be compared, and a source can be checked. A date without the terms does not say which items need one. The terms without a date do not say when an item is out of date.</p>
+<p>Two cases chosen afterwards are not evidence. The claim that something works in combination is also easy to protect, because any failure can be blamed on the wrong partner. It is therefore fixed in the following form.</p>
+<p><strong>Hypothesis.</strong> Let the result be measured without either part, with the terms only, with the partner only, and with both. Each part alone may give a gain. The gain with both is larger than the sum of the two separate gains. The partner is named before the measurement. The hypothesis fails for a partner if the gain with both does not exceed the sum by more than a margin fixed beforehand. If, in addition, it does not exceed the gain with the partner alone, the terms add nothing with that partner. If the hypothesis fails for the first three partners, all named beforehand, it is withdrawn in general. The measure and its scale are also fixed beforehand, because a sum depends on the scale.</p>
+<p><em>Why it might be so.</em> The terms alone change what is written and asked, but a long conversation can contain a good description and still be reread as a whole. The partner alone stores items without a rule for what deserves to be stored. Together, one selects and the other keeps. <em>Why it might not be so.</em> Current systems may already select well when asked for a summary, and then nothing is left for the terms to do.</p>
+<h3>3.1 In the system or in the mind</h3>
+<p>The terms can be used in two ways. In the first, they are part of a system: in its instructions, in a record, or in a rule. Ways C and D are of this kind. In the second, a person holds them in mind, perhaps not as words but as an image of something central, something that acts on it, and something that appears outside. The person then asks the system in ordinary language.</p>
+<p>The second way gives the system no instructions and no record to read, so it adds no tokens of the kind counted in Section 5. If it changes anything, it does so through the questions: a person who has already separated the aim from the draft may ask about the right one. The expectation is fewer turns to the same result, without the additional cost of the first way in short conversations. It is also not bound to one system, and it can be used where no system is present.</p>
+<p>It has limits of its own. An image cannot be inspected. Two people may use the same words for different images, and one person's image may change without being noticed. It does not store anything, so it cannot replace a dated record in a long matter. And it has to be learned, which takes time. Whether people hold it in the same way can be examined from outside: several people describe the same constructed situation, each states what is central, what changed on each side, and what came out, and the agreement of the answers is measured. A design for this exists (Mekaru, 2026e).</p>
+<p>The two ways do not exclude each other. The first is expected to matter more as a matter becomes longer, and the second already in the first question.</p>
+
+<h2>4 Why useful results might be found more often</h2>
+<p><strong>4.1 Differences are kept.</strong> When a new statement does not fit what was decided, ordinary continuation tends to follow the latest statement or to overlook it. A record with an entry "open" keeps the difference as a question. <em>Why this could help:</em> a difference between the aim and a draft is the place at which a new option can appear. <em>Limit:</em> most differences are noise, and a long list of open questions is a burden.</p>
+<p><strong>4.2 There is a fixed point for comparison.</strong> What is new can be recognized only against something that stayed the same. A dated core supplies it. <em>Limit:</em> the core may have been written badly, and then everything is compared with the wrong thing.</p>
+<p><strong>4.3 Unlike matters become comparable.</strong> If a course, a program, and a quarrel are recorded under the same three headings, a solution found in one can be recognized in another. People transfer a principle better after comparing cases (Gentner et al., 2003). <em>Limit:</em> a common form can suggest a similarity that does not exist.</p>
+<p><strong>4.4 A weak basis is not carried forward.</strong> An error made early in a conversation is reread at every later turn. A record that contains only what was confirmed leaves it out. <em>Limit:</em> an error that enters the record is repeated and is more likely to be believed.</p>
+
+<h2>5 One conversation: when the cost falls</h2>
+<p><strong>5.1 The form of the argument.</strong> If every turn adds L tokens and the whole conversation is reread each time, the tokens processed over T turns are L·<span class="nb">T(T + 1)/2</span>. The amount grows with the square of the length, as others have noted (Gautam &amp; K.C., 2026). With a record of limited size, the amount per turn is limited, and the total grows in proportion to T. A record therefore costs more at first and less later, provided the conversation is long enough. The question is where the change occurs.</p>
+<p><strong>5.2 The model.</strong> All values are assumed: 500 tokens for a question and its answer; 300 for the instructions; a record that grows by 80 per turn to 800; the last four turns; 150 for updating the record at each turn; 1,500 at the start; and one turn in ten that has to be repeated, in both cases. Each token counts equally, although written tokens usually cost more than read ones. The program is <code>model.py</code>.</p>
+<p class="cap">Table 3. Tokens processed over one matter (assumed values; whole conversation reread at the full amount)</p>
+<table class="t keep">
+<colgroup><col style="width:19.1%"><col style="width:29.8%"><col style="width:31.9%"><col style="width:19.1%"></colgroup>
+<thead><tr><th class="nw">Turns</th><th>Ordinary</th><th>With record</th><th>Ratio</th></tr></thead>
+<tr><td class="nw">3</td><td>3,300</td><td>6,813</td><td>2.06</td></tr>
+<tr><td class="nw">10</td><td>30,250</td><td>33,290</td><td>1.10</td></tr>
+<tr><td class="nw">12</td><td>42,900</td><td>41,540</td><td>0.97</td></tr>
+<tr><td class="nw">20</td><td>115,500</td><td>74,540</td><td>0.65</td></tr>
+<tr><td class="nw">50</td><td>701,250</td><td>198,290</td><td>0.28</td></tr>
+<tr><td class="nw">200</td><td>11,055,000</td><td>817,040</td><td>0.07</td></tr>
+</table>
+<p><strong>5.3 A correction that changes the result.</strong> Many systems store the part of a conversation that has not changed and charge less for reading it again. Pollertlam and Kornsuwannawit (2026a) apply a discount of 90%, which they take from a provider's price list. With that discount, the record of Table 3 becomes cheaper only from turn 118. The reason is that a record rewritten at every turn is never read from storage in the model, whereas an ordinary conversation, to which text is only added, nearly always is. A record that changes often gives up an advantage that ordinary continuation has.</p>
+<p>The remedy is to rewrite the record rarely. Between two rewritings, new turns are added at the end, and everything before them can be stored. In Table 4 a rewriting costs 800 written tokens, one reading of the turns to be condensed at the stored rate, and one reading of the new record and of the last four turns at the full amount.</p>
+<p class="cap">Table 4. Stored text charged at one tenth: ratio to ordinary continuation (assumed values)</p>
+<table class="t keep">
+<colgroup><col style="width:52.2%"><col style="width:13.6%"><col style="width:11.1%"><col style="width:11.1%"><col style="width:12.0%"></colgroup>
+<thead><tr><th>Record rewritten</th><th>Cheaper from turn</th><th>10 turns</th><th>50 turns</th><th>200 turns</th></tr></thead>
+<tr><td>At every turn</td><td>118</td><td>3.80</td><td>1.93</td><td>0.63</td></tr>
+<tr><td>Every 5 turns</td><td>47</td><td>1.70</td><td>0.92</td><td>0.30</td></tr>
+<tr><td>Every 10 turns</td><td>35</td><td>1.25</td><td>0.77</td><td>0.26</td></tr>
+<tr><td>Every 20 turns</td><td>30</td><td>1.25</td><td>0.77</td><td>0.27</td></tr>
+<tr><td>Every 40 turns</td><td>45</td><td>1.25</td><td>0.90</td><td>0.34</td></tr>
+<tr><td>Begun at turn 21, every 20 turns</td><td>29</td><td>1.00</td><td>0.76</td><td>0.27</td></tr>
+</table>
+<p>Two design rules follow within the model. The record is not begun at the first turn but when a matter turns out to be long. It is rewritten at intervals, and not continuously. A conversation that ends soon after the record was begun is the worst case for the last row: at turn 21 it costs 1.24 times as much. The exact turns depend on the assumed values; the order of the rows for the first and the rarely rewritten records is the result of interest.</p>
+<p><strong>5.4 Agreement with measurements by others.</strong> Benchmarks of memory systems show the same form with other values. In one, the point at which memory becomes cheaper ranged from the first tens of turns to not at all within 400 turns, depending on the system (Pollertlam &amp; Kornsuwannawit, 2026b). In another, a running summary reduced the cost to 7.7% of that of the full conversation, while the share of questions answered correctly was 26.9% against 30.6%, a difference that was not statistically significant. In the same study, searching the earlier passages cost 4.8% of the full conversation with about the same share of correct answers, so a record is not the only way to save (Gautam &amp; K.C., 2026). With a memory system, accuracy was lower than with the full conversation for both long-context models on one of three benchmarks, and for one of the two models on the other two (Pollertlam &amp; Kornsuwannawit, 2026a). Lower cost was accompanied by lower accuracy in several of these comparisons, but not in all. The model above has no term for this loss.</p>
+<p><strong>5.5 Where the three terms enter.</strong> They do not enter the model. Ways B, C, and D have the same cost if their records have the same length. The terms can lower the cost only by lowering the share of turns that must be repeated or by making the record shorter. Lowering repetition from 10% to 5% moves the change in Table 3 from turn 12 to turn 11. Raising it to 20% moves it to turn 13. With stored text at one tenth and a rewriting every 20 turns, the same changes move turn 30 to 28 and 42. Within this model the length of the matter weighs more than the share of repeated turns, but a poor record delays the gain considerably.</p>
+
+<h2>6 One year</h2>
+<p>Suppose one person has six matters, returns to each 30 times in a year, and spends ten turns each time.</p>
+<p class="cap">Table 5. Tokens in one year, in millions (assumed values)</p>
+<table class="t keep">
+<colgroup><col style="width:25.0%"><col style="width:50.0%"><col style="width:25.0%"></colgroup>
+<thead><tr><th>Way</th><th>Full amount</th><th>Stored text at one tenth</th></tr></thead>
+<tr><td>One continuous conversation for each matter</td><td>149.0</td><td>15.8</td></tr>
+<tr><td>A new conversation each time, with 600 tokens of explanation</td><td>6.6</td><td>1.7</td></tr>
+<tr><td>Record, changed at every turn</td><td>7.4</td><td>6.8</td></tr>
+<tr><td>Record, rewritten every 10 turns</td><td>13.0</td><td>2.8</td></tr>
+<tr><td>Record, rewritten every 20 turns</td><td>17.4</td><td>2.9</td></tr>
+</table>
+<p>The table assumes that stored text remains available between visits. If it does not, the continuous conversation costs 28.7 instead of 15.8.</p>
+<p>The record saves much against one endless conversation. Against the habit of starting anew each time, it saves nothing here: the lowest value costs 1.11 times as much with rereading at the full amount and 1.69 times as much with stored text. The reason to keep a record is then not the cost. A new conversation contains only what the person remembers to write in the 600 tokens of explanation. Whether a record is worth the additional tokens depends on how often a forgotten decision leads to work that must be done again.</p>
+<p>Over longer periods two further effects are expected. The record becomes a source for the person: with dates, it can show that an aim changed and when. And the record ages. Without a rule for asking again, an entry of the first month is treated in the twelfth as if it were confirmed yesterday. The second effect follows from keeping the record, and the date allows it to be noticed.</p>
+
+<h2>7 If everyone did so by default</h2>
+<p><strong>7.1 The total depends on short conversations.</strong> In a public collection of one million conversations with one service, the mean was 2.52 turns, 41% had more than one turn, and 3.7% had more than ten (Zhao et al., 2024). These data are several years old, but they show that a procedure useful in long matters would be applied mostly to short ones. Table 6 compares three constructed mixtures.</p>
+<p class="cap">Table 6. Total for everyone relative to ordinary use (assumed values)</p>
+<table class="t keep">
+<colgroup><col style="width:27.0%"><col style="width:13.0%"><col style="width:15.0%"><col style="width:15.0%"><col style="width:15.0%"><col style="width:15.0%"></colgroup>
+<thead><tr><th>Mixture of lengths</th><th>Rereading</th><th>Always, changed at every turn</th><th>Always, rewritten every 20</th><th>From turn 21, rewritten every 20</th><th>Growth of use that cancels the last</th></tr></thead>
+<tr><td>Almost all short (3 turns: 95%; 10: 5%)</td><td>Full amount</td><td>1.75</td><td>1.70</td><td>1.00</td><td>none to cancel</td></tr>
+<tr><td></td><td>One tenth</td><td>3.36</td><td>1.83</td><td>1.00</td><td>none to cancel</td></tr>
+<tr><td>Mostly short (3: 80%; 10: 15%; 50: 5%)</td><td>Full amount</td><td>0.48</td><td>0.72</td><td>0.63</td><td>1.58</td></tr>
+<tr><td></td><td>One tenth</td><td>2.50</td><td>1.08</td><td>0.85</td><td>1.18</td></tr>
+<tr><td>Many long (3: 50%; 20: 30%; 100: 20%)</td><td>Full amount</td><td>0.18</td><td>0.38</td><td>0.37</td><td>2.72</td></tr>
+<tr><td></td><td>One tenth</td><td>1.35</td><td>0.55</td><td>0.53</td><td>1.89</td></tr>
+</table>
+<p>If everything is reread at the full amount, a record that is always on and changes at every turn is the cheapest in the two mixtures with longer conversations. With stored text at one tenth, it costs more than ordinary use in all three. For the same interval of rewriting, a late beginning is better than an early one in every row, and it leaves conversations of up to 20 turns unchanged. As a default for everyone, a record that begins when a matter becomes long is therefore the safer choice within the model.</p>
+<p><strong>7.2 A saving can disappear.</strong> If a use becomes cheaper, there may be more of it. Luccioni et al. (2025) discuss this rebound effect for artificial intelligence. For the mixture "mostly short", a growth of use by a factor of 1.58 cancels the saving at the full amount, and a factor of 1.18 with stored text. A lower cost for one matter must not be reported as a lower cost for society.</p>
+<p><strong>7.3 What could improve for everyone.</strong> Three possibilities are proposed. <em>Handover:</em> if records have a common form, a matter could pass from one system or person to another without being explained again, because the receiver knows where the aim, the influences, and the open points are. <em>Shared instructions:</em> the text of the instructions is the same for everyone and could be stored once. <em>A common question about time:</em> if a system regularly asks "Does this still hold?", people may come to ask it of each other. There is no evidence for the last.</p>
+<p><strong>7.4 What could become worse for everyone.</strong> <em>Uniformity:</em> people who received story ideas from a language model wrote stories that were judged better on average and were more similar to each other (Doshi &amp; Hauser, 2024). If all use the same three questions, they may overlook the same things. Other forms should remain in use, and a default must be easy to switch off. <em>Authority of the record:</em> what has been written under "core" may be taken for the person, although it is an entry that can be wrong. <em>Privacy:</em> a record of what people hold central is sensitive. It should belong to the person, be readable and erasable, and not be used to rate or influence anyone. <em>Dependence:</em> a person may stop remembering decisions because the system does.</p>
+
+<h2>8 Predictions</h2>
+<p><strong>Prediction 1. Length.</strong> Ways B, C, and D use more tokens than A in short matters and fewer in long ones. <em>Against it:</em> no change of order up to 200 turns with a record rewritten every 10 to 20 turns, at a rate of rereading named beforehand.</p>
+<p><strong>Prediction 2. The record explains the cost.</strong> B, C, and D do not differ in tokens beyond a margin fixed beforehand. <em>Against it:</em> D uses clearly fewer or clearly more tokens than B and C.</p>
+<p><strong>Prediction 3. Outdated decisions.</strong> After a change of the person's aim, C and D continue under the old aim for fewer turns than A and B. <em>Why:</em> B also has dates, but only C and D ask whether an entry still holds and list what is open. <em>Against it:</em> C and D continue under the old aim for as many turns as B, or as A, within a margin fixed beforehand.</p>
+<p><strong>Prediction 4. Combination.</strong> With the dated record as the partner, the gain with both parts exceeds the sum of the separate gains. The measure is the number of turns continued under an outdated aim, which can be counted in all groups; the number of open questions used later is a secondary measure. <em>Against it:</em> the gain with both is no larger than the sum. If neutral questions with the record give the same gain, the effect belongs to the instructions and not to the three terms.</p>
+<p><strong>Prediction 5. Neutral questions.</strong> C and D do not differ beyond a margin fixed beforehand. The author has no reason, apart from the origin of the idea, to expect the words to do better than neutral questions that carry the same instructions. <em>Against it:</em> D is better, which would be the first indication of an effect of the terms themselves, or C is better, which would be a reason to prefer neutral words.</p>
+<p><strong>Prediction 6. Uniformity.</strong> Across many people with the same task, results under D are more similar to each other than under A. <em>Against it:</em> no difference in similarity.</p>
+<p><strong>Prediction 7. Terms in mind.</strong> People who have practised the terms (way E) reach a result of the same quality in fewer turns than people who practised summarizing for the same time (way A with practice). <em>Why:</em> the question is already separated when it is asked. <em>Against it:</em> no difference in turns, or fewer turns with a poorer result.</p>
+<p>At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted.</p>
+
+<h2>9 Tests for others to run</h2>
+<p><strong>9.1 Two by two.</strong> The same matters are continued in four groups: neither part; the three terms without a record; a dated record without questions; and both. Simulated users follow scripts in which the aim changes at a point fixed beforehand. Tokens are counted with and without storing. A fifth group uses neutral questions with the record. The first, third, fourth, and fifth groups correspond to ways A, B, D, and C. Way E needs people and not simulated users: two groups practise for the same time, one the three terms and one summarizing, and then work on the same matters with an ordinary system. The scripts have lengths of 5, 20, 50, and 200 turns. Measures: tokens; turns continued under an outdated aim; repeated turns; correct answers to questions about earlier details, since a record can lose them; and open questions that are used later. Numbers of runs, margins, and rules for judging are fixed beforehand.</p>
+<p><strong>9.2 One year.</strong> People who use a conversational AI for a long matter are divided at random into groups with ways A to D and are followed for several months. The measures of 9.1 are taken, and the total use of each person is counted, because a saving in one matter may be spent on others.</p>
+<p><strong>9.3 A trial by one person.</strong> Anyone with one long conversation can do the following. (1) Ask the system to write a record of at most one page: what is the aim now and when was it decided, what changed whose view, what has been produced, what is open. (2) Mark each entry that is wrong or outdated. (3) Begin a new conversation with the corrected record only and ask the next question. (4) Ask the same question in the old conversation. (5) Compare the two answers without looking at which is which, if another person can hide the origin. (6) Repeat with a plain summary instead of the record. A result from one person does not decide any prediction. It does show whether the record contained errors, which is worth knowing in any case.</p>
+<p>Conversations that contain private information about others should not be used, and nothing should be published without the consent of all concerned.</p>
+
+<h2>10 If the predictions fail</h2>
+<p>If Prediction 1 fails, the record has no place as a means of saving. If Prediction 2 fails, the model in Section 5 is incomplete. If Predictions 3 and 4 fail together, the reasons in Section 4 are not supported, and a plain summary should be preferred because it is simpler. If the combination fails with three partners named beforehand, the main hypothesis is withdrawn (Section 3). If Prediction 5 fails in favour of neutral questions, the terms should be dropped for this purpose. If Prediction 6 holds, the procedure should not be a default for creative work. If Prediction 7 fails, practising the terms has no advantage over practising summaries for this purpose.</p>
+
+<h2>11 Limitations</h2>
+<p class="num">1. No conversation was held and no token was counted. The values are assumed, and other values move every number in Tables 3 to 6.</p>
+<p class="num">2. The model treats all tokens alike, has no term for lost detail, and assumes that a person knows only afterwards how long a matter was. Actual systems summarize, search earlier turns, or shorten the conversation on their own. Differences in practice may therefore be smaller than in the tables.</p>
+<p class="num">3. The main hypothesis was suggested by two cases in which the terms had already been combined with a partner.</p>
+<p class="num">4. The search for earlier work was not systematic.</p>
+<p class="num">5. The use of tokens is not the same as cost, energy, or time.</p>
+
+<h2>12 Request</h2>
+<p>The author cannot carry out the tests and invites anyone who can to do so. Changing the assumed values in <code>long-run-model/model.py</code> and reporting which conclusions change is already a contribution. Results for and against the predictions, corrections, and earlier work can be sent as an Issue at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory">https://github.com/dv9m59gnz8-cyber/wave-core-theory</a> .</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> Hypotheses, a model with assumed values, and designs for testing. No measurement was carried out.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>How the work was made.</strong> The author asked what differs from continuing to ask an ordinary conversational AI, whether cost might fall in the long run although it rises at first, what would follow if everyone did this by default, and proposed that the theory connects and clarifies, that it gives more together with something else than either gives alone, and that a person may also hold it in mind as an abstract image. A conversational AI system (Claude) combined these questions with the theory, built the model, and wrote the text. The hypotheses are predictions that arose in this way and are not findings. Text and program were checked only by conversational AI. The author does not read English and had not read this text when it was posted.</p>
+<p><strong>Literature.</strong> For the cited studies, a summary, the abstract, or the relevant passage was consulted, and not the full text in every case. Several are preprints.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms and is preparing a book about them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>Licence.</strong> Text: CC BY 4.0. Program: MIT License.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Doshi, A. R., &amp; Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. <em>Science Advances</em>, 10(28), eadn5290. <a href="https://doi.org/10.1126/sciadv.adn5290">https://doi.org/10.1126/sciadv.adn5290</a></p>
+<p>Gautam, I., &amp; K.C., K. (2026). Retrieval beats cheap structured memory: A cost–retention study of LLM agent memory on real long-conversation benchmarks. Preprints.org. <a href="https://doi.org/10.20944/preprints202608.1369.v1">https://doi.org/10.20944/preprints202608.1369.v1</a></p>
+<p>Gentner, D., Loewenstein, J., &amp; Thompson, L. (2003). Learning and transfer: A general role for analogical encoding. <em>Journal of Educational Psychology</em>, 95(2), 393–408. <a href="https://doi.org/10.1037/0022-0663.95.2.393">https://doi.org/10.1037/0022-0663.95.2.393</a></p>
+<p>Laban, P., Hayashi, H., Zhou, Y., &amp; Neville, J. (2025). LLMs get lost in multi-turn conversation. arXiv:2505.06120. <a href="https://arxiv.org/abs/2505.06120">https://arxiv.org/abs/2505.06120</a></p>
+<p>Luccioni, A. S., Strubell, E., &amp; Crawford, K. (2025). From efficiency gains to rebound effects: The problem of Jevons' paradox in AI's polarized environmental debate. <em>Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency</em>. <a href="https://doi.org/10.1145/3715275.3732007">https://doi.org/10.1145/3715275.3732007</a></p>
+<p>Mekaru, M. (2026a). <em>Wave-Core Theory (波核理論): Research materials</em> [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25514334">https://doi.org/10.5281/zenodo.25514334</a></p>
+<p>Mekaru, M. (2026b). NBIES: Design hypotheses arising from combining lay questions, conversational AI, and Wave-Core Theory, and their history. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.en.pdf">https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-nbies-v1.en.pdf</a></p>
+<p>Mekaru, M. (2026c). A path by which non-experts can help experts. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-lay-to-expert-v1.en.pdf">https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-lay-to-expert-v1.en.pdf</a></p>
+<p>Mekaru, M. (2026d). Which changes may become an AI agent's new goal? The Spiral Gate: Rules, a reproducible program, and tests for others to run. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/spiral-gate-v1.en.pdf">https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/spiral-gate-v1.en.pdf</a></p>
+<p>Mekaru, M. (2026e). How far do three-term descriptions of the same situation agree across describers? <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-describer-agreement-v1.en.pdf">https://dv9m59gnz8-cyber.github.io/wave-core-theory/docs/wave-core-describer-agreement-v1.en.pdf</a></p>
+<p>Pollertlam, N., &amp; Kornsuwannawit, W. (2026a). Beyond the context window: A cost-performance analysis of fact-based memory vs. long-context LLMs for persistent agents. arXiv:2603.04814. <a href="https://arxiv.org/abs/2603.04814">https://arxiv.org/abs/2603.04814</a></p>
+<p>Pollertlam, N., &amp; Kornsuwannawit, W. (2026b). Total recall at what cost? Benchmarking the serving cost of agentic memory systems. arXiv:2608.11879. <a href="https://arxiv.org/abs/2608.11879">https://arxiv.org/abs/2608.11879</a></p>
+<p>Şenol, A. (2026). The silent cost of conversation history in LLM reasoning. arXiv:2611.20071. <a href="https://arxiv.org/abs/2611.20071">https://arxiv.org/abs/2611.20071</a></p>
+<p>Zhao, W., Ren, X., Hessel, J., Cardie, C., Choi, Y., &amp; Deng, Y. (2024). WildChat: 1M ChatGPT interaction logs in the wild. <em>International Conference on Learning Representations</em>. arXiv:2405.01470. <a href="https://arxiv.org/abs/2405.01470">https://arxiv.org/abs/2405.01470</a></p>
+</div>
+
+</body>
+</html>
