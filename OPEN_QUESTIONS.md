@@ -214,6 +214,16 @@ The following three questions are posed in Sections 4.2 and 4.6 of [Consistent b
 | OQ-82 | Does an explicit criterion with examples lower the reader share for a judgement such as dehumanization and leave that for sentiment nearly unchanged? | 2026-12-29 | *Consistent but small* |
 | OQ-83 | Does the reader share for valence stay below .10 when messages come from people the reader knows? | 2026-12-29 | *Consistent but small* |
 
+### 2.19 Added explanation and the choice of a centre
+
+The following three questions are posed in Sections 5 and 6 of [Does a longer explanation divide its readers?](docs/longer-explanation-divided-readers-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-84 | When the same message is lengthened, do statements that offer a different centre lower agreement among readers more than neutral statements of the same length? | 2026-12-29 | *Does a longer explanation divide its readers?* |
+| OQ-85 | Do readers notice that a longer message divides them? | 2026-12-29 | *Does a longer explanation divide its readers?* |
+| OQ-86 | Does one question about the centre bring writer and reader closer than a further explanation of the same length, and does it change the writer's own statement of the centre? | 2026-12-29 | *Does a longer explanation divide its readers?* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
