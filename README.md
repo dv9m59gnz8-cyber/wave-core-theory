@@ -1,6 +1,6 @@
 # Wave-Core Theory (波核理論)
 
-Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. Its purpose is to help people notice a misunderstanding before they act on it. It does this by keeping two things apart: what a person actually said or did, and what others infer about that person.
+Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. In ordinary words, it asks what is most important to each person or thing at present, how they change one another, and what can be observed from the outside. Its purpose is to widen what people notice, in relationships, work, learning, creative work, research, and the use of AI, so that they can understand one another better and grow. It does this by keeping two things apart: what was actually said, done, or shown, and what is inferred from it. Noticing a misunderstanding before acting on it is one of its uses.
 
 ## What may become possible
 
@@ -11,6 +11,10 @@ The following are proposals, not results. Each one gives the reason why the chan
 | Between people who are close | A wrong guess about the other person can be corrected before it leads to a quarrel. | When a guess is written down as a guess, it can be asked about. The answer may supply information that the guess lacked. |
 | Between specialists of different fields | The point on which they actually disagree can be found sooner. | Both sides describe the same situation with the same three terms, so the two descriptions can be compared part by part. |
 | In work with an AI agent | The person's own goal can be kept through a long task, while the person remains free to change it. | What the person has confirmed is stored separately from what the AI has inferred, together with the time of confirmation. |
+| In learning and teaching | The part of an explanation that was not understood can be found sooner. | What the teacher said and what the learner took from it are written separately, so the two can be compared. |
+| In creative work | The maker can examine whether what is central to a story, a song, or a product has reached its audience. | What the maker intended can be compared with what the audience reports having received. |
+| When several people decide together | A concern that nobody had stated can be raised before the decision is made. | Each person is asked what is most important to them, so it does not have to be guessed by the others. |
+| In the design of tools and places | A difference between the purpose of a thing and how it appears to its users can be found earlier. | The terms apply to things as well as to people, and the purpose and the appearance are described separately. |
 | Between non-specialists and researchers | An everyday question can reach researchers as a hypothesis that they can examine. | The question is first described in the three terms and is then converted, checked, and formulated in separate steps. |
 | Within one person over the years | A person can see what has changed in their own view, and what they can no longer recall. | A dated earlier record is compared with a present record and with a recollection made before the earlier record is read. |
 
