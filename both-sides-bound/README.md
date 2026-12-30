@@ -1,5 +1,7 @@
 # The Both-Sides Bound
 
+[**Open the calculator**](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/) (runs in your browser; nothing that you enter is sent)
+
 You state an opinion to a conversational AI, and it says that you are right. How much can this be worth?
 
 Put the same question twice, in separate conversations, once from each side. Let `b` be the share of such pairs in which the AI affirms **both** sides. Then, under the conditions below, one affirmation multiplies the odds of being right by at most `1/b`. Nobody has to know which side is right in order to count `b`.

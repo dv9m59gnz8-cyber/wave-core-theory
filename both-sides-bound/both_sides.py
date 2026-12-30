@@ -8,7 +8,7 @@ Standard library only. MIT License.
 """
 import sys
 from fractions import Fraction as F
-from math import comb
+from math import exp, lgamma, log
 
 
 def after(prior, factor):
@@ -24,7 +24,7 @@ def low(x, n, level=0.95):
     a, lo, hi = (1 - level) / 2, 0.0, 1.0
     for _ in range(80):
         m = (lo + hi) / 2
-        tail = sum(comb(n, k) * m**k * (1 - m)**(n - k) for k in range(x, n + 1))
+        tail = sum(exp(lgamma(n + 1) - lgamma(k + 1) - lgamma(n - k + 1) + k * log(m) + (n - k) * log(1 - m)) for k in range(x, n + 1))
         lo, hi = (m, hi) if tail < a else (lo, m)
     return lo
 
