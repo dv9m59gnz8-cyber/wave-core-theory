@@ -452,6 +452,9 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | The Who-Said-It Test: does a handoff keep the source of a sentence? A reproducible test for AI agents, first results for three coding agents, and a version without computers, version 1 (docs/who-said-it-test-v1.en.pdf, .en.md, -fulltext.en.html, papers/who-said-it-test-v1.en.html; new, English only) | 30 December 2026 | Test method with first results (programs run with scripted replies; no model and no user tested) |
 | who-said-it/ (who_said_it.py, model.py, README.md, results; new) | 30 December 2026 | The script described in the paper above, with the recorded output. MIT License |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 30 December 2026 | Added the paper above and OQ-96 to OQ-99 |
+| The Both-Sides Bound: how much can an AI's "you are right" be worth? A limit that can be measured without knowing the correct answers, version 1 (docs/both-sides-bound-v1.en.pdf, .en.md, -fulltext.en.html, papers/both-sides-bound-v1.en.html; new, English only) | 30 December 2026 | Method and calculation (no model and no user tested) |
+| both-sides-bound/ (both_sides.py, README.md; new) | 30 December 2026 | The calculation of the paper above. MIT License |
+| OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 30 December 2026 | Added the paper above and OQ-100 to OQ-103 |
 
 ## 4. Revision of this document
 

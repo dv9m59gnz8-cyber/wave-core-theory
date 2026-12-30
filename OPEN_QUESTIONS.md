@@ -263,6 +263,15 @@ The following questions are posed in Section 10 of [The Who-Said-It Test](docs/w
 | OQ-98 | In how many other programs do two histories with exchanged speakers give a receiver the same input? | 2026-12-30 | *The Who-Said-It Test* |
 | OQ-99 | Do readers of minutes notice that the source of a decision is missing? | 2026-12-30 | *The Who-Said-It Test* |
 
+The following questions are posed in Sections 6 and 10 of [The Both-Sides Bound](docs/both-sides-bound-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-100 | After one affirming answer, do people become more confident than the limit 1/b allows? | 2026-12-30 | *The Both-Sides Bound* |
+| OQ-101 | Does the answer to the other side bring confidence back when both sides were affirmed? | 2026-12-30 | *The Both-Sides Bound* |
+| OQ-102 | How fast does the share of pairs affirmed on both sides fall when the question is repeated, or put to several AIs? | 2026-12-30 | *The Both-Sides Bound* |
+| OQ-103 | Has the limit 1/b been stated earlier, for example for witnesses or experts? | 2026-12-30 | *The Both-Sides Bound* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
