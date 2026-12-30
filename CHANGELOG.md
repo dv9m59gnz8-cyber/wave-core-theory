@@ -459,6 +459,8 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | The Both-Sides Bound, version 1.1; both-sides-bound/README | 30 December 2026 | Corrected after the same review: the bound needs the condition that the side a person holds is not related to the shares, with a counterexample; the statement on repeated asking holds only for the same wording and product; the published figure is used only as an example; earlier work on false positives is cited |
 | both-sides-bound/index.html (new); both_sides.py | 30 December 2026 | A calculator that runs in the browser and sends nothing. In the program, the exact limit now also works for more than 1,000 pairs |
 | README.md, README.ja.md; start.html, start.ja.html | 30 December 2026 | Begin with the purpose of the framework and with what may become possible, with the reason for each. The definitions are unchanged |
+| Can describing what was said, what may matter, and what changed support psychological growth? Eleven explanations from different fields, the evidence for and against each, and tests for others to run, version 1 (docs/growth-eleven-explanations-v1.en.pdf, .en.md, -fulltext.en.html, papers/growth-eleven-explanations-v1.en.html; new, English only) | 31 December 2026 | Hypotheses with reasons and design for testing. Corrected before publication after a review by a second instance of the AI |
+| OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 31 December 2026 | Added the paper above and OQ-104 to OQ-106 |
 
 ## 4. Revision of this document
 

@@ -272,6 +272,16 @@ The following questions are posed in Sections 6 and 10 of [The Both-Sides Bound]
 | OQ-102 | How fast does the share of pairs affirmed on both sides fall when the question is repeated, or put to several AIs? | 2026-12-30 | *The Both-Sides Bound* |
 | OQ-103 | Has the limit 1/b been stated earlier, for example for witnesses or experts? | 2026-12-30 | *The Both-Sides Bound* |
 
+### 2.23 Reasons why such descriptions may support psychological growth
+
+The following three questions are posed in Section 7 of [Can describing what was said, what may matter, and what changed support psychological growth?](docs/growth-eleven-explanations-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-104 | Does writing down what was said, what may matter to the other, and what changed, together with asking the other person once a week, increase the separation of observation from inference, the number of readings, asking, and the revision of one's view more than a diary in the third person or a free diary? | 2026-12-31 | *Can describing what was said, what may matter, and what changed support psychological growth?* |
+| OQ-105 | Does asking the other person, and not writing alone or additional conversation, account for a more accurate judgement of what mattered to that person? | 2026-12-31 | *Can describing what was said, what may matter, and what changed support psychological growth?* |
+| OQ-106 | Do people who are in contact with those who practise asking come to ask others more often themselves? | 2026-12-31 | *Can describing what was said, what may matter, and what changed support psychological growth?* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
