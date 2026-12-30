@@ -402,6 +402,7 @@
 | ウェブサイトの最初のページ，README.md，README.ja.md，llms.txt，llms-full.txt | 2026年12月25日 | 上の論文への導線を加えた |
 | はじめての人のための入口のページ（start.ja.html，start.html），media/ | 2026年12月25日 | 二つの短いアニメーション（作り話。絵，声，台本はAIで制作）を加えた |
 | .zenodo.json，CITATION.cff | 2026年12月27日 | 上の論文を説明と要旨に加え，CITATION.cff の版を1.19とした |
+| README.md，README.ja.md；start.html，start.ja.html | 2026年12月30日 | 枠組みの目的と，可能になりうること（それぞれの理由を含む）を冒頭に置いた。定義は変えていない |
 
 ## 4. 本書の改訂
 

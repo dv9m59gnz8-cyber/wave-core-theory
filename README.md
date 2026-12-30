@@ -1,6 +1,20 @@
 # Wave-Core Theory (波核理論)
 
-Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory.
+Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. Its purpose is to help people notice a misunderstanding before they act on it. It does this by keeping two things apart: what a person actually said or did, and what others infer about that person.
+
+## What may become possible
+
+The following are proposals, not results. Each one gives the reason why the change is expected.
+
+| Where | What may become possible | Why it may happen |
+|---|---|---|
+| Between people who are close | A wrong guess about the other person can be corrected before it leads to a quarrel. | When a guess is written down as a guess, it can be asked about. The answer may supply information that the guess lacked. |
+| Between specialists of different fields | The point on which they actually disagree can be found sooner. | Both sides describe the same situation with the same three terms, so the two descriptions can be compared part by part. |
+| In work with an AI agent | The person's own goal can be kept through a long task, while the person remains free to change it. | What the person has confirmed is stored separately from what the AI has inferred, together with the time of confirmation. |
+| Between non-specialists and researchers | An everyday question can reach researchers as a hypothesis that they can examine. | The question is first described in the three terms and is then converted, checked, and formulated in separate steps. |
+| Within one person over the years | A person can see what has changed in their own view, and what they can no longer recall. | A dated earlier record is compared with a present record and with a recollection made before the earlier record is read. |
+
+The reasons, the conditions under which each proposal would be rejected, and the present status are given in [Proposed applications of Wave-Core Theory and their limits](docs/wave-core-proposed-applications-and-limits-v1.en.md). The framework is proposed as a method of description and has not been validated as a scientific theory. Researchers who wish to test any of these proposals are welcome.
 
 ## Start with one of these three
 
@@ -8,11 +22,11 @@ Wave-Core Theory is a conceptual framework for describing any given situation wi
 |---|---|---|
 | keep a coding agent from changing your goal by itself | [Spiral Gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) | a small plugin for Grok Build, Codex, and Claude Code; it asks you before the goal file changes |
 | find out what an AI's "you are right" is worth | [The Both-Sides Bound, calculator](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/) | an upper limit from one number, in the browser; nothing to install |
-| know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a short page for general readers, with what has not been tested |
+| know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a short page for general readers |
 
 A model-free test for developers of agents: [The Who-Said-It Test](who-said-it/README.md) shows whether the receiver of a handoff can know if the user or the agent said a sentence.
 
-Have you tried one of them? A short report in the [issues](https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues) helps most if it says where it failed.
+If you have tried one of them, please tell us how it went in the [issues](https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues). Reports of cases in which it did not work are especially helpful.
 
 日本語: [README.ja.md](README.ja.md)
 

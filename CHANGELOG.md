@@ -458,6 +458,7 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | The Who-Said-It Test, version 1.1; who-said-it/ | 30 December 2026 | Corrected after a review by a second instance of the AI. Version 1 compared only the conversation part of the requests; the script now compares the whole request, confirms that both sentences were in the history, and can store the requests. All runs were repeated, and the results are the same. Limits, the order of the sentences, and earlier work are described more exactly |
 | The Both-Sides Bound, version 1.1; both-sides-bound/README | 30 December 2026 | Corrected after the same review: the bound needs the condition that the side a person holds is not related to the shares, with a counterexample; the statement on repeated asking holds only for the same wording and product; the published figure is used only as an example; earlier work on false positives is cited |
 | both-sides-bound/index.html (new); both_sides.py | 30 December 2026 | A calculator that runs in the browser and sends nothing. In the program, the exact limit now also works for more than 1,000 pairs |
+| README.md, README.ja.md; start.html, start.ja.html | 30 December 2026 | Begin with the purpose of the framework and with what may become possible, with the reason for each. The definitions are unchanged |
 
 ## 4. Revision of this document
 
