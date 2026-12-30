@@ -2,6 +2,23 @@
 
 Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. It is proposed as a method of description and has not been validated as a scientific theory.
 
+## Start with one of these three
+
+| If you want to | Open | What you get |
+|---|---|---|
+| keep a coding agent from changing your goal by itself | [Spiral Gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) | a small plugin for Grok Build, Codex, and Claude Code; it asks you before the goal file changes |
+| find out what an AI's "you are right" is worth | [The Both-Sides Bound, calculator](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/) | an upper limit from one number, in the browser; nothing to install |
+| know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a short page for general readers, with what has not been tested |
+
+A model-free test for developers of agents: [The Who-Said-It Test](who-said-it/README.md) shows whether the receiver of a handoff can know if the user or the agent said a sentence.
+
+Have you tried one of them? A short report in the [issues](https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues) helps most if it says where it failed.
+
+日本語: [README.ja.md](README.ja.md)
+
+<details>
+<summary>All papers, tools, and guides</summary>
+
 - New here? Read the [introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html), or read the [one-page summary](SUMMARY.md)
 - To use it in a conversational AI: the [prompt](wave-core-prompt.md) and the [guide to use](HOW_TO_USE.md)
 - How the documents of this project are made, and what the author and the conversational AI each contribute: [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf)
@@ -16,6 +33,8 @@ Wave-Core Theory is a conceptual framework for describing any given situation wi
 - Whether general readers can understand the framework, what might follow, and a test a reader can take: [Can general readers understand Wave-Core Theory, and what might follow from understanding it?](docs/wave-core-comprehension-v1.en.pdf)
 - Overview of the proposed applications, each with its falsification conditions and present status: [Proposed applications of Wave-Core Theory and their limits](docs/wave-core-proposed-applications-and-limits-v1.en.md)
 - [List of documents](#3-contents), [website](https://dv9m59gnz8-cyber.github.io/wave-core-theory/), 日本語: [README.ja.md](README.ja.md)
+
+</details>
 
 Type: public repository of research materials (a proposed conceptual framework, a prompt for conversational AI, trial records, and a verification plan)  
 Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution). ORCID iD: [0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)  
