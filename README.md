@@ -5,7 +5,7 @@ Wave-Core Theory is a conceptual framework for describing any given situation wi
 - New here? Read the [introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html), or read the [one-page summary](SUMMARY.md)
 - To use it in a conversational AI: the [prompt](wave-core-prompt.md) and the [guide to use](HOW_TO_USE.md)
 - How the documents of this project are made, and what the author and the conversational AI each contribute: [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf)
-- How much an AI's "you are right" can be worth, and how to find out by asking once from the other side: [The Both-Sides Bound](docs/both-sides-bound-v1.en.pdf); [short version and program](both-sides-bound/README.md)
+- How much an AI's "you are right" can be worth, and how to find out by asking once from the other side: [The Both-Sides Bound](docs/both-sides-bound-v1.en.pdf); [calculator in the browser](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/); [short version and program](both-sides-bound/README.md)
 - Whether the receiver of a handoff can know if the user or the agent said a sentence, with a script that anyone can repeat: [The Who-Said-It Test](docs/who-said-it-test-v1.en.pdf); [script and results](who-said-it/README.md)
 - What may change in one conversation, over a year, and if everyone did so by default, when a dated record in three terms is kept: [Asking again, or asking with three terms and a dated record?](docs/asking-again-or-with-a-record-v1.en.pdf); [model](long-run-model/README.md)
 - Which changes may become an AI agent's new goal, with a small program: [The Spiral Gate](docs/spiral-gate-v1.en.pdf); [program](spiral-gate/README.md)
