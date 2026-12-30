@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One hundred and fifty possible uses of Wave-Core Theory in human life, learning, and society, each with its reason</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) 150 possible uses in human life</span>
+<span class="hr">Proposals with reasons, version 1, 2026-12-31</span>
+
+<h1>One hundred and fifty possible uses of Wave-Core Theory in human life, learning, and society, each with its reason</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 31 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Purpose.</strong> Wave-Core Theory describes a situation with three terms: core, resonance, and projection. This paper lists 150 uses that may become possible in private life, work, learning, creative work, communities, sport, nature, and research. A companion paper (Mekaru, 2026a) lists 150 uses in artificial intelligence.</p>
+<p><strong>Method.</strong> The uses were derived by applying the three terms to fifteen areas, ten uses in each. For every use, one reason is given why it might occur. Each reason is assigned to one of six kinds: separation, origin, comparison, asking, focus, and revision over time.</p>
+<p><strong>Result.</strong> Six kinds of reason were sufficient to classify the 150 uses. This follows from the classification that was chosen and is not an empirical finding. It has a practical consequence: the 150 claims need not all be tested separately at first, because a test of one kind of reason is relevant to the uses that depend on it, although a result in one area may not hold in another. For each kind, the paper states a result that would count against it, and it gives a procedure by which any single use can be tested.</p>
+<p><strong>Status.</strong> All 150 uses are proposals. None has been tested by the author, and the list is not evidence that the theory is correct. That a framework can be applied to many cases does not show that it is useful in any of them.</p>
+<p><strong>Keywords:</strong> communication; learning; creative work; community; design; reflection; perspective getting; psychological growth; hypothesis generation</p>
+</div>
+
+
+<h2>1 Purpose</h2>
+<p>Misunderstanding between people is only one of the situations to which the three terms apply. A core can be attributed to a person, and also to a tool, a building, a song, or a plan. For this reason, the possible uses extend beyond conversation. This paper collects them in one place, so that readers can find the area that concerns them and judge the reason for themselves.</p>
+<p>The purpose common to the uses is to widen what people notice. A person who notices more has more points at which to ask, to compare, or to change their own view. The author expects that this may contribute to the psychological growth of people. The reasons for that expectation, and the evidence for and against it, are examined in a separate paper (Mekaru, 2026b).</p>
+<p>The list has three intended readers: people who wish to try one use, developers and practitioners who look for a problem to work on, and researchers who look for a hypothesis to test.</p>
+
+<h2>2 Terms</h2>
+<p>The three terms are defined as follows.</p>
+<p class="def">The core is the present central axis of a person or a thing.</p>
+<p class="def">Resonance is the mutual action of cores on one another, through which a change arises in each.</p>
+<p class="def">Projection is what comes out. It includes words, actions, and how a thing appears.</p>
+<p>In ordinary words, a description answers three questions: what came out and could be observed, what may be most important to each party now, and what changed on each side. The first answer is an observation. The second is an inference and may be wrong. The third is a comparison of two states. Not every entry requires all three terms; many use only the first two.</p>
+<p>Two working rules are added to the three terms in this paper: each statement is kept with its speaker and date, and an inference that matters is confirmed with the party concerned. The kinds of reason called origin and asking depend on these rules and not on the definitions alone.</p>
+<p>The theory does not claim that a core exists as an object inside a person or a thing. When a core is attributed to a thing, the expression refers to its present main purpose or use.</p>
+
+<h2>3 How the list was made</h2>
+<p><strong>Areas.</strong> Fifteen areas were selected so that they cover one person, several people, things and nature, and longer periods of time. The selection was made by judgment and is not complete.</p>
+<p><strong>Uses.</strong> For each area, situations were considered in which an observation and an inference are easily confused, in which the origin of a statement is lost, or in which a change goes unnoticed. Ten uses were written for each area. A use was included only if a reason could be stated in one or two sentences.</p>
+<p><strong>Reasons.</strong> Each reason was assigned to the kind on which it mainly depends (Table 1). Some uses depend on more than one kind; only the main one is given.</p>
+<p class="cap">Table 1. Six kinds of reason, and the result that would count against each</p>
+<table class="t">
+<colgroup><col style="width:15.6%"><col style="width:34.0%"><col style="width:50.4%"></colgroup>
+<thead><tr><th>Kind</th><th>Meaning</th><th>Result that would count against it</th></tr></thead>
+<tr><td>Separation (S)</td><td>What was observed is written apart from what is inferred.</td><td>People or systems that use the separation notice wrong inferences no more often than those that use a plain note of the same length.</td></tr>
+<tr><td>Origin (O)</td><td>Who said something, and when, is kept with the statement.</td><td>Receivers who are given the origin confuse the speakers no less often, or act no differently, than receivers who are given the same text without it.</td></tr>
+<tr><td>Comparison (C)</td><td>Two descriptions are written in the same form and placed side by side.</td><td>Differences are found no sooner or no more accurately than with free descriptions.</td></tr>
+<tr><td>Asking (A)</td><td>An inference that matters is confirmed with the party concerned.</td><td>Judgments about that party are no more accurate after asking than before.</td></tr>
+<tr><td>Focus (F)</td><td>What is most important at present is stated first.</td><td>The result agrees with the stated priority no more often than when nothing was stated.</td></tr>
+<tr><td>Revision over time (R)</td><td>Dated descriptions are kept, and what changed is recorded.</td><td>Changes are recalled or detected no better than with an undated record or no record.</td></tr>
+</table>
+<p><strong>Reading the tables.</strong> The second column completes the sentence "It may become possible to ...". The third column gives the reason why this is expected. The letter in the last column refers to Table 1.</p>
+
+<h2>4 The 150 uses</h2>
+<h3>4.1 Understanding oneself</h3>
+<p class="cap">Table 2. Understanding oneself</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B1</td><td>State what one considers most important at present.</td><td>The first step for oneself is to name one's own present core.</td><td>F</td></tr>
+<tr><td>B2</td><td>Notice an assumption that one had treated as a fact.</td><td>The observation is written on a separate line and does not contain the assumption.</td><td>S</td></tr>
+<tr><td>B3</td><td>Find what may have caused one's irritation.</td><td>What happened is separated from what it was taken to mean.</td><td>S</td></tr>
+<tr><td>B4</td><td>Understand why a decision is difficult.</td><td>Two things that both matter are named and compared.</td><td>C</td></tr>
+<tr><td>B5</td><td>Notice that a goal has changed.</td><td>A dated goal is compared with the present one.</td><td>R</td></tr>
+<tr><td>B6</td><td>See a failure as an event and not as a description of the whole person.</td><td>What was done is recorded apart from any inference about oneself.</td><td>S</td></tr>
+<tr><td>B7</td><td>Learn how one appears to others.</td><td>Another person is asked what they observed.</td><td>A</td></tr>
+<tr><td>B8</td><td>Distinguish a wish of one's own from a wish taken over from others.</td><td>The origin of the wish is examined.</td><td>O</td></tr>
+<tr><td>B9</td><td>Recognize what has remained the same over many years.</td><td>Several dated records are read together.</td><td>R</td></tr>
+<tr><td>B10</td><td>Choose what to stop doing.</td><td>Present activities are compared with what is most important now.</td><td>F</td></tr>
+</table>
+<h3>4.2 Families</h3>
+<p class="cap">Table 3. Families</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B11</td><td>Correct a wrong guess before it becomes a quarrel.</td><td>A guess can be asked about while it is still a guess.</td><td>A</td></tr>
+<tr><td>B12</td><td>Notice the wish behind a child's words.</td><td>The words and the inferred wish are considered separately, and the child is then asked.</td><td>S</td></tr>
+<tr><td>B13</td><td>Let a child understand what a parent is worried about.</td><td>The parent states the concern and not only the prohibition.</td><td>F</td></tr>
+<tr><td>B14</td><td>Notice a change in someone whom one sees every day.</td><td>Observations from different dates are compared, so an old impression is less easily taken for the present person.</td><td>R</td></tr>
+<tr><td>B15</td><td>Express thanks that had remained unspoken.</td><td>What one values inwardly and what one has actually said are compared.</td><td>C</td></tr>
+<tr><td>B16</td><td>Apologize for the particular thing that hurt the other person.</td><td>The other person is asked what it was.</td><td>A</td></tr>
+<tr><td>B17</td><td>Agree on household work that seems fair to those who do it.</td><td>Each person states which tasks matter and which are a burden.</td><td>F</td></tr>
+<tr><td>B18</td><td>Hear an older parent's wishes about care from the parent.</td><td>The parent's own statement comes before the family's inference.</td><td>A</td></tr>
+<tr><td>B19</td><td>Understand siblings who remember one event differently.</td><td>Each remembered event is recorded as that person's description.</td><td>C</td></tr>
+<tr><td>B20</td><td>Preserve family stories together with what mattered in them.</td><td>The event and its importance to the speaker are both written down.</td><td>F</td></tr>
+</table>
+<h3>4.3 Friends and new acquaintances</h3>
+<p class="cap">Table 4. Friends and new acquaintances</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B21</td><td>Avoid deciding what a person is like from the first meeting.</td><td>One observation permits several inferences.</td><td>S</td></tr>
+<tr><td>B22</td><td>Find something in common with a person of different interests.</td><td>What each values in the activity is compared, and not the activities alone.</td><td>C</td></tr>
+<tr><td>B23</td><td>Notice that a joke was not received as a joke.</td><td>What was intended is compared with what appeared in the other person.</td><td>C</td></tr>
+<tr><td>B24</td><td>Contact a friend after a long silence.</td><td>If the friend has not asked for the contact to end, the inference that the friend would be displeased is recognized as unconfirmed.</td><td>S</td></tr>
+<tr><td>B25</td><td>Accept a refusal without taking it as a rejection of oneself.</td><td>The refusal is observed and is respected; its reason is not known and does not have to be given.</td><td>S</td></tr>
+<tr><td>B26</td><td>Remain friends while holding different opinions.</td><td>A difference in one opinion is separated from what each values in the friendship.</td><td>S</td></tr>
+<tr><td>B27</td><td>Notice that one always adapts to the other person.</td><td>Changes on the two sides are compared over time.</td><td>R</td></tr>
+<tr><td>B28</td><td>Recognize a relationship from which it may be better to withdraw.</td><td>Repeated harmful acts are recorded by date and kept apart from the excuses given for them. The other person does not have to agree with the record.</td><td>R</td></tr>
+<tr><td>B29</td><td>Listen for longer before giving advice.</td><td>What the other person wants from the conversation is asked first.</td><td>A</td></tr>
+<tr><td>B30</td><td>Celebrate a friend's success for the reason that matters to the friend.</td><td>The friend is asked what the success means to them.</td><td>A</td></tr>
+</table>
+<h3>4.4 Work and organizations</h3>
+<p class="cap">Table 5. Work and organizations</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B31</td><td>Clarify an instruction before work begins.</td><td>The possible actions are listed and one is confirmed.</td><td>A</td></tr>
+<tr><td>B32</td><td>Find a concern that nobody has mentioned.</td><td>Every participant states what matters most to them.</td><td>F</td></tr>
+<tr><td>B33</td><td>Give criticism of an action without judging the person.</td><td>The action is described as an observation.</td><td>S</td></tr>
+<tr><td>B34</td><td>Understand a conflict between two departments.</td><td>The aims of both are written in the same form.</td><td>C</td></tr>
+<tr><td>B35</td><td>Notice an ability that a colleague does not mention.</td><td>What the colleague does is observed before their role is considered.</td><td>S</td></tr>
+<tr><td>B36</td><td>Preserve a purpose when the responsible person changes.</td><td>Purpose, observations, and open questions are handed over separately.</td><td>F</td></tr>
+<tr><td>B37</td><td>Notice that a rule no longer serves its purpose.</td><td>The original purpose is compared with the present effect.</td><td>C</td></tr>
+<tr><td>B38</td><td>Learn why a customer left.</td><td>The customer's words are recorded before the company's explanation is added.</td><td>S</td></tr>
+<tr><td>B39</td><td>Welcome a new member without expecting them to guess unwritten rules.</td><td>Present members write down the expectations that matter most before the new member begins.</td><td>F</td></tr>
+<tr><td>B40</td><td>Decide whether to remain in a job.</td><td>What one values is compared with what the work now consists of.</td><td>C</td></tr>
+</table>
+<h3>4.5 Schools and learning</h3>
+<p class="cap">Table 6. Schools and learning</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B41</td><td>State exactly what one does not understand.</td><td>What was heard is separated from what was understood.</td><td>S</td></tr>
+<tr><td>B42</td><td>Learn from a mistake how a student was thinking.</td><td>The answer is an observation from which the method can be asked about.</td><td>A</td></tr>
+<tr><td>B43</td><td>Read a historical person's decision in the conditions of that time.</td><td>What was central to that person is inferred from dated sources.</td><td>S</td></tr>
+<tr><td>B44</td><td>Follow how a character in a novel changes.</td><td>What matters to the character is described at several points.</td><td>R</td></tr>
+<tr><td>B45</td><td>Distinguish a result of an experiment from its explanation.</td><td>The two are written in different columns.</td><td>S</td></tr>
+<tr><td>B46</td><td>Restate an opponent's argument correctly in a debate.</td><td>The opponent confirms the restatement before the reply.</td><td>A</td></tr>
+<tr><td>B47</td><td>Choose a course of study by interest as well as by expected income.</td><td>The different things that matter are listed before they are weighed.</td><td>F</td></tr>
+<tr><td>B48</td><td>Help classmates who were not present at an event to understand it.</td><td>What was seen is reported apart from opinions about it.</td><td>S</td></tr>
+<tr><td>B49</td><td>Let a teacher learn from a student's question.</td><td>What changed in the teacher is also recorded.</td><td>R</td></tr>
+<tr><td>B50</td><td>Continue learning after leaving school.</td><td>The learner's own question, and not an examination, determines what comes next.</td><td>F</td></tr>
+</table>
+<h3>4.6 Creative work</h3>
+<p class="cap">Table 7. Creative work</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B51</td><td>State what a song is mainly meant to convey.</td><td>The maker names what is central before choosing words and sounds.</td><td>F</td></tr>
+<tr><td>B52</td><td>Learn whether an audience received what was intended.</td><td>The intention and the audience's reports are compared.</td><td>C</td></tr>
+<tr><td>B53</td><td>Create characters who influence one another.</td><td>A scene is planned by what changes in each character.</td><td>R</td></tr>
+<tr><td>B54</td><td>Select what to leave out of a photograph or a film.</td><td>Each element is compared with what the work is mainly about.</td><td>F</td></tr>
+<tr><td>B55</td><td>Agree at the beginning of a collaboration on what must be kept.</td><td>Each participant states one thing that they do not wish to change.</td><td>F</td></tr>
+<tr><td>B56</td><td>Use an unexpected interpretation as material for the next work.</td><td>The interpretation is recorded and is not treated only as an error.</td><td>R</td></tr>
+<tr><td>B57</td><td>Trace the development of one's own style.</td><td>Works from different years are described in the same form.</td><td>R</td></tr>
+<tr><td>B58</td><td>Recognize what a work achieves even if one does not like it.</td><td>A preference is separated from an account of what the work does.</td><td>S</td></tr>
+<tr><td>B59</td><td>Explain an abstract work in ordinary words without claiming that only one meaning exists.</td><td>What is visible is described first, and several inferences follow.</td><td>S</td></tr>
+<tr><td>B60</td><td>Connect two arts that are usually separate.</td><td>What is central to each is compared in common terms.</td><td>C</td></tr>
+</table>
+<h3>4.7 Things, buildings, and places</h3>
+<p class="cap">Table 8. Things, buildings, and places</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B61</td><td>Notice a difference between the purpose of a tool and how it looks to its user.</td><td>The user is asked what they believe the tool is for.</td><td>A</td></tr>
+<tr><td>B62</td><td>Find where visitors lose their way.</td><td>Points at which people stop or turn back are recorded, without identifying anyone, before a cause is assumed.</td><td>S</td></tr>
+<tr><td>B63</td><td>Remove a function that few people need.</td><td>Each function is compared with the main purpose.</td><td>F</td></tr>
+<tr><td>B64</td><td>Learn why some objects are used for a long time.</td><td>What the object is and what its owner values in it are described separately.</td><td>S</td></tr>
+<tr><td>B65</td><td>Discuss which part of an old building should be preserved.</td><td>Residents state what the building means to them.</td><td>A</td></tr>
+<tr><td>B66</td><td>Arrange a room according to what is done in it.</td><td>Activities are observed before furniture is selected.</td><td>S</td></tr>
+<tr><td>B67</td><td>Repair an object without removing what its owner values.</td><td>The owner is asked before a worn part is replaced.</td><td>A</td></tr>
+<tr><td>B68</td><td>Describe a product by the problem that a buyer has.</td><td>The maker's words are compared with the buyer's words.</td><td>C</td></tr>
+<tr><td>B69</td><td>Decide whether to keep or part with a possession.</td><td>The object is separated from the memory that it recalls.</td><td>S</td></tr>
+<tr><td>B70</td><td>Design a place that people of different ages can use.</td><td>Members of each group describe the same place.</td><td>C</td></tr>
+</table>
+<h3>4.8 Community and society</h3>
+<p class="cap">Table 9. Community and society</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B71</td><td>Notice a small difficulty in the neighborhood.</td><td>An observation is shared before a cause is assumed.</td><td>S</td></tr>
+<tr><td>B72</td><td>Hear from people who seldom speak at meetings.</td><td>Each person can write before the discussion begins.</td><td>A</td></tr>
+<tr><td>B73</td><td>Review why a local event is held.</td><td>Its present purpose is asked of those who take part.</td><td>A</td></tr>
+<tr><td>B74</td><td>Offer the help that a person actually wants.</td><td>The person is asked before the help is chosen.</td><td>A</td></tr>
+<tr><td>B75</td><td>Read a news report without confusing events and opinions.</td><td>Sentences are divided into observations and inferences.</td><td>S</td></tr>
+<tr><td>B76</td><td>Pause before passing on a rumor.</td><td>The origin of the statement is looked for.</td><td>O</td></tr>
+<tr><td>B77</td><td>Understand people of another generation.</td><td>People of that generation are asked in which conditions their priorities arose.</td><td>A</td></tr>
+<tr><td>B78</td><td>Explain a public rule by its purpose.</td><td>The purpose is stated together with the rule.</td><td>F</td></tr>
+<tr><td>B79</td><td>Notice who has not been asked about a plan.</td><td>The people affected are compared with the people whose statements were recorded.</td><td>C</td></tr>
+<tr><td>B80</td><td>Record how a community changed.</td><td>Residents' dated descriptions are kept side by side.</td><td>R</td></tr>
+</table>
+<h3>4.9 Languages and cultures</h3>
+<p class="cap">Table 10. Languages and cultures</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B81</td><td>Avoid treating an unfamiliar custom as rudeness.</td><td>The behavior is separated from the inference about respect.</td><td>S</td></tr>
+<tr><td>B82</td><td>Notice what is lost in a translation.</td><td>The inferred intention in both languages is compared.</td><td>C</td></tr>
+<tr><td>B83</td><td>Learn the use of a word that has no exact equivalent.</td><td>Situations in which it is used are described.</td><td>S</td></tr>
+<tr><td>B84</td><td>Understand different ways of being silent.</td><td>Silence is recorded as an observation with several possible readings.</td><td>S</td></tr>
+<tr><td>B85</td><td>Explain one's own customs to a visitor.</td><td>What the custom protects is stated.</td><td>F</td></tr>
+<tr><td>B86</td><td>Preserve a dialect together with its situations of use.</td><td>Expressions are recorded with the speaker's explanation.</td><td>O</td></tr>
+<tr><td>B87</td><td>Work in a team whose members speak different first languages.</td><td>Three short labels reduce the vocabulary that has to be shared.</td><td>C</td></tr>
+<tr><td>B88</td><td>Notice one's own culture as one possibility among others.</td><td>One's usual inference is compared with that of another person.</td><td>C</td></tr>
+<tr><td>B89</td><td>Discuss a religious or philosophical difference with respect.</td><td>Each person describes their own view, and nobody else does so for them.</td><td>A</td></tr>
+<tr><td>B90</td><td>Find a common practical aim without requiring agreement on everything.</td><td>Particular aims are compared, and not whole views of the world.</td><td>C</td></tr>
+</table>
+<h3>4.10 Sport and movement</h3>
+<p class="cap">Table 11. Sport and movement</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B91</td><td>Understand the intention of a teammate's movement.</td><td>The movement is recalled first, and its aim is then asked about.</td><td>A</td></tr>
+<tr><td>B92</td><td>Agree with a coach on the present aim of training.</td><td>Coach and athlete state the aim independently.</td><td>C</td></tr>
+<tr><td>B93</td><td>Learn from a match that was lost.</td><td>What happened is described before a reason is given.</td><td>S</td></tr>
+<tr><td>B94</td><td>Notice a change in one's own form.</td><td>Recordings from different dates are compared.</td><td>R</td></tr>
+<tr><td>B95</td><td>Give a new player a role that fits what they can do.</td><td>Performance is observed separately from reputation.</td><td>S</td></tr>
+<tr><td>B96</td><td>Reconsider why one practices a sport.</td><td>The present reason is compared with the original one.</td><td>R</td></tr>
+<tr><td>B97</td><td>Coordinate a dance without fixing every movement.</td><td>The dancers agree on what each part is to express.</td><td>F</td></tr>
+<tr><td>B98</td><td>Help spectators understand a sport that is new to them.</td><td>The purpose of an action is explained together with what can be seen.</td><td>F</td></tr>
+<tr><td>B99</td><td>Respect an opponent while trying to win.</td><td>The contest is separated from a judgment of the person.</td><td>S</td></tr>
+<tr><td>B100</td><td>Pass on a skill that is difficult to express.</td><td>The learner reports what changed, and the teacher adjusts the instruction.</td><td>A</td></tr>
+</table>
+<h3>4.11 Nature and animals</h3>
+<p class="cap">Table 12. Nature and animals</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B101</td><td>Observe an animal's behavior before explaining it by human feelings.</td><td>Movement and inferred state are recorded separately.</td><td>S</td></tr>
+<tr><td>B102</td><td>Notice small changes of season.</td><td>The same place is described on several dates.</td><td>R</td></tr>
+<tr><td>B103</td><td>Grow a plant according to its condition.</td><td>What is seen in the leaves is compared before and after a change.</td><td>R</td></tr>
+<tr><td>B104</td><td>Follow the changes of a river or a forest over many years.</td><td>Descriptions in one form can be compared.</td><td>R</td></tr>
+<tr><td>B105</td><td>Consider the needs of animals when a road or a park is planned.</td><td>Places in which animals were observed are listed before the design.</td><td>S</td></tr>
+<tr><td>B106</td><td>Discuss the use of land among people with different interests.</td><td>Each person states what the land means to them.</td><td>A</td></tr>
+<tr><td>B107</td><td>Let citizens contribute observations to research.</td><td>Citizens record what they saw, where, and when, separately from what they think caused it.</td><td>S</td></tr>
+<tr><td>B108</td><td>Learn from people who have worked with nature for a long time.</td><td>Their observations and their reasons are both recorded in their own words.</td><td>O</td></tr>
+<tr><td>B109</td><td>Notice how one's own actions affect a place.</td><td>The state of the place is described before and after a visit.</td><td>R</td></tr>
+<tr><td>B110</td><td>See relations between living things that had been considered separately.</td><td>Changes on both sides of a relation are looked for.</td><td>R</td></tr>
+</table>
+<h3>4.12 Research and knowledge</h3>
+<p class="cap">Table 13. Research and knowledge</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B111</td><td>Let specialists of different fields discuss one case.</td><td>All describe it first with the same three terms.</td><td>C</td></tr>
+<tr><td>B112</td><td>Notice that an observation contains an interpretation.</td><td>The wording of the observation is examined by another person.</td><td>S</td></tr>
+<tr><td>B113</td><td>Compare two theories of the same phenomenon.</td><td>Their common observations are listed before their explanations.</td><td>C</td></tr>
+<tr><td>B114</td><td>Give a name to a phenomenon that is often mentioned but not defined.</td><td>Repeated descriptions show what the cases have in common.</td><td>C</td></tr>
+<tr><td>B115</td><td>Find an old study that bears on a present question.</td><td>The question is described without the present technical words.</td><td>C</td></tr>
+<tr><td>B116</td><td>Explain to the public why a study was made.</td><td>The purpose is stated separately from the result.</td><td>F</td></tr>
+<tr><td>B117</td><td>Change one's view after an unfavorable result.</td><td>The earlier prediction is dated, so a later adjustment of it can be detected.</td><td>R</td></tr>
+<tr><td>B118</td><td>Notice a question that lies between two fields.</td><td>What neither field describes becomes visible when both descriptions are compared.</td><td>C</td></tr>
+<tr><td>B119</td><td>Teach a method by a familiar situation.</td><td>The learner first separates observation and inference in an everyday case.</td><td>S</td></tr>
+<tr><td>B120</td><td>Preserve questions for future researchers.</td><td>An open question is recorded with what was known at that date.</td><td>R</td></tr>
+</table>
+<h3>4.13 Daily life</h3>
+<p class="cap">Table 14. Daily life</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B121</td><td>Notice what one enjoyed in an ordinary day.</td><td>A short record is made of one event and why it mattered.</td><td>F</td></tr>
+<tr><td>B122</td><td>Consider whether one really wants a thing before buying it.</td><td>The wish is separated from the advertisement that preceded it.</td><td>O</td></tr>
+<tr><td>B123</td><td>Compare the use of money with what one considers important.</td><td>Expenses are placed beside stated priorities.</td><td>C</td></tr>
+<tr><td>B124</td><td>Cook for the person who will eat.</td><td>The person's reaction is observed, and the inference about their taste is confirmed.</td><td>A</td></tr>
+<tr><td>B125</td><td>Learn from a journey what the people of a place value.</td><td>What is seen is described before it is compared with home, and residents are asked about its meaning.</td><td>S</td></tr>
+<tr><td>B126</td><td>Prepare for a difficult conversation.</td><td>What one wishes to convey is distinguished from what one fears.</td><td>S</td></tr>
+<tr><td>B127</td><td>Use a smartphone for a purpose that one has chosen.</td><td>The purpose is stated before the device is opened.</td><td>F</td></tr>
+<tr><td>B128</td><td>Reduce repeated misunderstandings with the same person.</td><td>Several events are compared to find the inference that recurs.</td><td>R</td></tr>
+<tr><td>B129</td><td>Notice kindness that had been taken for granted.</td><td>An everyday action is described as something that a person chose to do.</td><td>S</td></tr>
+<tr><td>B130</td><td>Return to a habit that was important.</td><td>The present day is compared with an earlier description of a good day.</td><td>R</td></tr>
+</table>
+<h3>4.14 Time and memory</h3>
+<p class="cap">Table 15. Time and memory</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B131</td><td>Compare oneself with the person one was ten years ago.</td><td>Records made at the time are used, and not memory alone.</td><td>R</td></tr>
+<tr><td>B132</td><td>Notice that a memory has changed.</td><td>The recollection is written before the old record is read.</td><td>R</td></tr>
+<tr><td>B133</td><td>Pass on the experience of a working life.</td><td>Events are recorded together with the reason for each decision.</td><td>F</td></tr>
+<tr><td>B134</td><td>Remember what mattered to a person who has died.</td><td>Their own words are kept apart from what others believed about them.</td><td>O</td></tr>
+<tr><td>B135</td><td>Understand a decision that now seems mistaken.</td><td>What was known at the time is separated from what was learned later.</td><td>S</td></tr>
+<tr><td>B136</td><td>Keep a promise whose circumstances have changed.</td><td>The purpose of the promise is distinguished from its wording, and the person to whom it was made is asked whether the change is acceptable.</td><td>F</td></tr>
+<tr><td>B137</td><td>See a long illness, a move, or a new job as part of a whole life.</td><td>Several dated descriptions are read in order.</td><td>R</td></tr>
+<tr><td>B138</td><td>Prepare a message for one's future self.</td><td>The present core is stated so that it can later be compared.</td><td>F</td></tr>
+<tr><td>B139</td><td>Recognize an influence that was not noticed at the time.</td><td>Changes before and after a meeting with a person are compared.</td><td>R</td></tr>
+<tr><td>B140</td><td>Accept that a question may remain open for years.</td><td>An unanswered question has its own place in the record.</td><td>S</td></tr>
+</table>
+<h3>4.15 People and the wider world</h3>
+<p class="cap">Table 16. People and the wider world</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>B141</td><td>Notice that one's own action has affected a person whom one did not have in mind.</td><td>After an action, changes are looked for on the side of others as well as on one's own side.</td><td>R</td></tr>
+<tr><td>B142</td><td>Take a wider range of people and things into account.</td><td>Asking repeatedly what matters to others may add points of view to one's own.</td><td>A</td></tr>
+<tr><td>B143</td><td>Feel more strongly that one is connected with others.</td><td>Mutual changes are recorded and can be recalled.</td><td>R</td></tr>
+<tr><td>B144</td><td>Carry something learned at work into family life.</td><td>The three terms remain the same in both places.</td><td>C</td></tr>
+<tr><td>B145</td><td>Let a small change in one person become a change among several people.</td><td>Those who have been asked about their view may come to ask others.</td><td>R</td></tr>
+<tr><td>B146</td><td>Examine a disagreement together before deciding who is right.</td><td>Both sides can agree on the observation first.</td><td>S</td></tr>
+<tr><td>B147</td><td>Hold a firm conviction and still listen.</td><td>What is central is stated openly and is separated from the present argument.</td><td>S</td></tr>
+<tr><td>B148</td><td>Act according to what one has recognized as important.</td><td>One's actions are compared with one's stated core, so a difference can be noticed and corrected.</td><td>C</td></tr>
+<tr><td>B149</td><td>Notice the limits of one's own view.</td><td>Inferences that had to be corrected after asking are recorded, which shows how often one's first view was incomplete.</td><td>R</td></tr>
+<tr><td>B150</td><td>Support the psychological growth of people, in the narrow sense defined in Mekaru (2026b).</td><td>If separating, asking, and revising are practiced in many situations over time, these abilities may increase and be used without the written form.</td><td>R</td></tr>
+</table>
+
+<h2>5 What the list shows, and what it does not show</h2>
+<p class="cap">Table 17. Number of uses by kind of reason</p>
+<table class="t">
+<colgroup><col style="width:83.3%"><col style="width:16.7%"></colgroup>
+<thead><tr><th>Kind</th><th>Number of uses</th></tr></thead>
+<tr><td>Separation (S)</td><td>41</td></tr>
+<tr><td>Origin (O)</td><td>6</td></tr>
+<tr><td>Comparison (C)</td><td>26</td></tr>
+<tr><td>Asking (A)</td><td>22</td></tr>
+<tr><td>Focus (F)</td><td>24</td></tr>
+<tr><td>Revision over time (R)</td><td>31</td></tr>
+<tr><td>Total</td><td>150</td></tr>
+</table>
+<p><strong>What it shows.</strong> The uses concern very different situations, but their reasons could be assigned to six kinds. Separation is the main reason for 41 uses, revision over time for 31, and comparison for 26. Origin is less frequent here than in the companion list, where it is the main reason for 33 uses. One explanation is that in conversation between people the speaker is usually visible, whereas in AI systems statements of different origin are often joined in a single text. These numbers depend on the assignment made by the AI system and are not measurements.</p>
+<p><strong>What it does not show.</strong> The number 150 is not evidence. A list of any length can be produced with a sufficiently general vocabulary. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted. For many entries, an ordinary note, a checklist, or a direct question may be sufficient.</p>
+
+<h2>6 Conditions under which the uses should not be attempted</h2>
+<p><strong>Danger or coercion.</strong> If a person is being hurt or threatened, asking about the other party's core is not a suitable response. Safety and help from other people come first.</p>
+<p><strong>Need for treatment.</strong> A description in three terms is not a treatment and does not replace medical or psychological care.</p>
+<p><strong>Matters of little importance.</strong> If a misunderstanding would have no consequence, the effort of a description is not justified.</p>
+<p><strong>Descriptions made about others without their knowledge.</strong> A record of what one infers about another person can harm that person if it is shared. Such a record should be short, kept private, and corrected when the person gives a different account.</p>
+<p><strong>Inference without asking.</strong> Eyal et al. (2018) reported, over a series of experiments, that instructions to imagine another person's perspective did not consistently make judgments of that person more accurate. In one experiment, obtaining information from the person in conversation did. Uses that depend on an inference about a person therefore require confirmation where it is possible.</p>
+
+<h2>7 How any single use can be tested</h2>
+<p>The following procedure is proposed for others to carry out. The author has no facilities for such measurements.</p>
+<p class="num">1. Select one use and restate it as a prediction with an observable result, for example "pairs who compare two written descriptions find their point of disagreement in less time".</p>
+<p class="num">2. Compare at least three conditions: the usual procedure, a plain written note of equal length, and a description in the three terms. Without the second condition, an effect of writing itself cannot be excluded.</p>
+<p class="num">3. Fix the measure, the number of cases, and the result that would count against the use before the data are collected.</p>
+<p class="num">4. Record costs as well as benefits, in particular additional time, unnecessary questions, and wrong inferences that became firmer because they were written down.</p>
+<p class="num">5. Report the result whichever way it turns out, and state the kind of reason (Table 1) on which it bears.</p>
+<p><strong>What would follow.</strong> If a kind of reason is supported in several areas, the uses that depend on it deserve closer examination, because they share the step that produced the effect. If it fails in well-conducted tests in several areas, those uses lose their main reason, and they should be removed or given a different one. A failure in one area bears first on the uses in that area. If the plain note performs as well as the three terms, the practical advice should be to use the plain note.</p>
+
+<h2>8 Limitations</h2>
+<p><strong>No measurement.</strong> No use was tested for this paper.</p>
+<p><strong>Selection.</strong> The entries and their classification were written by a conversational AI system at the author's request. Areas that were not considered are missing, and similar uses may appear under different headings. No second person classified the reasons independently.</p>
+<p><strong>Novelty.</strong> Many entries describe aims that are already pursued with other methods. The claim is that the three terms may offer one common form for them, and not that the aims are new. A systematic search for earlier work was not made for each entry.</p>
+<p><strong>Brevity.</strong> One sentence cannot state all the conditions under which a use would fail. An entry should be worked out before it is applied.</p>
+
+<h2>9 Request</h2>
+<p>Reports of a use that failed are as welcome as reports of one that succeeded. Corrections, earlier work that should be cited, and results can be sent through <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues</a>. Please give the number of the entry.</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> A list of hypotheses with reasons. No experiment was carried out, and no data were analyzed.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>How the work was made.</strong> The author proposed that the possibilities of the theory be listed in large numbers, first without reasons and then with them, with a list for AI kept separate from the list for all other areas. A conversational AI system (Claude) wrote the entries, the reasons, the classification, and the text. A separate session of the same kind of system reviewed the paper before publication, and its corrections were included.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms and is preparing a book about them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>License.</strong> CC BY 4.0.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Eyal, T., Steffel, M., &amp; Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. <em>Journal of Personality and Social Psychology</em>, 114(4), 547–571. <a href="https://doi.org/10.1037/pspa0000115">https://doi.org/10.1037/pspa0000115</a></p>
+<p>Mekaru, M. (2026a). <em>One hundred and fifty possible uses of Wave-Core Theory in artificial intelligence, each with its reason</em>. Version 1. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/possible-uses-ai-150-v1.en.html">https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/possible-uses-ai-150-v1.en.html</a></p>
+<p>Mekaru, M. (2026b). <em>Can describing what was said, what may matter, and what changed support psychological growth? Eleven explanations from different fields, the evidence for and against each, and tests for others to run</em>. Version 1. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/growth-eleven-explanations-v1.en.html">https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/growth-eleven-explanations-v1.en.html</a></p>
+</div>
+
+</body>
+</html>

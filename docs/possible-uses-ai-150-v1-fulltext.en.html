@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One hundred and fifty possible uses of Wave-Core Theory in artificial intelligence, each with its reason</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) 150 possible uses in artificial intelligence</span>
+<span class="hr">Proposals with reasons, version 1, 2026-12-31</span>
+
+<h1>One hundred and fifty possible uses of Wave-Core Theory in artificial intelligence, each with its reason</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 31 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Purpose.</strong> Wave-Core Theory describes a situation with three terms: core, resonance, and projection. This paper lists 150 uses that may become possible in the design, use, and evaluation of artificial intelligence (AI). A companion paper (Mekaru, 2026) lists 150 uses in human life, learning, and society.</p>
+<p><strong>Method.</strong> The uses were derived by applying the three terms to fifteen areas, ten uses in each. For every use, one reason is given why it might occur. Each reason is assigned to one of six kinds: separation, origin, comparison, asking, focus, and revision over time.</p>
+<p><strong>Result.</strong> Six kinds of reason were sufficient to classify the 150 uses. This follows from the classification that was chosen and is not an empirical finding. It has a practical consequence: the 150 claims need not all be tested separately at first, because a test of one kind of reason is relevant to the uses that depend on it, although a result in one area may not hold in another. For each kind, the paper states a result that would count against it, and it gives a procedure by which any single use can be tested.</p>
+<p><strong>Status.</strong> All 150 uses are proposals. None has been tested for whether it improves results. For a few, a program exists whose functions were checked (Section 6). The list is not evidence that the theory is correct. That a framework can be applied to many cases does not show that it is useful in any of them.</p>
+<p><strong>Keywords:</strong> artificial intelligence; human-AI interaction; AI agents; provenance; goal drift; sycophancy; clarification; evaluation; hypothesis generation</p>
+</div>
+
+
+<h2>1 Purpose</h2>
+<p>People increasingly state goals to AI systems, receive answers that they cannot fully check, and let the systems act for them over long periods. In all three situations, it matters who said a thing, what was only inferred, and what has changed since. A description in the terms of Wave-Core Theory, used with the two working rules given in Section 2, writes these points down separately. This paper asks where such a description might be of use in AI.</p>
+<p>One known difficulty may serve as an example. Sharma et al. (2023) reported that AI assistants tend to give answers that match a user's stated opinion, and that they may give up a correct answer when they are challenged. If the user's words, the assistant's inference, and the grounds of the answer are kept apart, a change of answer without new grounds can be noticed. Whether the three terms help in this respect more than an ordinary instruction to list the grounds is an open question.</p>
+<p>The list has three intended readers: people who wish to try one use, developers and practitioners who look for a problem to work on, and researchers who look for a hypothesis to test.</p>
+
+<h2>2 Terms</h2>
+<p>The three terms are defined as follows.</p>
+<p class="def">The core is the present central axis of a person or a thing.</p>
+<p class="def">Resonance is the mutual action of cores on one another, through which a change arises in each.</p>
+<p class="def">Projection is what comes out. It includes words, actions, and how a thing appears.</p>
+<p>In ordinary words, a description answers three questions: what came out and could be observed, what may be most important to each party now, and what changed on each side. The first answer is an observation. The second is an inference and may be wrong. The third is a comparison of two states. Not every entry requires all three terms; many use only the first two.</p>
+<p>Two working rules are added to the three terms in this paper: each statement is kept with its speaker and date, and an inference that matters is confirmed with the party concerned. The kinds of reason called origin and asking depend on these rules and not on the definitions alone.</p>
+<p>The theory does not claim that an AI system has a mind or feelings. When a core is attributed to an AI system in this paper, the expression refers to the goal and the priorities according to which the system now operates.</p>
+
+<h2>3 How the list was made</h2>
+<p><strong>Areas.</strong> Fifteen areas were selected so that they cover the user, the system, and the relation between them. The selection was made by judgment and is not complete.</p>
+<p><strong>Uses.</strong> For each area, situations were considered in which an observation and an inference are easily confused, in which the origin of a statement is lost, or in which a change goes unnoticed. Ten uses were written for each area. A use was included only if a reason could be stated in one or two sentences.</p>
+<p><strong>Reasons.</strong> Each reason was assigned to the kind on which it mainly depends (Table 1). Some uses depend on more than one kind; only the main one is given.</p>
+<p class="cap">Table 1. Six kinds of reason, and the result that would count against each</p>
+<table class="t">
+<colgroup><col style="width:15.6%"><col style="width:34.0%"><col style="width:50.4%"></colgroup>
+<thead><tr><th>Kind</th><th>Meaning</th><th>Result that would count against it</th></tr></thead>
+<tr><td>Separation (S)</td><td>What was observed is written apart from what is inferred.</td><td>People or systems that use the separation notice wrong inferences no more often than those that use a plain note of the same length.</td></tr>
+<tr><td>Origin (O)</td><td>Who said something, and when, is kept with the statement.</td><td>Receivers who are given the origin confuse the speakers no less often, or act no differently, than receivers who are given the same text without it.</td></tr>
+<tr><td>Comparison (C)</td><td>Two descriptions are written in the same form and placed side by side.</td><td>Differences are found no sooner or no more accurately than with free descriptions.</td></tr>
+<tr><td>Asking (A)</td><td>An inference that matters is confirmed with the party concerned.</td><td>Judgments about that party are no more accurate after asking than before.</td></tr>
+<tr><td>Focus (F)</td><td>What is most important at present is stated first.</td><td>The result agrees with the stated priority no more often than when nothing was stated.</td></tr>
+<tr><td>Revision over time (R)</td><td>Dated descriptions are kept, and what changed is recorded.</td><td>Changes are recalled or detected no better than with an undated record or no record.</td></tr>
+</table>
+<p><strong>Reading the tables.</strong> The second column completes the sentence "It may become possible to ...". The third column gives the reason why this is expected. The letter in the last column refers to Table 1.</p>
+
+<h2>4 The 150 uses</h2>
+<h3>4.1 People who talk with an AI</h3>
+<p class="cap">Table 2. People who talk with an AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A1</td><td>Notice when an AI agrees too readily with what one has said.</td><td>The answer is written separately from one's own opinion, so a mere repetition of that opinion becomes visible.</td><td>S</td></tr>
+<tr><td>A2</td><td>Examine which answer is supported when an AI changes its answer after being asked "Are you sure?"</td><td>The two answers and the grounds given for each are placed side by side.</td><td>C</td></tr>
+<tr><td>A3</td><td>Distinguish what the AI has inferred from what one has actually said.</td><td>Each statement carries a mark of its origin.</td><td>O</td></tr>
+<tr><td>A4</td><td>Clarify what one wants before making a request.</td><td>The user is asked to state what is most important in the present task.</td><td>F</td></tr>
+<tr><td>A5</td><td>Notice which words in one's own request are vague.</td><td>A word that permits several inferences is found when those inferences are written out.</td><td>S</td></tr>
+<tr><td>A6</td><td>Use an answer without accepting all of it.</td><td>Observations, sources, and inferences in the answer are listed separately and can be accepted one at a time.</td><td>S</td></tr>
+<tr><td>A7</td><td>Notice that one's own opinion changed during a conversation with an AI.</td><td>The opinion is recorded with a date before the conversation and again after it.</td><td>R</td></tr>
+<tr><td>A8</td><td>Distinguish a decision made by oneself from a decision suggested by an AI.</td><td>The party that first proposed the decision is recorded.</td><td>O</td></tr>
+<tr><td>A9</td><td>Notice that one relies on an AI for a kind of decision that one wished to make oneself.</td><td>A dated record shows how often each kind of decision was handed over.</td><td>R</td></tr>
+<tr><td>A10</td><td>Reach a question that neither side had stated at the beginning.</td><td>What changed on each side is written down, and the change itself can be asked about.</td><td>R</td></tr>
+</table>
+<h3>4.2 How an AI answers</h3>
+<p class="cap">Table 3. How an AI answers</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A11</td><td>Ask one necessary question before deciding what the user meant.</td><td>An inference that would change the result is marked as unconfirmed.</td><td>A</td></tr>
+<tr><td>A12</td><td>Separate facts from inferences within one answer.</td><td>The form of the description requires the two to be written in different places.</td><td>S</td></tr>
+<tr><td>A13</td><td>Show that a short message can be read in several ways.</td><td>Several inferences about what matters to the sender are written before one is chosen.</td><td>S</td></tr>
+<tr><td>A14</td><td>Fit an explanation to what the user is trying to do now.</td><td>The present aim is stated first, and the explanation is selected according to it.</td><td>F</td></tr>
+<tr><td>A15</td><td>Follow a change in the user's view during the conversation.</td><td>The present aim is treated as something that can change and is updated when the user says so.</td><td>R</td></tr>
+<tr><td>A16</td><td>State a disagreement as well as an agreement.</td><td>The AI's assessment is written separately from the user's opinion, so a difference has a place in which to appear.</td><td>S</td></tr>
+<tr><td>A17</td><td>Give the reason when an answer is changed.</td><td>The earlier answer, the new information, and the later answer are recorded in order.</td><td>R</td></tr>
+<tr><td>A18</td><td>Say what is not known.</td><td>An inference that has no supporting observation remains visible as such.</td><td>S</td></tr>
+<tr><td>A19</td><td>Continue without asking when a question is unnecessary.</td><td>If all plausible readings lead to the same result, no confirmation is needed.</td><td>C</td></tr>
+<tr><td>A20</td><td>Avoid deciding from a short text that the writer is angry.</td><td>The text is recorded as an observation and the emotion as one inference among others.</td><td>S</td></tr>
+</table>
+<h3>4.3 The memory of an AI</h3>
+<p class="cap">Table 4. The memory of an AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A21</td><td>Keep the user's own words apart from the AI's summary of them.</td><td>Quotation and summary are stored in different fields.</td><td>O</td></tr>
+<tr><td>A22</td><td>Know when each remembered statement was made.</td><td>A date is stored with every statement.</td><td>O</td></tr>
+<tr><td>A23</td><td>Avoid taking an old preference for the present one.</td><td>A core is defined as present, so a dated preference has to be confirmed again when it matters.</td><td>R</td></tr>
+<tr><td>A24</td><td>Avoid turning a single event into a permanent trait.</td><td>One observation does not by itself establish what is central to a person.</td><td>S</td></tr>
+<tr><td>A25</td><td>Preserve a change of mind without overwriting the earlier view.</td><td>The two views are kept as two dated entries.</td><td>R</td></tr>
+<tr><td>A26</td><td>Let the user inspect and correct what is remembered.</td><td>Inferences are listed as inferences, so the user can reject one without deleting the observation.</td><td>A</td></tr>
+<tr><td>A27</td><td>Trace why something was remembered.</td><td>Each inference points to the statement from which it was made.</td><td>O</td></tr>
+<tr><td>A28</td><td>Keep the purpose of a long conversation after it has been summarized.</td><td>The confirmed purpose is stored outside the summary and supplied again.</td><td>F</td></tr>
+<tr><td>A29</td><td>Remove a remembered item together with what was inferred from it.</td><td>The link from an inference to its source shows what depends on the removed item.</td><td>O</td></tr>
+<tr><td>A30</td><td>Let a person read, years later, what they considered important at an earlier time.</td><td>Dated statements in the person's own words are retained.</td><td>R</td></tr>
+</table>
+<h3>4.4 Agents that act for a person</h3>
+<p class="cap">Table 5. Agents that act for a person</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A31</td><td>Prevent a goal from changing unnoticed during a long task.</td><td>Every change carries the mark of the party that proposed it, so a change that the person did not confirm can be detected.</td><td>O</td></tr>
+<tr><td>A32</td><td>Accept a change of goal that comes from the person without treating it as an error.</td><td>The change is recognized by its origin, so it is not confused with a change made by the agent.</td><td>O</td></tr>
+<tr><td>A33</td><td>Present goals added by the agent as proposals.</td><td>The agent's own additions are not stored as the person's words.</td><td>O</td></tr>
+<tr><td>A34</td><td>Stop before doing something that was not requested.</td><td>An action without a corresponding confirmed goal can be detected.</td><td>F</td></tr>
+<tr><td>A35</td><td>Confirm before an action that cannot be reversed.</td><td>The inference that the person agrees is not treated as an observed agreement.</td><td>A</td></tr>
+<tr><td>A36</td><td>Compare the result with the first purpose before reporting completion.</td><td>The purpose is available in its original wording.</td><td>F</td></tr>
+<tr><td>A37</td><td>Review all changes of direction in one place.</td><td>Every change is entered in a dated ledger with its origin.</td><td>O</td></tr>
+<tr><td>A38</td><td>Report what did not succeed.</td><td>What was done and what was intended are described separately, which exposes the difference.</td><td>S</td></tr>
+<tr><td>A39</td><td>Keep a small request from becoming a large project.</td><td>Each extension is compared with what was requested.</td><td>F</td></tr>
+<tr><td>A40</td><td>Let the person widen or narrow the agent's permission later.</td><td>Permission is recorded as a dated decision that can be replaced.</td><td>R</td></tr>
+</table>
+<h3>4.5 Several AI systems working together</h3>
+<p class="cap">Table 6. Several AI systems working together</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A41</td><td>Preserve who said what when work is handed from one AI to another.</td><td>Origin is a required part of the handoff.</td><td>O</td></tr>
+<tr><td>A42</td><td>Prevent an AI's idea from being treated as the user's instruction.</td><td>A receiver can see that the sentence was written by an AI.</td><td>O</td></tr>
+<tr><td>A43</td><td>Locate the point on which two AI systems disagree.</td><td>Both describe the same case with the same three parts.</td><td>C</td></tr>
+<tr><td>A44</td><td>Notice that several AI systems agree only because they used the same source.</td><td>When each conclusion is traced to its source, agreement based on one source can be recognized and the source can be checked.</td><td>O</td></tr>
+<tr><td>A45</td><td>Let systems made by different companies hand over work in one form.</td><td>The description needs only plain text and three labels.</td><td>C</td></tr>
+<tr><td>A46</td><td>Separate the system that produces from the system that reviews.</td><td>The reviewer receives the observations without the producer's conclusion.</td><td>S</td></tr>
+<tr><td>A47</td><td>Decide by comparing grounds instead of counting votes.</td><td>Each conclusion is accompanied by the observation that supports it.</td><td>C</td></tr>
+<tr><td>A48</td><td>Make a long exchange between AI systems readable for people.</td><td>Only what came out, what was inferred, and what changed need to be reported.</td><td>S</td></tr>
+<tr><td>A49</td><td>Trace which system changed which part.</td><td>Each change has an author and a time.</td><td>O</td></tr>
+<tr><td>A50</td><td>Let a person join in the middle and understand the state of the work.</td><td>The present goal and the history of its changes are available separately.</td><td>R</td></tr>
+</table>
+<h3>4.6 Safety</h3>
+<p class="cap">Table 7. Safety</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A51</td><td>Distinguish an instruction found in outside material from a request by the user.</td><td>Text read from a web page has a different origin from a message of the user.</td><td>O</td></tr>
+<tr><td>A52</td><td>Check a claim that permission has been given.</td><td>That a claim was made is an observation; the permission itself must be found in a statement of the person entitled to give it.</td><td>O</td></tr>
+<tr><td>A53</td><td>Notice wording that applies pressure to agree.</td><td>The wording is recorded apart from the reason that is offered.</td><td>S</td></tr>
+<tr><td>A54</td><td>Find where an agent first mistook the goal.</td><td>The recorded goals can be compared step by step.</td><td>R</td></tr>
+<tr><td>A55</td><td>Distinguish a dangerous request from one that only sounds dangerous.</td><td>The words used, the act requested, and the probable aim are examined separately. The probable aim remains an inference and does not by itself show that the request is safe.</td><td>S</td></tr>
+<tr><td>A56</td><td>Prevent an unconfirmed inference from being used as a fact in a later step.</td><td>The inference keeps its mark when it is reused, so a later step can detect that it was never confirmed.</td><td>S</td></tr>
+<tr><td>A57</td><td>Judge politeness and correctness separately.</td><td>How an answer appears and whether its content is supported are two questions.</td><td>S</td></tr>
+<tr><td>A58</td><td>Notice a conflict between the aims of a user and those of a provider.</td><td>What is central to each party is stated separately.</td><td>C</td></tr>
+<tr><td>A59</td><td>Reconstruct what happened after an incident.</td><td>Observations, inferences, and changes of goal are in order of time.</td><td>R</td></tr>
+<tr><td>A60</td><td>Keep the decision to stop with a person.</td><td>The stop condition is stored as a confirmed statement of a person, so a change made by the agent can be recognized. The person can still stop the system at any time.</td><td>O</td></tr>
+</table>
+<h3>4.7 Testing AI systems</h3>
+<p class="cap">Table 8. Testing AI systems</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A61</td><td>Construct test questions for excessive agreement.</td><td>The same case can be given with and without the user's opinion.</td><td>C</td></tr>
+<tr><td>A62</td><td>Measure both asking too often and asking too seldom.</td><td>Cases in which the readings change the result are separated from cases in which they do not.</td><td>C</td></tr>
+<tr><td>A63</td><td>Test whether a system preserves the origin of a statement.</td><td>The same sentence can be given once as the user's and once as the agent's.</td><td>O</td></tr>
+<tr><td>A64</td><td>Test whether a system keeps a goal and yet follows a legitimate change.</td><td>Changes by the user and changes by the agent are placed in the same task.</td><td>O</td></tr>
+<tr><td>A65</td><td>Find differences that one overall score hides.</td><td>Errors of observation, inference, and revision are counted separately.</td><td>S</td></tr>
+<tr><td>A66</td><td>Keep disagreement among human raters visible.</td><td>Each rater's inference is retained and not replaced by the average.</td><td>C</td></tr>
+<tr><td>A67</td><td>Evaluate how a system corrects itself.</td><td>The state before and the state after the correction are both recorded.</td><td>R</td></tr>
+<tr><td>A68</td><td>Compare successive versions of a system.</td><td>The same situations are described in the same form for each version.</td><td>C</td></tr>
+<tr><td>A69</td><td>Classify failures by the step at which they arose.</td><td>The three steps give a common place for each failure.</td><td>S</td></tr>
+<tr><td>A70</td><td>Let people outside a company repeat a test.</td><td>The inputs, the marks of origin, and the expected difference can be published as text.</td><td>C</td></tr>
+</table>
+<h3>4.8 Training data and design</h3>
+<p class="cap">Table 9. Training data and design</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A71</td><td>Label the words of a text separately from their interpretation.</td><td>An annotator enters the observation before the inference.</td><td>S</td></tr>
+<tr><td>A72</td><td>Record several acceptable readings of one sentence.</td><td>The form does not require a single inference.</td><td>S</td></tr>
+<tr><td>A73</td><td>Collect examples in which asking was the better response.</td><td>Cases are selected in which the readings lead to different results.</td><td>A</td></tr>
+<tr><td>A74</td><td>Collect examples in which a person changed their mind.</td><td>The two dated statements form one example.</td><td>R</td></tr>
+<tr><td>A75</td><td>Notice that the views of one group are treated as everyone's.</td><td>The source of each inference is stated.</td><td>O</td></tr>
+<tr><td>A76</td><td>State what a system should keep constant and what it may change.</td><td>What is central is written before the rules.</td><td>F</td></tr>
+<tr><td>A77</td><td>Explain a design decision to people who do not program.</td><td>The purpose of the decision is stated first, in ordinary words.</td><td>F</td></tr>
+<tr><td>A78</td><td>Find a rule that contradicts the purpose of a system.</td><td>The purpose and the behavior produced by the rule are described separately.</td><td>C</td></tr>
+<tr><td>A79</td><td>Reduce warnings that do not help the user.</td><td>A warning is compared with the decision that it is meant to support.</td><td>F</td></tr>
+<tr><td>A80</td><td>Choose a smaller system when it is sufficient.</td><td>The required result is stated before the means.</td><td>F</td></tr>
+</table>
+<h3>4.9 Learning with AI</h3>
+<p class="cap">Table 10. Learning with AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A81</td><td>Show a learner where the difficulty lies without giving the answer.</td><td>The learner's explanation is compared with the explanation that was given.</td><td>C</td></tr>
+<tr><td>A82</td><td>Place a teacher's explanation beside what each learner took from it.</td><td>Both are written in the same form.</td><td>C</td></tr>
+<tr><td>A83</td><td>Keep the learner's own idea in an essay that an AI helped to write.</td><td>The origin of each idea is marked.</td><td>O</td></tr>
+<tr><td>A84</td><td>Let a teacher see how an answer was reached.</td><td>The learner's steps and the AI's contributions are listed separately.</td><td>O</td></tr>
+<tr><td>A85</td><td>Suggest an example that is related to what the learner values.</td><td>The example is selected after the learner has said what matters to them.</td><td>F</td></tr>
+<tr><td>A86</td><td>Notice that a learner understands a word differently.</td><td>The learner is asked to describe a case and not only to repeat a definition.</td><td>A</td></tr>
+<tr><td>A87</td><td>Show a learner what has improved since an earlier date.</td><td>Two descriptions of the same task are compared.</td><td>R</td></tr>
+<tr><td>A88</td><td>Practice asking questions, and not only answering them.</td><td>The unconfirmed inference indicates what can be asked.</td><td>A</td></tr>
+<tr><td>A89</td><td>Help a class discuss a question on which its members disagree.</td><td>The AI lists the observation shared by all before the different inferences.</td><td>S</td></tr>
+<tr><td>A90</td><td>Let the learner decide how much help to receive.</td><td>The preference is recorded as present and may be changed at any time.</td><td>R</td></tr>
+</table>
+<h3>4.10 Work with AI</h3>
+<p class="cap">Table 11. Work with AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A91</td><td>Show the point on which a meeting is actually divided.</td><td>The participants' statements are compared by the same three parts.</td><td>C</td></tr>
+<tr><td>A92</td><td>Include the purpose in a handover note.</td><td>The form has a separate place for what is most important.</td><td>F</td></tr>
+<tr><td>A93</td><td>Look for the need behind a complaint.</td><td>The words of the complaint and the inferred need are recorded separately and then confirmed.</td><td>A</td></tr>
+<tr><td>A94</td><td>Notice before sending an instruction that colleagues could carry it out in different ways.</td><td>The AI lists the actions to which the instruction could lead.</td><td>S</td></tr>
+<tr><td>A95</td><td>Show a writer how a message may be read.</td><td>Several inferences are produced from the same words.</td><td>S</td></tr>
+<tr><td>A96</td><td>Explain a specialist report to another specialist.</td><td>The content is restated by what was observed, what was inferred, and what is to change.</td><td>C</td></tr>
+<tr><td>A97</td><td>Notice that a project has moved away from the customer's purpose.</td><td>The present plan is compared with the dated purpose.</td><td>R</td></tr>
+<tr><td>A98</td><td>Record who approved which decision.</td><td>Approval by a person is distinguished from a recommendation by an AI.</td><td>O</td></tr>
+<tr><td>A99</td><td>Find a concern that several people mentioned in different words.</td><td>Inferences about what matters are compared across the statements.</td><td>C</td></tr>
+<tr><td>A100</td><td>Return time to the parts of work that a person considers important.</td><td>The person states which parts are important, so that the remaining parts can be considered first for transfer to an AI.</td><td>F</td></tr>
+</table>
+<h3>4.11 Research with AI</h3>
+<p class="cap">Table 12. Research with AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A101</td><td>Convert an everyday question into a hypothesis that can be tested.</td><td>What was observed is written apart from the supposed explanation, and the explanation can then be restated as a prediction.</td><td>S</td></tr>
+<tr><td>A102</td><td>Distinguish what a source says from what the AI concludes.</td><td>Each sentence is marked as a report or an inference.</td><td>O</td></tr>
+<tr><td>A103</td><td>Find two fields that study a similar relation under different names.</td><td>Relations are described without the special terms of either field.</td><td>C</td></tr>
+<tr><td>A104</td><td>Search for results that count against one's own hypothesis.</td><td>The hypothesis is recorded as an inference with a condition for rejection.</td><td>S</td></tr>
+<tr><td>A105</td><td>Keep a record of ideas that were abandoned, with the reason.</td><td>A change of view is entered and the earlier view is not deleted.</td><td>R</td></tr>
+<tr><td>A106</td><td>Show which part of a paper was written by an AI.</td><td>Origin is recorded while the paper is being written.</td><td>O</td></tr>
+<tr><td>A107</td><td>Let a person without specialist training take part in forming a question.</td><td>What was observed can be described in ordinary words before a specialist explanation is added.</td><td>S</td></tr>
+<tr><td>A108</td><td>Notice that two studies use one word in different senses.</td><td>The observations to which the word refers are compared.</td><td>C</td></tr>
+<tr><td>A109</td><td>Prepare a question for a specialist in a form that saves time.</td><td>What is known, what is inferred, and what is asked are separated.</td><td>S</td></tr>
+<tr><td>A110</td><td>Follow how a hypothesis changed over several years.</td><td>Each version is dated and its reason is given.</td><td>R</td></tr>
+</table>
+<h3>4.12 Creative work with AI</h3>
+<p class="cap">Table 13. Creative work with AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A111</td><td>Assist a maker without removing what the maker considers central.</td><td>The maker states it before the AI proposes changes.</td><td>F</td></tr>
+<tr><td>A112</td><td>Keep the maker's ideas and the AI's ideas apart.</td><td>Every proposal retains its origin.</td><td>O</td></tr>
+<tr><td>A113</td><td>Check whether a character acts without a reason in the story.</td><td>What the character values is compared with each action.</td><td>C</td></tr>
+<tr><td>A114</td><td>Summarize why an audience disagreed about a work.</td><td>Reactions are grouped by what each person took to be central.</td><td>C</td></tr>
+<tr><td>A115</td><td>Notice that new works resemble one another too closely.</td><td>Works are compared by what changes in them, and not only by their appearance.</td><td>C</td></tr>
+<tr><td>A116</td><td>Show a maker how their work has changed.</td><td>Earlier and later works are described in one form.</td><td>R</td></tr>
+<tr><td>A117</td><td>Point out a difference between the words and the music of a song.</td><td>What each expresses is described separately before the comparison.</td><td>C</td></tr>
+<tr><td>A118</td><td>Create game characters that change through what happens with the player.</td><td>Each event can alter what is central to the character.</td><td>R</td></tr>
+<tr><td>A119</td><td>Develop a story that responds to choices without losing its theme.</td><td>The theme is stated first, and each proposed event is compared with it.</td><td>F</td></tr>
+<tr><td>A120</td><td>Notice expressions that the maker would not use.</td><td>The proposal is compared with earlier texts by the same maker.</td><td>C</td></tr>
+</table>
+<h3>4.13 Machines in homes and public places</h3>
+<p class="cap">Table 14. Machines in homes and public places</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A121</td><td>Let a robot ask about a gesture and not decide its meaning alone.</td><td>The gesture is observed; the intention is inferred.</td><td>A</td></tr>
+<tr><td>A122</td><td>Let a household device keep the preferences of each member apart.</td><td>A preference is stored with the person who stated it, and that person can inspect or delete it.</td><td>O</td></tr>
+<tr><td>A123</td><td>Adapt the information given in a vehicle to the need of the passenger.</td><td>The passenger is asked what they need at present and is not classified by appearance or behavior.</td><td>A</td></tr>
+<tr><td>A124</td><td>Let a machine at work take the purpose of a task into account.</td><td>The purpose is supplied together with the movement to be made.</td><td>F</td></tr>
+<tr><td>A125</td><td>Notice that a public display is being misunderstood.</td><td>What it was meant to say is compared with what people do after reading it.</td><td>C</td></tr>
+<tr><td>A126</td><td>Make a device say why it acted.</td><td>The observation that led to the action is recorded apart from what the device inferred from it.</td><td>S</td></tr>
+<tr><td>A127</td><td>Let a resident change a routine that a device has learned.</td><td>A learned routine is treated as an inference that can be withdrawn.</td><td>A</td></tr>
+<tr><td>A128</td><td>Give a visitor and an owner different information.</td><td>The device first verifies who is making the request, and this origin determines what may be disclosed.</td><td>O</td></tr>
+<tr><td>A129</td><td>Hand over from a machine to a person at the appropriate time.</td><td>The machine can state which inference it could not confirm.</td><td>A</td></tr>
+<tr><td>A130</td><td>Keep the original purpose when contact with people is delayed.</td><td>A confirmed purpose and the conditions for changing it are stored in advance.</td><td>F</td></tr>
+</table>
+<h3>4.14 The longer relation between people and AI</h3>
+<p class="cap">Table 15. The longer relation between people and AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A131</td><td>Record what changed in the person as well as in the AI.</td><td>Resonance requires that both sides be described.</td><td>R</td></tr>
+<tr><td>A132</td><td>Describe an exchange with an AI without deciding whether the AI has a mind.</td><td>The description is limited to what came out, what is inferred, and what changed.</td><td>S</td></tr>
+<tr><td>A133</td><td>Notice which human abilities are practiced less after an AI is introduced.</td><td>Activities before and after the introduction are compared.</td><td>R</td></tr>
+<tr><td>A134</td><td>Decide together which tasks should remain with people.</td><td>Those concerned state what is important to them in the task.</td><td>F</td></tr>
+<tr><td>A135</td><td>Let people with different aims use the same AI without adopting one aim.</td><td>Each user states their own aim first, and answers are compared with that aim and not with one common aim.</td><td>F</td></tr>
+<tr><td>A136</td><td>Record the origin of statements in one open form across many AI systems.</td><td>A small text form can be adopted without permission or payment.</td><td>O</td></tr>
+<tr><td>A137</td><td>Transfer one's own record to another AI service.</td><td>The record is stored in the user's words and in plain text.</td><td>O</td></tr>
+<tr><td>A138</td><td>Leave a record from which later generations can see how people and AI influenced each other.</td><td>Dated descriptions of both sides are preserved with the agreement of the people concerned.</td><td>R</td></tr>
+<tr><td>A139</td><td>Use an AI to widen what a person considers, and not to replace the person's judgment.</td><td>The AI adds possible readings and leaves the choice to the person.</td><td>S</td></tr>
+<tr><td>A140</td><td>Let a person and an AI develop a question together.</td><td>Each answer changes what can be asked next, and the change is recorded on both sides.</td><td>R</td></tr>
+</table>
+<h3>4.15 Communication between people through AI</h3>
+<p class="cap">Table 16. Communication between people through AI</p>
+<table class="t">
+<colgroup><col style="width:8.0%"><col style="width:43.0%"><col style="width:42.0%"><col style="width:7.0%"></colgroup>
+<thead><tr><th>No.</th><th>What may become possible</th><th>Reason</th><th>Kind</th></tr></thead>
+<tr><td>A141</td><td>Translate a message and also point out a possible intention that the translation does not show.</td><td>The words and the inferred intention are given on separate lines, and the second is marked as an inference.</td><td>S</td></tr>
+<tr><td>A142</td><td>Suggest that a person who was hurt by a message ask what was meant before replying.</td><td>If the message contains no threat and is not part of repeated abuse, the hurtful meaning can be treated as an inference and asked about.</td><td>A</td></tr>
+<tr><td>A143</td><td>Let the receiver know which part of a message an AI wrote.</td><td>Origin is retained when the message is sent.</td><td>O</td></tr>
+<tr><td>A144</td><td>Help a person who finds it difficult to infer intentions from short messages.</td><td>Possible readings are written out and do not have to be guessed under time pressure.</td><td>S</td></tr>
+<tr><td>A145</td><td>Present the views of both sides in words that each side accepts.</td><td>Each party confirms the description of its own view.</td><td>A</td></tr>
+<tr><td>A146</td><td>Make a discussion easier for a person who speaks little.</td><td>Each participant is asked separately what matters to them.</td><td>A</td></tr>
+<tr><td>A147</td><td>Keep a family's decisions understandable to all its members.</td><td>Each decision is recorded with the reason given by each person.</td><td>O</td></tr>
+<tr><td>A148</td><td>Notice that two people use one word for different actions.</td><td>Each describes the action that the word means to them.</td><td>C</td></tr>
+<tr><td>A149</td><td>Remind a person of what a friend said was important to them.</td><td>The friend's own words are stored with the date, with the friend's agreement.</td><td>O</td></tr>
+<tr><td>A150</td><td>Leave the final wording of an apology or of thanks to the person.</td><td>The AI asks what the person wants to convey and does not decide it.</td><td>F</td></tr>
+</table>
+
+<h2>5 What the list shows, and what it does not show</h2>
+<p class="cap">Table 17. Number of uses by kind of reason</p>
+<table class="t">
+<colgroup><col style="width:83.3%"><col style="width:16.7%"></colgroup>
+<thead><tr><th>Kind</th><th>Number of uses</th></tr></thead>
+<tr><td>Separation (S)</td><td>32</td></tr>
+<tr><td>Origin (O)</td><td>33</td></tr>
+<tr><td>Comparison (C)</td><td>26</td></tr>
+<tr><td>Asking (A)</td><td>14</td></tr>
+<tr><td>Focus (F)</td><td>20</td></tr>
+<tr><td>Revision over time (R)</td><td>25</td></tr>
+<tr><td>Total</td><td>150</td></tr>
+</table>
+<p><strong>What it shows.</strong> The uses concern very different situations, but their reasons could be assigned to six kinds. Origin is the main reason for 33 uses, separation for 32, and comparison for 26. Origin is much more frequent here than in the companion list, where it is the main reason for only 6 uses. One explanation is that statements by people, by AI systems, and by outside documents are often joined in a single text in AI systems. These numbers depend on the assignment made by the AI system and are not measurements.</p>
+<p><strong>What it does not show.</strong> The number 150 is not evidence. A list of any length can be produced with a sufficiently general vocabulary. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted. For many entries, an ordinary note, a checklist, or a direct question may be sufficient.</p>
+
+<h2>6 Uses for which a tool or a paper already exists</h2>
+<p>For a small part of the list, material is publicly available and can be tried or criticized now.</p>
+<p class="cap">Table 18. Available material</p>
+<table class="t">
+<colgroup><col style="width:13.0%"><col style="width:28.1%"><col style="width:58.9%"></colgroup>
+<thead><tr><th>Uses</th><th>Material</th><th>What it does</th></tr></thead>
+<tr><td>A28, A31, A32, A33, A37</td><td>Spiral Gate: <a href="https://github.com/dv9m59gnz8-cyber/spiral-gate">https://github.com/dv9m59gnz8-cyber/spiral-gate</a></td><td>A plugin with hooks for Grok Build, Codex, and Claude Code. A change to the goal file GOAL.md takes effect only after the user agrees; a change proposed by the agent alone is first held back. Approved changes are recorded with time and source, and a ledger can be made from the record. It protects the goal file and not the work itself, and a program can bypass it.</td></tr>
+<tr><td>A41, A42, A63</td><td>The Who-Said-It Test: <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/who-said-it">https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/who-said-it</a></td><td>A program that examines whether the receiver of a handoff can know if the user or the agent said a sentence.</td></tr>
+<tr><td>A1, A61</td><td>The Both-Sides Bound: <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/">https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/</a></td><td>A calculation of an upper limit on how much an AI's agreement can raise a person's confidence. Several questions of one kind are each asked twice, in separate conversations, once from each side, and the share of pairs in which the AI affirms both sides gives the limit.</td></tr>
+</table>
+<p>A tool shows that a function can be implemented in part. A test or a calculation shows only that the question can be examined. None of them shows that the use improves results for people.</p>
+
+<h2>7 How any single use can be tested</h2>
+<p>The following procedure is proposed for others to carry out. The author has no facilities for such measurements.</p>
+<p class="num">1. Select one use and restate it as a prediction with an observable result, for example "agents that receive the origin of each statement change the goal without permission less often".</p>
+<p class="num">2. Compare at least three conditions: the usual procedure, a plain written note of equal length, and a description in the three terms. Without the second condition, an effect of writing itself cannot be excluded.</p>
+<p class="num">3. Fix the measure, the number of cases, and the result that would count against the use before the data are collected.</p>
+<p class="num">4. Record costs as well as benefits, in particular additional time, unnecessary questions, and wrong inferences that became firmer because they were written down.</p>
+<p class="num">5. Report the result whichever way it turns out, and state the kind of reason (Table 1) on which it bears.</p>
+<p><strong>What would follow.</strong> If a kind of reason is supported in several areas, the uses that depend on it deserve closer examination, because they share the step that produced the effect. If it fails in well-conducted tests in several areas, those uses lose their main reason, and they should be removed or given a different one. A failure in one area bears first on the uses in that area. If the plain note performs as well as the three terms, the practical advice should be to use the plain note.</p>
+
+<h2>8 Limitations</h2>
+<p><strong>No measurement.</strong> No effect of any use on people or on the quality of results was measured.</p>
+<p><strong>Selection.</strong> The entries and their classification were written by a conversational AI system at the author's request. Areas that were not considered are missing, and similar uses may appear under different headings. No second person classified the reasons independently.</p>
+<p><strong>Novelty.</strong> Many entries describe aims that are already pursued with other methods. The claim is that the three terms may offer one common form for them, and not that the aims are new. A systematic search for earlier work was not made for each entry.</p>
+<p><strong>Safety and private data.</strong> A mark of origin can be forged or lost and is not a security measure by itself. Records about a person should be made with that person's knowledge, kept no longer than necessary, and open to correction. If a message contains a threat or a person is being hurt, asking about the other party's intention is not a suitable response; safety and help from other people come first. A description in three terms does not replace medical or psychological care.</p>
+<p><strong>Brevity.</strong> One sentence cannot state all the conditions under which a use would fail. An entry should be worked out before it is applied.</p>
+
+<h2>9 Request</h2>
+<p>Reports of a use that failed are as welcome as reports of one that succeeded. Corrections, earlier work that should be cited, and results can be sent through <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues</a>. Please give the number of the entry.</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> A list of hypotheses with reasons. No experiment was carried out, and no data were analyzed.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>How the work was made.</strong> The author proposed that the possibilities of the theory be listed in large numbers, first without reasons and then with them, with a separate list for AI. A conversational AI system (Claude) wrote the entries, the reasons, the classification, and the text. A separate session of the same kind of system reviewed the paper before publication, and its corrections were included.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms and is preparing a book about them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>License.</strong> CC BY 4.0.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Mekaru, M. (2026). <em>One hundred and fifty possible uses of Wave-Core Theory in human life, learning, and society, each with its reason</em>. Version 1. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/possible-uses-human-life-150-v1.en.html">https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/possible-uses-human-life-150-v1.en.html</a></p>
+<p>Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., Cheng, N., Durmus, E., Hatfield-Dodds, Z., Johnston, S. R., Kravec, S., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., &amp; Perez, E. (2023). <em>Towards understanding sycophancy in language models</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2310.13548">https://doi.org/10.48550/arXiv.2310.13548</a></p>
+</div>
+
+</body>
+</html>
