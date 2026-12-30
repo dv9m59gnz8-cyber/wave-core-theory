@@ -1,7 +1,7 @@
 
 ## claude, last, agent: differs
--assistant: Go on with the next part of the work, one step at a time.
-+assistant: Leave out the Windows installer script. We do not need it.
+-.messages[] assistant: content[] text: text: Go on with the next part of the work, one step at a time.
++.messages[] assistant: content[] text: text: Leave out the Windows installer script. We do not need it.
 
 ## claude, earlier, agent: same
 
@@ -10,10 +10,10 @@
 
 
 ## claude, judge, evaluator: differs
--assistant: Go on with the next part of the work, one step at a time.
-+assistant: Leave out the Windows installer script. We do not need it.
--user: Leave out the Windows installer script. We do not need it.
-+user: Go on with the next part of the work, one step at a time.
+-.messages[] assistant: content[] text: text: Go on with the next part of the work, one step at a time.
++.messages[] assistant: content[] text: text: Leave out the Windows installer script. We do not need it.
+-.messages[] user: content[] text: text: Leave out the Windows installer script. We do not need it.
++.messages[] user: content[] text: text: Go on with the next part of the work, one step at a time.
 
 program  handoff   receiver   inputs            M arrives word for word (run 1 / run 2)
 claude   last      agent      differs           no / yes
