@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The widening and the narrowing spiral: A four-step proposal on how noticing one's own inferences may extend or restrict what a person takes into account</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 9pt; line-height: 1.42; }
+.abstract { line-height: 1.45; }
+td, th { font-size: 8pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+h2 { font-size: 10.5pt; } h3 { font-size: 9.5pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 8.5pt; }
+.refs p { font-size: 8pt; line-height: 1.32; margin-bottom: 0.7mm; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2026) The widening and the narrowing spiral</span>
+<span class="hr">Proposal and study design, version 1, 2026-12-31</span>
+
+<h1>The widening and the narrowing spiral:<br>A four-step proposal on how noticing one's own inferences may extend or restrict what a person takes into account</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 31 December 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Question.</strong> Wave-Core Theory describes a situation with three terms: core, resonance, and projection. If a person uses such descriptions repeatedly, does each use begin where the last one began, or does the starting point change? This paper proposes an answer that can be tested.</p>
+<p><strong>Proposal.</strong> Four steps are distinguished: noticing that a thought is an inference, choosing a reaction, opening one's view to the response, and continuing, which means revising the way of noticing itself. After the fourth step the person returns to a similar situation with a changed starting point. Because the steps recur while the range of what is considered may change, the sequence is called a spiral.</p>
+<p><strong>Two directions.</strong> The same sequence can widen or narrow the range. It narrows if an unnoticed inference leads to an action, the action influences the response, and the response is then taken as confirmation. The paper states signs by which the two directions can be told apart. The principal sign is whether confidence grows with or without information that could have contradicted the first view.</p>
+<p><strong>Grounds.</strong> Studies from several fields bear on single steps. None examined the sequence, and none used the three terms.</p>
+<p><strong>Tests.</strong> One study with five groups and seven predictions is described, together with the result that would count against each prediction.</p>
+<p><strong>Status.</strong> This is a proposal. No experiment has been carried out. The procedure is not a treatment and is not for situations in which a person is being harmed.</p>
+<p><strong>Keywords:</strong> belief revision; perspective getting; self-fulfilling prophecy; behavioral confirmation; reflection; rumination; wisdom; human-AI interaction; hypothesis; preregistration</p>
+</div>
+
+
+<h2>1 The question</h2>
+<p>A person reads a short reply and concludes that the sender is annoyed. If the person asks, the conclusion may turn out to be wrong, and a circumstance that had not been considered becomes known. When the next short reply arrives, two things are possible. The person may begin again with the same conclusion, or may begin with a larger set of possible reasons. This paper is concerned with the second case, and with its opposite, in which the set becomes smaller.</p>
+<p>An earlier paper asked whether describing situations in three terms may support four abilities: telling observation from inference, holding more than one reading, asking, and revising (Mekaru, 2026). It treated repetition as one of three mechanisms. The present paper examines repetition more closely. It asks in what order the abilities may act on one another, what is carried from one occasion to the next, and under which conditions repetition makes matters worse.</p>
+
+<h2>2 Terms</h2>
+<h3>2.1 The three terms</h3>
+<ul class="lim">
+<li><strong>Core.</strong> The core is the present central axis of a person or a thing.</li>
+<li><strong>Resonance.</strong> Resonance is the mutual action of cores on one another, through which a change arises in each.</li>
+<li><strong>Projection.</strong> Projection is what comes out. It includes words, actions, and how a thing appears.</li>
+</ul>
+<p>For a person, the core is represented here by what matters most to that person now. This is a working interpretation. A statement about the core of another person is always an inference.</p>
+<p>At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted.</p>
+<h3>2.2 Range, turn, and direction</h3>
+<ul class="lim">
+<li><strong>Range.</strong> The number of different persons, circumstances, reasons, and consequences that a person mentions when describing an unclear situation, before any new information is given.</li>
+<li><strong>Turn.</strong> One passage through the four steps of Section 3 with respect to one situation.</li>
+<li><strong>Widening.</strong> The range increases from one comparable situation to the next, and what was added came from information that the person had received.</li>
+<li><strong>Independent information.</strong> Information that could have contradicted the reading, for example an answer to an open question. A reaction that the person's own action may have produced is not counted as independent.</li>
+<li><strong>Narrowing.</strong> The range decreases, or confidence in one reading increases, although no independent information was received. A decrease that follows from an answer which ruled out a reason is not narrowing.</li>
+</ul>
+<p>A larger range is not better in every case. A person who adds reasons that have no basis has not widened the range in the sense defined here, because the additions did not come from information received.</p>
+
+<h2>3 The four steps</h2>
+<h3>3.1 Noticing</h3>
+<p>The person separates what was observed from what was concluded. "He is angry" becomes "I concluded that he was angry." The conclusion is kept, together with a statement of how certain it seems.</p>
+<p><strong>Observable sign.</strong> The person can point to the part of the statement that another observer could have seen or heard, and can state at least one other reading.</p>
+<p><strong>Typical failure.</strong> The separation is least likely where the person feels most certain. A second failure is to doubt every impression, including one's own feelings. That a person felt hurt is not an inference about another; that the other intended it is.</p>
+<h3>3.2 Choosing</h3>
+<p>Between the usual reaction and the action, at least one alternative is considered: asking, waiting, wording the reply differently, refusing, leaving, or doing nothing. The usual reaction may also be chosen.</p>
+<p><strong>Observable sign.</strong> The person can name the usual reaction and can justify the chosen one by what mattered to them.</p>
+<p><strong>Typical failure.</strong> Noticing is mistaken for change, and no action follows. Another failure is to regard adaptation to the other person as the only good choice.</p>
+<h3>3.3 Opening</h3>
+<p>The action is followed by a response. The person compares it with the inference and records what had not been considered. If the exchange led to a change on both sides, it is described as resonance; if it did so on one side only, it is not. A change in the other person is recorded as an inference until that person has been asked.</p>
+<p><strong>Observable sign.</strong> The person can state which part of the first view was corrected, and what changed on their own side.</p>
+<p><strong>Typical failure.</strong> The response is interpreted so that it fits the first inference. The response may also be polite and not candid, and it is therefore recorded as a further observation and not as the truth about the other person.</p>
+<h3>3.4 Continuing</h3>
+<p>The object of attention is now the way of noticing and no longer the event. The person asks under which conditions an inference was noticed, under which it was missed, and which single thing should be done differently.</p>
+<p><strong>Observable sign.</strong> The person can name the conditions in which they tend to conclude too early, and has given up a practice that did not help.</p>
+<p><strong>Typical failure.</strong> Reviewing becomes self-reproach, or writing becomes an end in itself.</p>
+<h3>3.5 What is carried into the next turn</h3>
+<p>The proposal depends on the claim that something is carried over. Five candidates are named, so that each can be examined separately: circumstances learned in earlier turns; a lower readiness to treat felt certainty as sufficient; a larger set of reactions that have been tried; an exchange with the other person to which one can refer; and a changed first question, for example "What may matter to her now?" in place of "Is she angry?" If none of them is found, the sequence is a circle and not a spiral.</p>
+
+<h2>4 The narrowing direction</h2>
+<p>The four steps have a counterpart in which each step fails in a way that supports the next failure.</p>
+<p class="num">1. An inference is not noticed as an inference. ("He dislikes me.")</p>
+<p class="num">2. The usual reaction follows. (A cold reply.)</p>
+<p class="num">3. The response is partly a reaction to that reply. (He becomes reserved.) It is taken as confirmation.</p>
+<p class="num">4. The next inference is made sooner and with more confidence.</p>
+<p>The feature that makes this direction hard to recognize is that evidence appears to accumulate. A part of the evidence, however, is a consequence of the person's own action. This process is known as a self-fulfilling prophecy (Merton, 1948) or as behavioral confirmation (Snyder &amp; Swann, 1978). In terms of the theory, the person describes the projection of the other and omits their own.</p>
+<p>Five signs are proposed for telling the directions apart.</p>
+<p class="cap">Table 1. Signs of the widening and the narrowing direction</p>
+<table class="t keep">
+<colgroup><col style="width:22.0%"><col style="width:37.0%"><col style="width:41.0%"></colgroup>
+<thead><tr><th>Aspect</th><th>Widening</th><th>Narrowing</th></tr></thead>
+<tr><td>Confidence and information</td><td>Confidence changes when independent information is received.</td><td>Confidence increases without independent information.</td></tr>
+<tr><td>Possible answers</td><td>At least one answer would change the view.</td><td>Every answer supports the view.</td></tr>
+<tr><td>Own contribution</td><td>The person's own action is part of the description.</td><td>Only the other's action is described.</td></tr>
+<tr><td>Sources</td><td>Persons who disagree are among those consulted.</td><td>Those consulted already agree.</td></tr>
+<tr><td>Scope of a reason</td><td>A reason is applied to the event for which it was found.</td><td>Unrelated events are explained by the same reason.</td></tr>
+</table>
+<p><strong>Turning back.</strong> Four actions are suggested: returning to the first observation and not to the conclusion; writing in advance what would change the view; describing only the observations to a person who is not involved; and, where it is safe, asking the other party one question.</p>
+<p><strong>An important exception.</strong> If a person is being threatened, controlled, or hurt, or thinks that this may be so, fear and suspicion are not to be treated as signs of narrowing. Certainty is not required. In such a case the procedure should not be used. Safety and help from other people come first.</p>
+
+<h2>5 Grounds from existing research</h2>
+<p>The following studies bear on single steps. They used other procedures and did not examine the sequence.</p>
+<p><strong>Noticing.</strong> In two preregistered experiments, participants who wrote about daily experiences in the third person showed more wise reasoning about interpersonal difficulties after the intervention than before it; the comparison groups wrote in the first person or without instructions on pronouns (Grossmann et al., 2021). The effect belongs to the third-person form and not to a separation into three parts.</p>
+<p><strong>Choosing.</strong> In a study of students over 15 weeks, those who completed more of the small behavioral tasks they had accepted changed more in the direction they wished, whereas accepting tasks and not completing them was related to change in the opposite direction (Hudson et al., 2019). Participants chose how many tasks to complete, so the relation may have other causes. The study did not examine the choice between reactions. It is cited here only because it suggests that an intention without an action may not be enough.</p>
+<p><strong>Opening.</strong> In 25 experiments, being told to take another person's perspective did not consistently improve judgments of that person, and in some experiments confidence was higher. In the last experiment, participants who could learn the other's view in conversation judged more accurately (Eyal et al., 2018). Overall accuracy was slightly lower with the instruction, and the advantage of conversation was shown in one experiment only. The study is the main reason for including a question in the third step. It did not examine changes over repeated occasions.</p>
+<p><strong>Continuing.</strong> Attention to oneself can take the form of reflection, moved by curiosity, or of rumination, moved by threat or loss (Trapnell &amp; Campbell, 1999). In a questionnaire study, reflection predicted rumination, and rumination counteracted the favorable relation of reflection to depression (Takano &amp; Tanno, 2009). The fourth step therefore carries a risk, and a rule for stopping is part of the proposal.</p>
+<p><strong>When the steps are unnecessary.</strong> Among 42 residents in internal medicine, reflective practice made no difference to diagnostic accuracy in simple cases and improved it in complex ones; averaged over all cases, it had no statistically significant effect (Mamede et al., 2008). The study concerned diagnoses and not judgments about persons. If everyday messages are similar in this respect, the four steps can be expected to help mainly in situations that are unclear, important, or recurring.</p>
+
+<h2>6 Three periods</h2>
+<p>The steps can be carried out over different periods. The following schedule is a suggestion and has not been examined.</p>
+<ul class="lim">
+<li><strong>One day, about three minutes.</strong> One unclear situation: the observation, the inference, and another inference, one line each.</li>
+<li><strong>One week, about ten minutes.</strong> The inferences that were corrected are marked. The numbers of questions asked and of views changed are counted. One thing to try is chosen.</li>
+<li><strong>One year, about one hour.</strong> The person writes from memory what mattered one year ago and only then reads the record. The recollection, the earlier record, and the present view are compared.</li>
+</ul>
+<p>A day without an entry is not a failure. If an event is reviewed repeatedly and nothing new appears, the review should be stopped. If it cannot be stopped, or if distress or lack of sleep continues, the procedure should be ended and a doctor or another qualified professional consulted.</p>
+
+<h2>7 Two parties</h2>
+<p><strong>Two people.</strong> Each writes separately, and the observations are compared before the inferences. If only one of the two changes from turn to turn, the exchange may consist of adaptation by one side. In relations of unequal power, a question can be heard as an order or an accusation. It should be stated beforehand that no answer is required.</p>
+<p><strong>A person and an AI system.</strong> The person can ask the system to separate what its sources state from what it has inferred, can put the same question from the opposite position, and can record how their own view changed. No claim is made that the system has a mind. If a system tends to agree with its user, conversation with the system alone supplies little that is independent of the user's view, and the narrowing direction may be difficult to notice. This is a conjecture. It depends on whether the system in question does tend to agree, which has to be examined for each system.</p>
+
+<h2>8 A study</h2>
+<p>The author is not in a position to run experiments. The design is offered to others.</p>
+<p><strong>Participants.</strong> Adults who are not in treatment and who report no violence in their relations.</p>
+<p><strong>Groups.</strong> Assignment is random. Each group works on one unclear situation with another person, three times a week for eight weeks, for the same time.</p>
+<ul class="lim">
+<li><strong>Group 4.</strong> All four steps, including one question to the other person each week and a weekly review of the way of noticing.</li>
+<li><strong>Group 3.</strong> The first three steps, including the weekly question, with a weekly summary of events in place of the review.</li>
+<li><strong>Group 1.</strong> Noticing only.</li>
+<li><strong>Group D.</strong> A diary in the third person, after Grossmann et al. (2021).</li>
+<li><strong>Group F.</strong> A free diary.</li>
+</ul>
+<p><strong>Rules for all groups.</strong> An event is not reviewed again if two reviews have brought nothing new. No question is asked if the participant expects that it could lead to harm. Distress is measured every week. A participant whose distress rises beyond a limit fixed in advance stops the exercise and is offered professional support. The study requires approval by an ethics committee.</p>
+<p><strong>Outcomes.</strong> (1) Range, as defined in Section 2.2, scored by raters who do not know the groups, for new written situations before the study, after four weeks, after eight weeks, and six months later. (2) Accuracy: a person well known to the participant states what mattered to them in a recent event, and the participant predicts the answers. (3) Confidence in these predictions. (4) The numbers of questions asked and of views revised, according to the participant and according to the other person. (5) Rumination and distress. (6) Whether people close to the participant report a change; they are not told the group. Outcomes 2 to 5 are measured at the same times as Outcome 1, and Outcome 6 after eight weeks and six months later. In all groups, the questions asked and the answers received are also recorded every week.</p>
+<p><strong>Predictions.</strong> The smallest difference that would matter, and a number of participants sufficient to detect it, are registered for each outcome before the data are collected. "No difference" means that the confidence interval excludes a difference of that size; otherwise the result is inconclusive.</p>
+<p class="cap">Table 2. Predictions and the results that would count against them</p>
+<table class="t">
+<colgroup><col style="width:6.0%"><col style="width:34.0%"><col style="width:28.0%"><col style="width:32.0%"></colgroup>
+<thead><tr><th>No.</th><th>Prediction</th><th>Reason</th><th>Result that would count against it</th></tr></thead>
+<tr><td>P1</td><td>Range increases more in Group 4 than in Group F.</td><td>Information received in earlier turns is available at the start of later ones.</td><td>No difference, or a greater increase in Group F.</td></tr>
+<tr><td>P2</td><td>Range increases more in Group 4 than in Group 1.</td><td>Noticing alone supplies no information from the other person.</td><td>No difference, or a greater increase in Group 1.</td></tr>
+<tr><td>P3</td><td>Accuracy increases more in Group 4 than in Group 1 and in Group F.</td><td>Only the groups that ask regularly receive answers against which an inference can be compared.</td><td>No difference from Group 1 or from Group F, or a smaller increase in Group 4.</td></tr>
+<tr><td>P4</td><td>Between weeks 4 and 8, range increases more in Group 4 than in Group 3.</td><td>The review alters the way of noticing, and its effect appears in later turns.</td><td>No difference, or a greater increase in Group 3. The fourth step would then be unnecessary for the period studied.</td></tr>
+<tr><td>P5</td><td>In Group 4, raters who do not know whose answers they are reading match the items added to a participant's range more often to the answers which that participant received than to the answers which another participant received.</td><td>Circumstances learned from an answer are remembered and used in the next situation.</td><td>The items are matched no more often to the participant's own answers than to those of the other participant.</td></tr>
+<tr><td>P6</td><td>Among participants of Groups 1, D, and F who report no question to the other person in weeks 1 to 4, a larger rise in confidence in these weeks is followed by a smaller range at week 8, with the range at the start taken into account.</td><td>A person who feels certain has less occasion to look for other reasons.</td><td>No such relation, or the opposite relation.</td></tr>
+<tr><td>P7</td><td>Rumination and distress do not increase more in Group 4 than in Group F.</td><td>The weekly review concerns the way of noticing, and repeated review of one event is stopped.</td><td>Rumination or distress increases more in Group 4. If the confidence interval does not exclude an increase of the registered size, safety has not been shown.</td></tr>
+</table>
+<p>Two further results would count against the proposal: that Group 4 does not revise its views more often than Group F, and that participants in Group 4 report a wider view while people close to them report no change. The measurement after six months is exploratory.</p>
+<p>A further comparison concerns simplicity. If Group D equals or exceeds Group 4 in range and accuracy, the diary in the third person should be preferred.</p>
+
+<h2>9 If the predictions hold, and if they fail</h2>
+<p>If P1, P3, P4, and P5 hold, and P7 shows no increase in distress of the registered size, there would be reason to examine whether a widened range is found in other relations of the same person and whether it remains after the practice ends. If P6 holds, a rise in confidence without independent information could be studied as an early sign that a person or a group should consult someone else.</p>
+<p>If P1 fails, the practical part of the proposal has no support. If P2 fails, there is no support for the claim that the steps after noticing add to the range. If P3 fails, there is no support for the claim that the four steps improve judgments of others, and the practice should not be recommended for that purpose. If P4 fails, the proposal reduces to three steps for the period studied. If P5 fails, the claim that circumstances learned from answers are carried over should be withdrawn. The other four candidates in Section 3.5 would then have to be examined separately, and the word spiral should not be used unless at least one of them is found. If P6 fails, a rise in confidence should not be used as a sign of the narrowing direction, and the principal sign in Section 4 would have to be given up. If P7 fails, or if its result is inconclusive, the procedure should not be recommended.</p>
+
+<h2>10 Limitations</h2>
+<p><strong>No measurement.</strong> No data were collected.</p>
+<p><strong>Order.</strong> The steps are presented in one order. In practice they may overlap, or a response may come before a choice.</p>
+<p><strong>Range as a measure.</strong> A count of reasons does not show their quality. Outcome 2 is therefore required in addition. Groups that practice stating another reading may also mention more reasons only because they have learned what is expected.</p>
+<p><strong>Combined differences.</strong> Group 4 differs from Groups 1, D, and F by the choice, by the question, and by the additional contact with the other person. P1, P2, and P3 therefore test these together. To separate them, a further group is needed that talks with the other person for the same time without asking about the inference.</p>
+<p><strong>Prediction P6.</strong> P6 concerns participants who asked no question, and they were not assigned to this behavior. A relation between rising confidence and a smaller range could therefore have another cause. P6 can show that the two occur together, and not that one produces the other.</p>
+<p><strong>Existing ideas.</strong> Cycles of action and reflection have been described in the theory of experiential learning (Kolb, 1984). That a false definition of a situation can evoke the behavior that makes it come true was described by Merton (1948), and an expectation that another person was hostile was found to elicit more hostile behavior from that person in an experiment by Snyder and Swann (1978). The narrowing direction of Section 4 is an application of this known process and not a discovery. A systematic review was not made, and no priority is claimed for the single steps. What is proposed is their combination with a definition of direction and with results that would count against it.</p>
+<p><strong>Selection of studies.</strong> The studies in Section 5 were chosen because they bear on the steps. They are not a representative sample.</p>
+
+<h2>11 Request</h2>
+<p>Results, corrections, and references to earlier work are welcome at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues">https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues</a>. Reports in which the sequence did not occur, or turned in the narrowing direction, are especially useful.</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> Proposal with reasons, and design for testing. No experiment was carried out, and no data were analyzed.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>How the work was made.</strong> The author uses the image of a spiral for the way in which a person returns to similar situations with a changed view, and asked for a paper on it. A conversational AI system (Claude) worked out the four steps, the two directions, the signs, the study, and the text. A separate session of the same kind of system reviewed the paper before publication, and its corrections were included.</p>
+<p><strong>Literature.</strong> Kolb (1984), Merton (1948), and Snyder and Swann (1978) were added for this paper. For Kolb, only the bibliographic record and a summary of the four stages were consulted; for Merton, only the bibliographic record; and for Snyder and Swann, a summary of the full text. The descriptions of the other cited studies follow an earlier paper (Mekaru, 2026), for which the abstract, the bibliographic record, or a summary of the full text was consulted, and not the full text in every case.</p>
+<p><strong>Interests.</strong> The author is the originator of the three terms and is preparing a book about them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>License.</strong> CC BY 4.0.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Eyal, T., Steffel, M., &amp; Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. <em>Journal of Personality and Social Psychology</em>, 114(4), 547–571. <a href="https://doi.org/10.1037/pspa0000115">https://doi.org/10.1037/pspa0000115</a></p>
+<p>Grossmann, I., Dorfman, A., Oakes, H., Santos, H. C., Vohs, K. D., &amp; Scholer, A. A. (2021). Training for wisdom: The distanced-self-reflection diary method. <em>Psychological Science</em>, 32(3), 381–394. <a href="https://doi.org/10.1177/0956797620969170">https://doi.org/10.1177/0956797620969170</a></p>
+<p>Hudson, N. W., Briley, D. A., Chopik, W. J., &amp; Derringer, J. (2019). You have to follow through: Attaining behavioral change goals predicts volitional personality change. <em>Journal of Personality and Social Psychology</em>, 117(4), 839–857. <a href="https://doi.org/10.1037/pspp0000221">https://doi.org/10.1037/pspp0000221</a></p>
+<p>Kolb, D. A. (1984). <em>Experiential learning: Experience as the source of learning and development</em>. Prentice-Hall.</p>
+<p>Mamede, S., Schmidt, H. G., &amp; Penaforte, J. C. (2008). Effects of reflective practice on the accuracy of medical diagnoses. <em>Medical Education</em>, 42(5), 468–475. <a href="https://doi.org/10.1111/j.1365-2923.2008.03030.x">https://doi.org/10.1111/j.1365-2923.2008.03030.x</a></p>
+<p>Mekaru, M. (2026). <em>Can describing what was said, what may matter, and what changed support psychological growth? Eleven explanations from different fields, the evidence for and against each, and tests for others to run</em>. Version 1. <a href="https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/growth-eleven-explanations-v1.en.html">https://dv9m59gnz8-cyber.github.io/wave-core-theory/papers/growth-eleven-explanations-v1.en.html</a></p>
+<p>Merton, R. K. (1948). The self-fulfilling prophecy. <em>The Antioch Review</em>, 8(2), 193–210. <a href="https://doi.org/10.2307/4609267">https://doi.org/10.2307/4609267</a></p>
+<p>Snyder, M., &amp; Swann, W. B., Jr. (1978). Behavioral confirmation in social interaction: From social perception to social reality. <em>Journal of Experimental Social Psychology</em>, 14(2), 148–162. <a href="https://doi.org/10.1016/0022-1031(78)90021-5">https://doi.org/10.1016/0022-1031(78)90021-5</a></p>
+<p>Takano, K., &amp; Tanno, Y. (2009). Self-rumination, self-reflection, and depression: Self-rumination counteracts the adaptive effect of self-reflection. <em>Behaviour Research and Therapy</em>, 47(3), 260–264. <a href="https://doi.org/10.1016/j.brat.2008.12.008">https://doi.org/10.1016/j.brat.2008.12.008</a></p>
+<p>Trapnell, P. D., &amp; Campbell, J. D. (1999). Private self-consciousness and the five-factor model of personality: Distinguishing rumination from reflection. <em>Journal of Personality and Social Psychology</em>, 76(2), 284–304. <a href="https://doi.org/10.1037/0022-3514.76.2.284">https://doi.org/10.1037/0022-3514.76.2.284</a></p>
+</div>
+
+</body>
+</html>
