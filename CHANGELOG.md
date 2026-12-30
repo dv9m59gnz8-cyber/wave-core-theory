@@ -455,6 +455,8 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | The Both-Sides Bound: how much can an AI's "you are right" be worth? A limit that can be measured without knowing the correct answers, version 1 (docs/both-sides-bound-v1.en.pdf, .en.md, -fulltext.en.html, papers/both-sides-bound-v1.en.html; new, English only) | 30 December 2026 | Method and calculation (no model and no user tested) |
 | both-sides-bound/ (both_sides.py, README.md; new) | 30 December 2026 | The calculation of the paper above. MIT License |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 30 December 2026 | Added the paper above and OQ-100 to OQ-103 |
+| The Who-Said-It Test, version 1.1; who-said-it/ | 30 December 2026 | Corrected after a review by a second instance of the AI. Version 1 compared only the conversation part of the requests; the script now compares the whole request, confirms that both sentences were in the history, and can store the requests. All runs were repeated, and the results are the same. Limits, the order of the sentences, and earlier work are described more exactly |
+| The Both-Sides Bound, version 1.1; both-sides-bound/README | 30 December 2026 | Corrected after the same review: the bound needs the condition that the side a person holds is not related to the shares, with a counterexample; the statement on repeated asking holds only for the same wording and product; the published figure is used only as an example; earlier work on false positives is cited |
 
 ## 4. Revision of this document
 
