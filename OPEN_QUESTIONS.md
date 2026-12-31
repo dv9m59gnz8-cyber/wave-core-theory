@@ -282,6 +282,16 @@ The following three questions are posed in Section 7 of [Can describing what was
 | OQ-105 | Does asking the other person, and not writing alone or additional conversation, account for a more accurate judgement of what mattered to that person? | 2026-12-31 | *Can describing what was said, what may matter, and what changed support psychological growth?* |
 | OQ-106 | Do people who are in contact with those who practise asking come to ask others more often themselves? | 2026-12-31 | *Can describing what was said, what may matter, and what changed support psychological growth?* |
 
+### 2.24 Help when one sign can come from opposite causes
+
+The following three questions are posed in Section 8 of [When help makes things worse: a check for opposite causes behind the same sign](docs/help-opposite-causes-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-107 | When two opposite causes produce the same sign, does writing down in advance what each cause predicts lead people to stop the wrong help earlier? | 2027-01-01 | *When help makes things worse: a check for opposite causes behind the same sign* |
+| OQ-108 | Does an AI agent that first makes short runs with only the facts believed necessary perform better, at the same total cost, than agents that always add or always remove context? | 2027-01-01 | *When help makes things worse: a check for opposite causes behind the same sign* |
+| OQ-109 | Do the three terms lead to more complete records of what changed in the helper as well as in the recipient than ordinary wording does? | 2027-01-01 | *When help makes things worse: a check for opposite causes behind the same sign* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.

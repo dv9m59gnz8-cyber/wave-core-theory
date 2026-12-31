@@ -466,6 +466,8 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | Search page for the 300 uses (possibilities.html), README, introduction, home page, llms.txt, sitemap | 31 December 2026 | New page; links; the purpose of the framework is stated more widely |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 31 December 2026 | Added the paper above and OQ-104 to OQ-106 |
 | README.md, README.ja.md, index.html, index.ja.html | 31 December 2026 | Added a paragraph on the two books of invented examples, with the statement that they are not evidence for the framework |
+| When help makes things worse: a check for opposite causes behind the same sign, version 1 (docs/help-opposite-causes-v1.en.pdf, .en.md, -fulltext.en.html, papers/help-opposite-causes-v1.en.html; new, English only) | 1 January 2027 | Proposed procedure and design for testing. Corrected before publication after a review by a second instance of the AI |
+| links.html, start.html, README, home page, OPEN_QUESTIONS (OQ-107 to OQ-109), READING_GUIDE, llms.txt, sitemap | 1 January 2027 | Added a page that collects all links, and the paper above |
 
 ## 4. Revision of this document
 
