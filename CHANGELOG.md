@@ -465,6 +465,7 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | One hundred and fifty possible uses of Wave-Core Theory in human life, learning, and society, each with its reason, version 1 (docs/possible-uses-human-life-150-v1.en.pdf, .en.md, -fulltext.en.html, papers/possible-uses-human-life-150-v1.en.html; new, English only) | 31 December 2026 | List of proposals with reasons. Corrected before publication after a review by a second instance of the AI |
 | Search page for the 300 uses (possibilities.html), README, introduction, home page, llms.txt, sitemap | 31 December 2026 | New page; links; the purpose of the framework is stated more widely |
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 31 December 2026 | Added the paper above and OQ-104 to OQ-106 |
+| README.md, README.ja.md, index.html, index.ja.html | 31 December 2026 | Added a paragraph on the two books of invented examples, with the statement that they are not evidence for the framework |
 
 ## 4. Revision of this document
 

@@ -22,6 +22,8 @@ The following are proposals, not results. Each one gives the reason why the chan
 
 **A longer list.** [300 possible uses](https://dv9m59gnz8-cyber.github.io/wave-core-theory/possibilities.html) can be searched in the browser: 150 in artificial intelligence and 150 in life, learning, and society, each with its reason. The two papers are [the list for AI](docs/possible-uses-ai-150-v1.en.pdf) and [the list for life, learning, and society](docs/possible-uses-human-life-150-v1.en.pdf).
 
+**A book of invented examples.** *The Scarecrow Next Door Has Apologized* shows how the three questions (what came out, what is central at present, and whether each side changed) can be asked about small everyday events. All of the people and events in it are invented, and many of the guesses recorded in it turn out to be wrong. An AI system wrote the text at the author's request. The book is meant to be enjoyed and is not evidence for the framework. It is sold on Kindle in [English](https://www.amazon.com/dp/B0HYGY8ZLN) and, as a separate version, in [Japanese](https://www.amazon.co.jp/dp/B0HYJGHD6N). Everything in this repository remains free to read.
+
 The reasons, the conditions under which each proposal would be rejected, and the present status are given in [Proposed applications of Wave-Core Theory and their limits](docs/wave-core-proposed-applications-and-limits-v1.en.md). The framework is proposed as a method of description and has not been validated as a scientific theory. Researchers who wish to test any of these proposals are welcome.
 
 ## Start with one of these three

@@ -403,6 +403,7 @@
 | はじめての人のための入口のページ（start.ja.html，start.html），media/ | 2026年12月25日 | 二つの短いアニメーション（作り話。絵，声，台本はAIで制作）を加えた |
 | .zenodo.json，CITATION.cff | 2026年12月27日 | 上の論文を説明と要旨に加え，CITATION.cff の版を1.19とした |
 | README.md，README.ja.md；start.html，start.ja.html | 2026年12月30日 | 枠組みの目的と，可能になりうること（それぞれの理由を含む）を冒頭に置いた。定義は変えていない |
+| README.md，README.ja.md，index.html，index.ja.html | 2026年12月31日 | 作り話の例を集めた二冊の本の紹介を，枠組みの証拠ではないという記述とともに加えた |
 
 ## 4. 本書の改訂
 
