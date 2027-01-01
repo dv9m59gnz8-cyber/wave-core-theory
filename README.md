@@ -40,6 +40,8 @@ The reasons, the conditions under which each proposal would be rejected, and the
 | find out what an AI's "you are right" is worth | [The Both-Sides Bound, calculator](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/) | an upper limit from one number, in the browser; nothing to install |
 | know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a page for general readers, with examples |
 
+A small program for handoffs between AI agents: [decision record](decision-record/README.md) keeps what a person has decided apart from what an AI system has only proposed. An AI system cannot enter itself as the one who decided.
+
 A model-free test for developers of agents: [The Who-Said-It Test](who-said-it/README.md) shows whether the receiver of a handoff can know if the user or the agent said a sentence.
 
 If you have tried one of them, please tell us how it went in the [issues](https://github.com/dv9m59gnz8-cyber/wave-core-theory/issues). Reports of cases in which it did not work are especially helpful.
@@ -53,6 +55,7 @@ If you have tried one of them, please tell us how it went in the [issues](https:
 - To use it in a conversational AI: the [prompt](wave-core-prompt.md) and the [guide to use](HOW_TO_USE.md)
 - How the documents of this project are made, and what the author and the conversational AI each contribute: [How the documents are made](docs/how-these-documents-are-made-v1.en.pdf)
 - How much an AI's "you are right" can be worth, and how to find out by asking once from the other side: [The Both-Sides Bound](docs/both-sides-bound-v1.en.pdf); [calculator in the browser](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/); [short version and program](both-sides-bound/README.md)
+- Who decided, kept apart from who proposed, when a conversation is summarized or passed to another agent: [decision record](decision-record/README.md), a format and a program
 - Whether the receiver of a handoff can know if the user or the agent said a sentence, with a script that anyone can repeat: [The Who-Said-It Test](docs/who-said-it-test-v1.en.pdf); [script and results](who-said-it/README.md)
 - What may change in one conversation, over a year, and if everyone did so by default, when a dated record in three terms is kept: [Asking again, or asking with three terms and a dated record?](docs/asking-again-or-with-a-record-v1.en.pdf); [model](long-run-model/README.md)
 - Which changes may become an AI agent's new goal, with a small program: [The Spiral Gate](docs/spiral-gate-v1.en.pdf); [program](spiral-gate/README.md)

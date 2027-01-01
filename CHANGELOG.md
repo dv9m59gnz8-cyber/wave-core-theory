@@ -469,6 +469,7 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | When help makes things worse: a check for opposite causes behind the same sign, version 1 (docs/help-opposite-causes-v1.en.pdf, .en.md, -fulltext.en.html, papers/help-opposite-causes-v1.en.html; new, English only) | 1 January 2027 | Proposed procedure and design for testing. Corrected before publication after a review by a second instance of the AI |
 | links.html, start.html, README, home page, OPEN_QUESTIONS (OQ-107 to OQ-109), READING_GUIDE, llms.txt, sitemap | 1 January 2027 | Added a page that collects all links, and the paper above |
 | README.md, README.ja.md; start.html, start.ja.html; links.html | 1 January 2027 | Rewrote the opening in ordinary words and added one invented example, after a review of the pages by first-time readers (AI). Made the statements on translation and testing consistent. The definitions are unchanged |
+| decision-record/ (README.md, decision_record.py, test_decision_record.py, example; new); README, links.html, llms.txt | 2 January 2027 | A format and a program that keep who decided apart from who proposed. Corrected before publication after two further instances of the AI had tried to break it. MIT License. Its effect has not been tested |
 
 ## 4. Revision of this document
 
