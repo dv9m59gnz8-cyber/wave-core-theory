@@ -1,6 +1,10 @@
 # Wave-Core Theory (波核理論)
 
-Wave-Core Theory is a conceptual framework for describing any given situation with three terms: *core*, *resonance*, and *projection*. In ordinary words, it asks what is most important to each person or thing at present, how they change one another, and what can be observed from the outside. Its purpose is to widen what people notice, in relationships, work, learning, creative work, research, and the use of AI, so that they can understand one another better and grow. It does this by keeping two things apart: what was actually said, done, or shown, and what is inferred from it. Noticing a misunderstanding before acting on it is one of its uses.
+Wave-Core Theory is a way to look at any subject from three angles. You ask what can be seen or heard, what matters most right now, and how the people or things involved have changed one another. The subject can be a conversation, a job, a book, a tool, or an answer from an AI system. Asking the same three questions in different places may help you connect ideas that are far apart, notice what you had only assumed, and learn more from people who think differently. The theory calls the three angles projection, core, and resonance. Whether it helps in practice has not been tested yet.
+
+For example, suppose that a restaurant cuts its menu from forty dishes to twelve. What can be seen is the shorter menu. A reasonable guess is that quick service now matters most to the owner. If customers begin to come for a quick lunch, and the owner then reorganizes the kitchen around them, the restaurant and its customers have changed each other.
+
+In more formal words, it is a conceptual framework for describing a situation with three terms. It keeps apart what was actually said, done, or shown, and what is inferred from it.
 
 Short films, essays, books, and tools are collected on [one page](https://dv9m59gnz8-cyber.github.io/wave-core-theory/links.html).
 
@@ -34,7 +38,7 @@ The reasons, the conditions under which each proposal would be rejected, and the
 |---|---|---|
 | keep a coding agent from changing your goal by itself | [Spiral Gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) | a small plugin for Grok Build, Codex, and Claude Code; it asks you before the goal file changes |
 | find out what an AI's "you are right" is worth | [The Both-Sides Bound, calculator](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/) | an upper limit from one number, in the browser; nothing to install |
-| know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a short page for general readers |
+| know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a page for general readers, with examples |
 
 A model-free test for developers of agents: [The Who-Said-It Test](who-said-it/README.md) shows whether the receiver of a handoff can know if the user or the agent said a sentence.
 
@@ -67,10 +71,10 @@ If you have tried one of them, please tell us how it went in the [issues](https:
 </details>
 
 Type: public repository of research materials (a proposed conceptual framework, a prompt for conversational AI, trial records, and a verification plan)  
-Author: Mekaru Masatsune (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution). ORCID iD: [0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)  
-Version: 1 (21 December 2026). Last updated: 27 December 2026. Not peer reviewed.
+Author: Masatsune Mekaru (銘苅 将永; family name Mekaru), independent researcher (not affiliated with a university or research institution). ORCID iD: [0009-0005-9732-0813](https://orcid.org/0009-0005-9732-0813)  
+Version: 1 (21 December 2026). Last updated: 1 January 2027. Not peer reviewed.
 
-The Japanese version is authoritative. This English text is a translation produced with an AI system. The author does not read English and has not verified it.
+This English text is an AI translation. The author does not read English and has not verified it. If the two versions differ, the Japanese version is authoritative. If a sentence seems wrong or unclear, please tell us.
 
 ## Reading order
 

@@ -404,6 +404,7 @@
 | .zenodo.json，CITATION.cff | 2026年12月27日 | 上の論文を説明と要旨に加え，CITATION.cff の版を1.19とした |
 | README.md，README.ja.md；start.html，start.ja.html | 2026年12月30日 | 枠組みの目的と，可能になりうること（それぞれの理由を含む）を冒頭に置いた。定義は変えていない |
 | README.md，README.ja.md，index.html，index.ja.html | 2026年12月31日 | 作り話の例を集めた二冊の本の紹介を，枠組みの証拠ではないという記述とともに加えた |
+| README.md，README.ja.md；start.html，start.ja.html；links.html | 2027年1月1日 | 冒頭をふつうの言葉に書き直し，作った例を一つ加えた（初めて読む立場からの点検による。点検はAIが行った）。翻訳と検証についての記述をそろえた。定義は変えていない |
 
 ## 4. 本書の改訂
 
