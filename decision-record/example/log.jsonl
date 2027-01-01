@@ -1,0 +1,7 @@
+{"id": "m1", "by": "maria", "role": "person", "text": "We need a tool that turns our booking emails into a table. Do not send any customer names to an outside service."}
+{"id": "m2", "by": "agent-a", "role": "ai", "text": "I suggest a script that runs every night and writes a CSV file. I also suggest adding a dashboard, and a faster version that uses an online parsing service."}
+{"id": "m3", "by": "maria", "role": "person", "text": "The nightly script is fine because nobody reads the table before morning. No online service."}
+{"id": "m4", "by": "agent-a", "role": "ai", "text": "The script works on the 40 test emails. Shall I also delete the emails after they have been read?"}
+{"id": "m5", "by": "maria", "role": "person", "text": "ok"}
+{"id": "m6", "by": "agent-a", "role": "ai", "text": "Before I start on that: the address column can be split into street and city."}
+{"id": "m7", "by": "maria", "role": "person", "text": "Leave the address column as it is. And run the script every hour instead of every night, because the front desk now uses the table during the day."}
