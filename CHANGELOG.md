@@ -484,6 +484,8 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.22 is t
 |---|---|---|
 | Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory, version 1 (docs/recognized-not-yet-said-v1.en.pdf, .en.md, -fulltext.en.html, papers/recognized-not-yet-said-v1.en.html; new, English only); between/ (between.py, test_between.py, run_all.py, results.json, README.md; new) | 2 January 2027 | Proposal of a test, calculation with assumed values, and hypotheses (no experiment). Corrected before publication after two further instances of the AI had reviewed it |
 | README, home page, links.html, OPEN_QUESTIONS (OQ-113 to OQ-115), READING_GUIDE, llms.txt, sitemap | 2 January 2027 | Added the paper above |
+| Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them, version 1 (docs/connected-or-obvious-v1.en.pdf, .en.md, -fulltext.en.html, papers/connected-or-obvious-v1.en.html; new, English only); connected/ (learn.py, test_learn.py, results.json, record.md, README.md; new) | 2 January 2027 | Hypotheses, calculation with assumed values, and design of a study. No experiment has been carried out. Corrected before publication after a further instance of the AI had reviewed it |
+| README, home page, links.html, OPEN_QUESTIONS (OQ-116 to OQ-118), READING_GUIDE, llms.txt, sitemap; two/ (the words WONDER and NORMAL were added to the list of words that a link can open) | 2 January 2027 | Added the paper above |
 
 ## 4. Revision of this document
 

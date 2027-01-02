@@ -312,6 +312,16 @@ The following three questions are posed in Section 8 of [Recognized but not yet 
 | OQ-114 | Does the advantage of a mutual exchange grow with the number of proposals per turn and shrink with what the AI system already knows about the aim of the person? | 2027-01-02 | *Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory* |
 | OQ-115 | Do people who work with an AI system underestimate how much their own aim has changed during the work? | 2027-01-02 | *Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory* |
 
+### 2.27 Experiences while learning the theory
+
+The following three questions are posed in Section 11 of [Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them](docs/connected-or-obvious-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-116 | Does the strength of a feeling of connection during learning follow the speed of the change when the final level is held constant? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them* |
+| OQ-117 | Is the strength of this feeling related to the ability to tell connected events from unconnected ones? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them* |
+| OQ-118 | Among people who call the three questions obvious, how many use them in a new situation before the questions have been mentioned? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
