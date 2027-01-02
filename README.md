@@ -231,7 +231,7 @@ Reports of trial results (including results that do not agree with what is state
 
 Documents are provided under CC BY 4.0 and programs under the MIT License (`LICENSE-CC-BY-4.0.txt`, `LICENSE`). The images in `grok-build-thread/images/`, however, are outputs of a conversational AI (Grok) and are not covered by this licence ([record of figures](grok-build-thread/figures.md), Section 4). The repository is archived on Zenodo. The DOI 10.5281/zenodo.25514334 (https://doi.org/10.5281/zenodo.25514334) refers to all versions and resolves to the latest. The DOIs of the archived versions are as follows.
 
-The table of archived versions with their DOIs and contents, and the way to cite each document, are given in [CITING.md](CITING.md). The latest archived version is v1.21 (29 December 2026, [10.5281/zenodo.25749785](https://doi.org/10.5281/zenodo.25749785)). The numbers of the archived versions are distinct from the versions of the individual documents: v1.10 is the version after v1.9 and is not v1.1.
+The table of archived versions with their DOIs and contents, and the way to cite each document, are given in [CITING.md](CITING.md). The latest archived version is v1.22 (2 January 2027, [10.5281/zenodo.25885789](https://doi.org/10.5281/zenodo.25885789)). The numbers of the archived versions are distinct from the versions of the individual documents: v1.10 is the version after v1.9 and is not v1.1.
 
 ### 8.1 How to cite each document
 
