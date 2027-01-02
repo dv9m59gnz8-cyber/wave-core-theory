@@ -434,7 +434,9 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | OPEN_QUESTIONS, README, home page, READING_GUIDE, llms.txt, sitemap | 29 December 2026 | Added the two papers above and OQ-90 to OQ-92 |
 | .zenodo.json, CITATION.cff | 29 December 2026 | Added the four papers of this section to the description and abstract, and set the version in CITATION.cff to 1.21 |
 
-### 3.29 Changes after v1.21
+### 3.29 Changes included in v1.22
+
+The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.22 is the one after v1.21.
 
 | Document | Date | Change |
 |---|---|---|
@@ -470,6 +472,10 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.21 is t
 | links.html, start.html, README, home page, OPEN_QUESTIONS (OQ-107 to OQ-109), READING_GUIDE, llms.txt, sitemap | 1 January 2027 | Added a page that collects all links, and the paper above |
 | README.md, README.ja.md; start.html, start.ja.html; links.html | 1 January 2027 | Rewrote the opening in ordinary words and added one invented example, after a review of the pages by first-time readers (AI). Made the statements on translation and testing consistent. The definitions are unchanged |
 | decision-record/ (README.md, decision_record.py, test_decision_record.py, example; new); README, links.html, llms.txt | 2 January 2027 | A format and a program that keep who decided apart from who proposed. Corrected before publication after two further instances of the AI had tried to break it. MIT License. Its effect has not been tested |
+| The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was, version 1 (docs/first-use-is-not-decision-v1.en.pdf, .en.md, -fulltext.en.html, papers/first-use-is-not-decision-v1.en.html; new, English only); first-use/ (first_use.py, numbers.json, shuffle.json, README.md; new) | 2 January 2027 | Descriptive analysis of one record. Corrected before publication after two further instances of the AI had reviewed it; the first version had described the part of the AI system as smaller than it was |
+| README.md, README.ja.md: paragraph on how the three terms came about | 2 January 2027 | Correction. Documents published before this date call the author the originator of the three terms. In the surviving record an AI system was the first to set them side by side, and the author adopted them. The earlier documents are kept unchanged; the definitions are unchanged |
+| README, home page, OPEN_QUESTIONS (OQ-110 to OQ-112), READING_GUIDE, llms.txt, sitemap | 2 January 2027 | Added the paper above |
+| .zenodo.json, CITATION.cff; pages of five papers | 2 January 2027 | Added the documents of this section to the description and abstract, set the version in CITATION.cff to 1.22, and corrected the statement of the release that first contains five of the papers |
 
 ## 4. Revision of this document
 

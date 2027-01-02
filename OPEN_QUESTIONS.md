@@ -292,6 +292,16 @@ The following three questions are posed in Section 8 of [When help makes things 
 | OQ-108 | Does an AI agent that first makes short runs with only the facts believed necessary perform better, at the same total cost, than agents that always add or always remove context? | 2027-01-01 | *When help makes things worse: a check for opposite causes behind the same sign* |
 | OQ-109 | Do the three terms lead to more complete records of what changed in the helper as well as in the recipient than ordinary wording does? | 2027-01-01 | *When help makes things worse: a check for opposite causes behind the same sign* |
 
+### 2.25 Who decided, and who used a word first
+
+The following three questions are posed in Section 7 of [The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was](docs/first-use-is-not-decision-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-110 | In the records of other people, is the share of words first used by the AI system close to the share obtained with the conversations in random order, once pasted text has been removed? | 2027-01-02 | *The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was* |
+| OQ-111 | Do readers who receive a record of decisions name the person who decided more accurately than readers who receive the full conversation with a search function? | 2027-01-02 | *The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was* |
+| OQ-112 | Do AI agents that receive a summary with a field for who decided change the goal of a task without permission less often? | 2027-01-02 | *The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.
