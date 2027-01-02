@@ -1,0 +1,313 @@
+{
+ "messages_person": 13629,
+ "messages_ai": 14711,
+ "left_out_as_pasted": 853,
+ "characters_person": 495023,
+ "characters_ai": 16492037,
+ "ai_characters_per_person_character": 33.3,
+ "by_threshold": [
+  {
+   "used_at_least": 3,
+   "words_used_by_both": 1800,
+   "ai_first_percent": 85.7,
+   "expected_from_volume_percent": 89.5,
+   "words_introduced_by_ai": 27834,
+   "of_these_person_ever_used_percent": 15.8,
+   "words_introduced_by_person": 317,
+   "of_these_ai_ever_used_percent": 90.5
+  },
+  {
+   "used_at_least": 5,
+   "words_used_by_both": 1077,
+   "ai_first_percent": 87.6,
+   "expected_from_volume_percent": 90.6,
+   "words_introduced_by_ai": 17620,
+   "of_these_person_ever_used_percent": 23.1,
+   "words_introduced_by_person": 163,
+   "of_these_ai_ever_used_percent": 92.6
+  },
+  {
+   "used_at_least": 10,
+   "words_used_by_both": 551,
+   "ai_first_percent": 88.4,
+   "expected_from_volume_percent": 91.0,
+   "words_introduced_by_ai": 10013,
+   "of_these_person_ever_used_percent": 35.3,
+   "words_introduced_by_person": 72,
+   "of_these_ai_ever_used_percent": 98.6
+  }
+ ],
+ "terms": [
+  {
+   "term": "核",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 568,
+   "messages_ai": 5805,
+   "chance_ai_first": 0.911
+  },
+  {
+   "term": "共鳴",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 75,
+   "messages_ai": 4789,
+   "chance_ai_first": 0.985
+  },
+  {
+   "term": "投影",
+   "first": "ai",
+   "person_month": "2025-05",
+   "ai_month": "2025-04",
+   "messages_person": 36,
+   "messages_ai": 2342,
+   "chance_ai_first": 0.985
+  },
+  {
+   "term": "波核",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 462,
+   "messages_ai": 4081,
+   "chance_ai_first": 0.898
+  },
+  {
+   "term": "螺旋",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 32,
+   "messages_ai": 260,
+   "chance_ai_first": 0.89
+  },
+  {
+   "term": "トーラス",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 15,
+   "messages_ai": 199,
+   "chance_ai_first": 0.93
+  },
+  {
+   "term": "ズレ",
+   "first": "ai",
+   "person_month": "2025-10",
+   "ai_month": "2025-03",
+   "messages_person": 19,
+   "messages_ai": 1955,
+   "chance_ai_first": 0.99
+  },
+  {
+   "term": "問い",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 44,
+   "messages_ai": 1252,
+   "chance_ai_first": 0.966
+  },
+  {
+   "term": "構造",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-03",
+   "messages_person": 86,
+   "messages_ai": 4963,
+   "chance_ai_first": 0.983
+  },
+  {
+   "term": "無意識",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 11,
+   "messages_ai": 660,
+   "chance_ai_first": 0.984
+  },
+  {
+   "term": "感情",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-03",
+   "messages_person": 93,
+   "messages_ai": 3324,
+   "chance_ai_first": 0.973
+  },
+  {
+   "term": "現象",
+   "first": "ai",
+   "person_month": "2025-06",
+   "ai_month": "2025-04",
+   "messages_person": 9,
+   "messages_ai": 1189,
+   "chance_ai_first": 0.992
+  },
+  {
+   "term": "解釈",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 9,
+   "messages_ai": 716,
+   "chance_ai_first": 0.988
+  },
+  {
+   "term": "観察",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-03",
+   "messages_person": 9,
+   "messages_ai": 748,
+   "chance_ai_first": 0.988
+  },
+  {
+   "term": "循環",
+   "first": "ai",
+   "person_month": "2025-05",
+   "ai_month": "2025-03",
+   "messages_person": 3,
+   "messages_ai": 444,
+   "chance_ai_first": 0.993
+  },
+  {
+   "term": "統合",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-03",
+   "messages_person": 20,
+   "messages_ai": 1155,
+   "chance_ai_first": 0.983
+  },
+  {
+   "term": "振動",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-03",
+   "messages_person": 4,
+   "messages_ai": 695,
+   "chance_ai_first": 0.994
+  },
+  {
+   "term": "波動",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 12,
+   "messages_ai": 512,
+   "chance_ai_first": 0.977
+  },
+  {
+   "term": "気づき",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-03",
+   "messages_person": 7,
+   "messages_ai": 391,
+   "chance_ai_first": 0.982
+  },
+  {
+   "term": "俯瞰",
+   "first": "ai",
+   "person_month": "2026-01",
+   "ai_month": "2025-03",
+   "messages_person": 2,
+   "messages_ai": 84,
+   "chance_ai_first": 0.977
+  },
+  {
+   "term": "リズム",
+   "first": "ai",
+   "person_month": "2025-10",
+   "ai_month": "2025-03",
+   "messages_person": 7,
+   "messages_ai": 1430,
+   "chance_ai_first": 0.995
+  },
+  {
+   "term": "再配置",
+   "first": "ai",
+   "person_month": null,
+   "ai_month": "2025-04",
+   "messages_person": 0,
+   "messages_ai": 54,
+   "chance_ai_first": 1.0
+  },
+  {
+   "term": "回帰",
+   "first": "ai",
+   "person_month": "2025-04",
+   "ai_month": "2025-04",
+   "messages_person": 13,
+   "messages_ai": 77,
+   "chance_ai_first": 0.856
+  },
+  {
+   "term": "中心軸",
+   "first": "ai",
+   "person_month": null,
+   "ai_month": "2025-04",
+   "messages_person": 0,
+   "messages_ai": 26,
+   "chance_ai_first": 1.0
+  }
+ ],
+ "shuffle": {
+  "times": 1000,
+  "used_at_least": 5,
+  "words": 1077,
+  "observed_percent": 87.7,
+  "shuffled_median_percent": 88.6,
+  "shuffled_middle_95_percent": [
+   85.6,
+   91.2
+  ],
+  "same_conversation_cases": 11220,
+  "same_conversation_ai_first_percent": 63.1,
+  "by_volume_share": [
+   {
+    "ai_share_of_messages": "0% to 75%",
+    "words": 86,
+    "observed_percent": 44.2,
+    "expected_from_volume_percent": 60.5,
+    "same_conversation_cases": 449,
+    "same_conversation_ai_first_percent": 26.1,
+    "shuffled_median_percent": 47.7
+   },
+   {
+    "ai_share_of_messages": "75% to 90%",
+    "words": 220,
+    "observed_percent": 78.2,
+    "expected_from_volume_percent": 84.0,
+    "same_conversation_cases": 1952,
+    "same_conversation_ai_first_percent": 40.8,
+    "shuffled_median_percent": 78.6
+   },
+   {
+    "ai_share_of_messages": "90% to 97%",
+    "words": 468,
+    "observed_percent": 93.2,
+    "expected_from_volume_percent": 94.3,
+    "same_conversation_cases": 6038,
+    "same_conversation_ai_first_percent": 65.9,
+    "shuffled_median_percent": 94.2
+   },
+   {
+    "ai_share_of_messages": "97% to 100%",
+    "words": 303,
+    "observed_percent": 98.3,
+    "expected_from_volume_percent": 98.2,
+    "same_conversation_cases": 2781,
+    "same_conversation_ai_first_percent": 78.6,
+    "shuffled_median_percent": 98.7
+   }
+  ],
+  "terms_first_ai": 24,
+  "terms": 24,
+  "shuffled_runs_with_at_least_as_many": 345,
+  "shuffled_median_terms_first_ai": 23.0
+ }
+}

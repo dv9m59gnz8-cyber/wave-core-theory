@@ -1,0 +1,162 @@
+{
+ "100": {
+  "messages_person": 12698,
+  "messages_ai": 14711,
+  "left_out_as_pasted": 1784,
+  "characters_person": 344898,
+  "characters_ai": 16492037,
+  "ai_characters_per_person_character": 47.8,
+  "by_threshold": [
+   {
+    "used_at_least": 3,
+    "words_used_by_both": 1355,
+    "ai_first_percent": 85.8,
+    "expected_from_volume_percent": 90.4,
+    "words_introduced_by_ai": 27960,
+    "of_these_person_ever_used_percent": 12.5,
+    "words_introduced_by_person": 241,
+    "of_these_ai_ever_used_percent": 90.5
+   },
+   {
+    "used_at_least": 5,
+    "words_used_by_both": 812,
+    "ai_first_percent": 88.8,
+    "expected_from_volume_percent": 91.7,
+    "words_introduced_by_ai": 17706,
+    "of_these_person_ever_used_percent": 18.5,
+    "words_introduced_by_person": 111,
+    "of_these_ai_ever_used_percent": 94.6
+   },
+   {
+    "used_at_least": 10,
+    "words_used_by_both": 407,
+    "ai_first_percent": 88.2,
+    "expected_from_volume_percent": 92.2,
+    "words_introduced_by_ai": 10062,
+    "of_these_person_ever_used_percent": 28.9,
+    "words_introduced_by_person": 53,
+    "of_these_ai_ever_used_percent": 100.0
+   }
+  ]
+ },
+ "300": {
+  "messages_person": 13629,
+  "messages_ai": 14711,
+  "left_out_as_pasted": 853,
+  "characters_person": 495023,
+  "characters_ai": 16492037,
+  "ai_characters_per_person_character": 33.3,
+  "by_threshold": [
+   {
+    "used_at_least": 3,
+    "words_used_by_both": 1800,
+    "ai_first_percent": 85.7,
+    "expected_from_volume_percent": 89.5,
+    "words_introduced_by_ai": 27834,
+    "of_these_person_ever_used_percent": 15.8,
+    "words_introduced_by_person": 317,
+    "of_these_ai_ever_used_percent": 90.5
+   },
+   {
+    "used_at_least": 5,
+    "words_used_by_both": 1077,
+    "ai_first_percent": 87.6,
+    "expected_from_volume_percent": 90.6,
+    "words_introduced_by_ai": 17620,
+    "of_these_person_ever_used_percent": 23.1,
+    "words_introduced_by_person": 163,
+    "of_these_ai_ever_used_percent": 92.6
+   },
+   {
+    "used_at_least": 10,
+    "words_used_by_both": 551,
+    "ai_first_percent": 88.4,
+    "expected_from_volume_percent": 91.0,
+    "words_introduced_by_ai": 10013,
+    "of_these_person_ever_used_percent": 35.3,
+    "words_introduced_by_person": 72,
+    "of_these_ai_ever_used_percent": 98.6
+   }
+  ]
+ },
+ "1000": {
+  "messages_person": 13959,
+  "messages_ai": 14711,
+  "left_out_as_pasted": 523,
+  "characters_person": 673216,
+  "characters_ai": 16492037,
+  "ai_characters_per_person_character": 24.5,
+  "by_threshold": [
+   {
+    "used_at_least": 3,
+    "words_used_by_both": 2448,
+    "ai_first_percent": 86.3,
+    "expected_from_volume_percent": 87.9,
+    "words_introduced_by_ai": 27740,
+    "of_these_person_ever_used_percent": 20.3,
+    "words_introduced_by_person": 398,
+    "of_these_ai_ever_used_percent": 92.0
+   },
+   {
+    "used_at_least": 5,
+    "words_used_by_both": 1473,
+    "ai_first_percent": 87.6,
+    "expected_from_volume_percent": 89.1,
+    "words_introduced_by_ai": 17542,
+    "of_these_person_ever_used_percent": 29.4,
+    "words_introduced_by_person": 213,
+    "of_these_ai_ever_used_percent": 94.4
+   },
+   {
+    "used_at_least": 10,
+    "words_used_by_both": 799,
+    "ai_first_percent": 88.2,
+    "expected_from_volume_percent": 89.8,
+    "words_introduced_by_ai": 9968,
+    "of_these_person_ever_used_percent": 44.1,
+    "words_introduced_by_person": 102,
+    "of_these_ai_ever_used_percent": 99.0
+   }
+  ]
+ },
+ "1000000000": {
+  "messages_person": 14482,
+  "messages_ai": 14711,
+  "left_out_as_pasted": 0,
+  "characters_person": 3207446,
+  "characters_ai": 16492037,
+  "ai_characters_per_person_character": 5.1,
+  "by_threshold": [
+   {
+    "used_at_least": 3,
+    "words_used_by_both": 6899,
+    "ai_first_percent": 91.4,
+    "expected_from_volume_percent": 73.7,
+    "words_introduced_by_ai": 27341,
+    "of_these_person_ever_used_percent": 44.4,
+    "words_introduced_by_person": 895,
+    "of_these_ai_ever_used_percent": 81.2
+   },
+   {
+    "used_at_least": 5,
+    "words_used_by_both": 4477,
+    "ai_first_percent": 92.2,
+    "expected_from_volume_percent": 73.8,
+    "words_introduced_by_ai": 17337,
+    "of_these_person_ever_used_percent": 58.1,
+    "words_introduced_by_person": 464,
+    "of_these_ai_ever_used_percent": 93.5
+   },
+   {
+    "used_at_least": 10,
+    "words_used_by_both": 2522,
+    "ai_first_percent": 92.2,
+    "expected_from_volume_percent": 74.0,
+    "words_introduced_by_ai": 9894,
+    "of_these_person_ever_used_percent": 74.3,
+    "words_introduced_by_person": 244,
+    "of_these_ai_ever_used_percent": 98.4
+   }
+  ]
+ }
+}
