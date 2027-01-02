@@ -16,4 +16,9 @@ class T(unittest.TestCase):
         self.assertAlmostEqual(L.feeling(3, 0, 1, .2, .2), L.feeling(3, 0, 1, .2, .2000001), places=5)
     def test_sizes(self):
         self.assertEqual(L.n_for_r(.3), 85); self.assertEqual(L.n_for_d(.5), 63); self.assertEqual(L.needed(30, .5), 20)
+    def test_chain(self):
+        self.assertAlmostEqual(L.strength(1.2, 10), 6.1917, places=3); self.assertAlmostEqual(L.all_conditions(.9, 10), .3487, places=3)
+        self.assertAlmostEqual(L.after_uses(1), .01); self.assertGreater(L.after_uses(300), .95)
+    def test_group(self):
+        self.assertAlmostEqual(L.steps_known(1), 3.0); self.assertAlmostEqual(L.steps_known(5), 10*(1-.7**5)); self.assertAlmostEqual(L.steps_known(7, comparable=0), 3.0)
 if __name__ == '__main__': unittest.main()
