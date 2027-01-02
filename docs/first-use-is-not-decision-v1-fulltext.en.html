@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was</title>
+<meta name="author" content="Masatsune Mekaru">
+<style>
+@page {
+  size: A4;
+  margin: 18mm 16mm 16mm 16mm;
+  @top-left { content: string(hl); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @top-right { content: string(hr); font-family: "Noto Serif CJK JP"; font-size: 10pt; color: #333; }
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Noto Serif CJK JP"; font-size: 10pt; }
+}
+.hl { string-set: hl content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+.hr { string-set: hr content(); display: block; height: 0; overflow: hidden; margin: 0; font-size: 0; line-height: 0; }
+body { font-size: 10pt; line-height: 1.6; text-align: justify; color: #000; }
+.kind { text-align: center; font-family: "Noto Sans CJK JP", sans-serif; font-size: 11pt; letter-spacing: 0.1em; margin-bottom: 4mm; }
+h1 { font-size: 16pt; font-weight: 700; text-align: center; line-height: 1.5; margin: 0 0 5mm 0; }
+.author { text-align: center; font-size: 11pt; margin: 0; text-indent: 0; }
+.affil { text-align: center; font-size: 11pt; margin: 1mm 0 0 0; text-indent: 0; }
+.dates { text-align: center; font-size: 11pt; margin: 2mm 0 5mm 0; text-indent: 0; }
+h2 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10.5pt; font-weight: 700; margin: 5mm 0 1.5mm 0; break-after: avoid; }
+h3 { font-family: "Noto Sans CJK JP", sans-serif; font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm 0; break-after: avoid; }
+.abstract { margin: 0 6mm; font-size: 10pt; line-height: 1.65; }
+.abstract h2 { font-size: 11pt; margin: 0 0 1mm 0; text-align: center; }
+.box { border: 0.6pt solid #000; padding: 2.5mm 4mm; margin: 4mm 0 2mm 0; font-size: 10pt; line-height: 1.6; break-inside: avoid; }
+.box h2 { font-size: 11pt; margin: 0 0 1mm 0; }
+.box ul, ul.lim { margin: 0; padding-left: 1.4em; }
+ul.lim li { margin-bottom: 1mm; }
+.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+.def .ja { font-weight: 400; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5mm 2mm; vertical-align: top; text-align: left; }
+th { font-family: "Noto Sans CJK JP", sans-serif; font-weight: 700; }
+tr { break-inside: avoid; }
+caption { font-size: 10pt; text-align: left; margin-bottom: 1mm; font-family: "Noto Sans CJK JP", sans-serif; }
+.small { font-size: 11pt; line-height: 1.65; }
+.url { font-size: 10pt; word-break: break-all; }
+.refs p { text-indent: -2em; margin-left: 2em; font-size: 9.5pt; line-height: 1.5; margin-bottom: 1mm; word-break: break-all; }
+li { orphans: 2; widows: 2; break-inside: auto; }
+p.links { text-align: left; }
+table.docs { font-size: 10pt; }
+p.li { text-indent: -1em !important; margin-left: 1em; margin-bottom: 0.8mm; }
+
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; text-align: justify; hyphens: auto; }
+h1 { font-family: "Noto Serif", "Noto Serif CJK JP", serif; }
+p { margin: 0 0 1.2mm 0; text-indent: 0; }
+p.noindent, .box p, td p { text-indent: 0; }
+p.li { text-indent: -1.2em; margin-left: 1.2em; }
+td { font-size: 9pt; text-align: left; hyphens: auto; }
+p.cap { font-family: "Noto Sans", "Noto Sans CJK JP", sans-serif; font-size: 9.5pt; margin: 3mm 0 1mm 0; break-after: avoid; line-height: 1.4; text-align: left; }
+table.t { margin-top: 0; }
+thead { display: table-header-group; }
+.onepage { line-height: 1.27; font-size: 9.5pt; }
+.onepage p { text-align: left; }
+.onepage h3 { margin-top: 1.5mm; }
+.onepage p.sub { margin: 1.4mm 0 0.3mm 0; }
+.onepage p { margin-bottom: 0.6mm; }
+
+/* この論文で足したもの */
+/* 斜体：Noto の和文書体には斜体が無く，傾かないので，欧文の斜体の書体を当てる */
+em { font-family: "Liberation Serif", "Noto Serif CJK JP", serif; font-style: italic; font-size: 1.06em; line-height: 0; }
+h2 em, h3 em, p.cap em, th em { font-family: "Liberation Sans", "Noto Sans CJK JP", sans-serif; font-size: 1em; }
+a { color: inherit; text-decoration: none; hyphens: none; overflow-wrap: anywhere; }
+span.sha { hyphens: none; overflow-wrap: anywhere; word-break: break-all; }
+body { hyphenate-character: "-"; }
+td:first-child { hyphens: none; }
+code { font-family: "Noto Sans CJK JP", sans-serif; font-size: 0.95em; }
+td, th { overflow-wrap: break-word; }
+table.t { table-layout: fixed; }
+td.nw, th.nw { white-space: nowrap; overflow-wrap: normal; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+span.nb { white-space: nowrap; hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+span.dg { font-family: "Noto Serif"; font-variant-east-asian: normal; letter-spacing: 0; }
+p.sub { text-indent: 0; margin: 2.5mm 0 0.8mm 0; break-after: avoid; }
+p.def { margin: 1.5mm 6mm; text-indent: 0; font-weight: 700; }
+ul.lim { margin: 1mm 0; }
+h2, h3 { break-after: avoid; text-align: left; }
+.refs p { text-align: left; hyphens: none; word-break: normal; overflow-wrap: anywhere; }
+.refs h2 { text-indent: 0; margin-left: 0; }
+.fig { break-inside: avoid; margin: 3mm 0 1.5mm 0; text-indent: 0; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig p.cap { break-before: avoid; break-after: avoid; margin: 1.5mm 0 1mm 0; }
+p.num { text-indent: -1.3em; margin: 0 0 0.8mm 1.3em; }
+.onepage { break-before: page; break-after: page; }
+.onepage h2 { margin-top: 0; }
+.onepage p.sub { margin: 1.6mm 0 0.5mm 0; }
+.onepage li, .onepage p.num { margin-bottom: 0.2mm; }
+.onepage table.t { margin: 1.5mm 0 2.5mm 0; }
+table.nohy td, table.nohy th { hyphens: none; }
+table.keep { break-inside: avoid; }
+table.fill th, table.fill td { border: 0.5pt solid #000; }
+table.fill tbody td, table.fill tr:not(thead tr) td { height: 9mm; }
+span.bl { display: inline-block; }
+h3.back { break-before: page; }
+tr { break-inside: avoid; }
+tbody tr:last-child, table.t tr:last-child { break-before: avoid; }
+h1 { text-align: center; hyphens: none; }
+table.nohy td, table.nohy th { font-size: 7.3pt !important; padding-left: 0.8mm; padding-right: 0.8mm; hyphens: auto; }
+table.nohy td:first-child { hyphens: none; }
+/* small type, as the author asked */
+body, .abstract, .box { font-size: 10pt; line-height: 1.35; }
+.abstract { font-size: 10pt; line-height: 1.38; margin: 0 4mm; }
+td, th { font-size: 8.6pt; line-height: 1.32; }
+p { margin: 0 0 1mm 0; }
+@page { margin: 17mm 16mm 15mm 16mm; }
+h1 { font-size: 15pt; line-height: 1.35; margin-bottom: 3mm; } .author, .dates { font-size: 10pt !important; }
+h2 { font-size: 11.5pt; } h3 { font-size: 10.4pt; margin: 3mm 0 0.8mm 0; }
+p.cap { font-size: 9pt; }
+.refs p { font-size: 8.2pt; line-height: 1.22; margin-bottom: 0.4mm; }
+.box { font-size: 9.2pt; line-height: 1.32; }
+.onepage { font-size: 9.5pt; line-height: 1.35; }
+.author, .affil, .dates, .kind { hyphens: none; }
+</style>
+</head>
+<body>
+<span class="hl">Mekaru (2027) The AI wrote 33 times as much</span>
+<span class="hr">Analysis of one record, version 1, 2027-01-02</span>
+
+<h1>The AI wrote 33 times as much and said most words first:<br>why first use does not show whose idea it was</h1>
+<p class="author">Author: Masatsune Mekaru (銘苅 将永, ORCID iD 0009-0005-9732-0813), independent researcher (not affiliated with a university or research institution)</p>
+<p class="dates">Version 1, 2 January 2027</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p><strong>Question.</strong> When a person and a conversational AI system develop an idea together over a long period, can the record show whose idea it was? An obvious method is to look for the first use of each word. This paper tests that method on the export of one year.</p>
+<p><strong>Data.</strong> The record contains 611 conversations and 29,193 messages exchanged between one person and one AI system from March 2025 to March 2026. During this period the person formed a conceptual framework, Wave-Core Theory. Messages in which the person probably pasted existing text were left out of the main count.</p>
+<p><strong>Results.</strong> For each character that the person typed, the AI system wrote 33.3 characters. Of the 1,077 words that both sides used in at least five messages, the AI system was first in 87.6 percent. When whole conversations were put in random order 1,000 times, the median share was 88.6 percent, so that the actual order was not unusual. All 24 terms connected with the framework appeared first in a message of the AI system. The random orders gave 24 of 24 in 345 of 1,000 cases. Two decisions were then read message by message. In the first, the AI system proposed and recommended the name of the framework, and the person, who had rejected an earlier name and requested a new one, chose it among 33 candidates and gave a reason. In the second, the AI system set the three main terms side by side for the first time, and the person left the choice to the system and reported having published the text, without a comment on the terms.</p>
+<p><strong>Conclusion.</strong> A count of first uses does not distinguish these two cases. A record that is meant to show whose idea something was should note decisions: what was decided, by whom, when, what had been proposed, and what was rejected. Such a record can also show what each side contributed. A small format and a program for such records are published with this paper. The program accepts a decision only if it is supported by words copied from a message of the person who decided, and it does not accept an AI system as the one who decided.</p>
+<p><strong>Limits.</strong> One person, one system, and one language were studied. The two decisions were selected and read by an AI system. The messages are private and are not published. Whether records of decisions improve the work of people or of AI agents has not been tested.</p>
+<p><strong>Keywords:</strong> human-AI collaboration; attribution; provenance; authorship; source memory; conversational AI; AI agents; personal records</p>
+</div>
+
+
+<h2>1 The question</h2>
+<p>People now develop plans, texts, and ideas in long conversations with AI systems. Afterwards, two questions are often asked. Was this my idea? How much of it came from the AI?</p>
+<p>Memory is an uncertain guide. In an experiment with 184 participants, people produced and elaborated ideas with and without a chatbot. One week later, the odds that they attributed an item to the correct source were lower after the use of AI, and the decline was steepest when the idea and its elaboration had come from different sources (Zindulka et al., 2026). Errors of this kind are older than AI systems. Research on source monitoring describes how people judge where a memory came from (Johnson et al., 1993), and research on cryptomnesia describes how people mistake another person's contribution for their own (Brown &amp; Murphy, 1989).</p>
+<p>A written record seems to solve the problem. If every message has been stored with its time, one can search for a word and see who used it first. This paper examines whether that step is justified.</p>
+
+<h2>2 Data</h2>
+<p>The record is the author's own export from ChatGPT, a commercial conversational AI system. It was chosen because it covers the whole period and because the person formed a named framework during that period. The paper does not evaluate the system and does not compare it with another.</p>
+<p>The first message is dated 27 March 2025 and the last message included is dated 28 March 2026 (Japan Standard Time). Later messages are few and were left out. Where a reply had been generated again or a message had been edited, only the version that remained in the conversation was counted. Conversations that had been deleted before the export, if there were any, are not included.</p>
+<p>The person often pasted existing text into a message, including text written by AI systems. Such text was not typed by the person and would distort the count. Messages of the person longer than 300 characters were therefore treated as pasted text and left out of the main analysis. The effect of this choice is shown in Section 4.2. Pasted passages of 300 characters or fewer remain in the count.</p>
+<p class="cap">Table 1. The record used in the main analysis.</p>
+<table class="t keep">
+<colgroup><col style="width:76.9%"><col style="width:10.2%"><col style="width:13.0%"></colgroup>
+<thead><tr><th></th><th>Person</th><th>AI system</th></tr></thead>
+<tr><td>Messages</td><td>13,629</td><td>14,711</td></tr>
+<tr><td>Characters</td><td>495,023</td><td>16,492,037</td></tr>
+<tr><td>Characters for each character typed by the person</td><td>1</td><td>33.3</td></tr>
+<tr><td>Messages left out as probably pasted</td><td>853</td><td>0</td></tr>
+</table>
+<p>"Typed" includes 203 messages that were spoken and transcribed. The conversations are in Japanese. They contain private matters, and neither the messages nor lists of the words in them are published. The results are given as totals, together with 24 terms that are already used in public documents about the framework.</p>
+
+<h2>3 Method</h2>
+<p><strong>Words.</strong> Three kinds of sequences were counted as words: two to four Chinese characters in succession, three or more katakana in succession, and four or more letters of another script, such as the Latin alphabet. The third kind makes up 19 of the 1,077 words in the main analysis. This procedure is simple and can be repeated exactly. It divides some long compounds at arbitrary places and ignores words written in hiragana.</p>
+<p><strong>First use.</strong> All messages were placed in order of time. For each word, the earliest message of the person and the earliest message of the AI system that contained it were compared.</p>
+<p><strong>What volume alone would give.</strong> Suppose that a word occurs in <em>c</em> messages of the person and in <em>a</em> messages of the AI system. If the order of these messages were arbitrary, the earliest one would belong to the AI system with probability <em>a</em>/(<em>a</em> + <em>c</em>). The mean of this value over all words is the share of first uses that is expected from volume alone. An observed share close to it gives, by itself, no reason to assume anything beyond volume. The counts are taken from the whole year. If one side introduces a word and then repeats it, its count rises, and the expected value already contains part of this effect. The comparison can therefore show that first use is uninformative. It cannot show that the AI system did not introduce a word.</p>
+<p><strong>Random order of conversations.</strong> The first comparison ignores two properties of real conversations. Replies follow questions, and a word that occurs once in a conversation often occurs there several times. A second comparison keeps both properties. Each conversation was left exactly as it is, and only the order of the 611 conversations was changed at random, 1,000 times. In each order the share of words first used by the AI system was counted again. This comparison also has a limit. It keeps the order inside each conversation, so it cannot show which side tends to bring a word into a conversation. It tests whether the actual order of the conversations is unusual. Each conversation is placed as a block. Because some conversations overlapped in time, the observed share differs by up to 0.2 percentage points from the share in order of messages. Table 3 uses the block order.</p>
+<p><strong>Terms of the framework.</strong> For 24 terms, the text was searched for the term itself, including its use inside longer words. The list contains the three main terms, the name, and words that occur often in documents about the framework. It was compiled for this paper after the author's documents had been written, and it is not a random sample.</p>
+<p><strong>Two decisions.</strong> Two passages were read message by message. The first is the conversation of 21 April 2025, in which the name "wave-core" (波核, <em>hakaku</em>) was chosen. The second is the passage of October 2025 in which the three main terms were set side by side for the first time. They were selected because the name and the three terms are the parts of the framework that are visible to others. Actions of the person were noted as rejecting, requesting, choosing, doubting, asking for agreement, or adopting without comment.</p>
+
+<h2>4 Results</h2>
+<h3>4.1 The AI system wrote 33 times as much</h3>
+<p>The two sides sent similar numbers of messages, but the messages differed in length. The median message of the person had 23 characters, and that of the AI system had 929. In total the AI system wrote 33.3 characters for each character typed by the person.</p>
+<div class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232"><text x="130.0" y="20.0" text-anchor="start" font-size="13" font-weight="700" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Text written by the AI system: 16,492,037 characters</text><rect x="130" y="30" width="620" height="150" rx="4" fill="#2a78d6"/><rect x="38.6" y="127.2" width="52.8" height="52.8" rx="2" fill="#eb6834"/><text x="130.0" y="206.0" text-anchor="start" font-size="13" font-weight="700" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Text typed by the person: 495,023 characters (small square, same scale)</text><text x="130.0" y="225.0" text-anchor="start" font-size="13" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">Ratio: 1 to 33.3</text></svg><p class="cap">Figure 1. Characters written in the main analysis. The small square shows the text typed by the person, and the large area shows the text written by the AI system, at the same scale.</p>
+</div>
+<h3>4.2 The AI system was first for most words, and the order of the conversations was not unusual</h3>
+<p>Among words that both sides used in at least five messages, the AI system was first in 87.6 percent, and 90.6 percent would be expected from volume. With the conversations in random order, the median was 88.6 percent, and the middle 95 percent of the values lay between 85.6 and 91.2. The observed share is therefore ordinary for these conversations in any order. This does not mean that no choice was involved.</p>
+<p class="cap">Table 2. Share of words first used by the AI system, for words that each side used in at least five messages. The main analysis is the row with a limit of 300 characters. There were 1,000 random orders in this row and 300 in the others.</p>
+<table class="t keep">
+<colgroup><col style="width:46.3%"><col style="width:8.3%"><col style="width:13.0%"><col style="width:13.0%"><col style="width:19.4%"></colgroup>
+<thead><tr><th class="nw">Longest message of the person that was counted</th><th>Words</th><th>AI system first (%)</th><th>Expected from volume (%)</th><th>Random order: median (middle 95 percent)</th></tr></thead>
+<tr><td class="nw">100 characters</td><td>812</td><td>88.8</td><td>91.7</td><td>89.7 (86.7 to 92.0)</td></tr>
+<tr><td class="nw">300 characters</td><td>1,077</td><td>87.6</td><td>90.6</td><td>88.6 (85.6 to 91.2)</td></tr>
+<tr><td class="nw">1,000 characters</td><td>1,473</td><td>87.6</td><td>89.1</td><td>89.1 (85.6 to 91.5)</td></tr>
+<tr><td class="nw">No limit</td><td>4,477</td><td>92.2</td><td>73.8</td><td>74.8 (60.6 to 82.8)</td></tr>
+</table>
+<p>With thresholds of three and ten messages instead of five, the observed shares were 85.7 and 88.4 percent, and 89.5 and 91.0 percent would be expected from volume.</p>
+<p>The last row is different. When pasted text is included, the observed share is well above both comparisons. This is what one would expect if many pasted passages had been written by the AI system earlier and were then returned to it. The row shows why pasted text has to be separated before first uses are counted.</p>
+<div class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 256"><circle cx="226" cy="16" r="6" fill="#2a78d6"/><text x="238.0" y="20.5" text-anchor="start" font-size="13" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Observed</text><line x1="330" y1="16" x2="370" y2="16" stroke="#999" stroke-width="8"/><line x1="350" y1="9" x2="350" y2="23" stroke="#222" stroke-width="2"/><text x="380.0" y="20.5" text-anchor="start" font-size="13" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Random order: middle 95 percent and median</text><line x1="273.3" y1="36" x2="273.3" y2="206" stroke="#ddd"/><text x="273.3" y="224.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">60%</text><line x1="380.0" y1="36" x2="380.0" y2="206" stroke="#ddd"/><text x="380.0" y="224.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">70%</text><line x1="486.7" y1="36" x2="486.7" y2="206" stroke="#ddd"/><text x="486.7" y="224.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">80%</text><line x1="593.3" y1="36" x2="593.3" y2="206" stroke="#ddd"/><text x="593.3" y="224.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">90%</text><line x1="700.0" y1="36" x2="700.0" y2="206" stroke="#ddd"/><text x="700.0" y="224.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">100%</text><text x="8.0" y="62.5" text-anchor="start" font-size="13" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Limit 100 characters</text><line x1="558.1" y1="58" x2="614.7" y2="58" stroke="#bbb" stroke-width="10"/><line x1="590.1" y1="49" x2="590.1" y2="67" stroke="#222" stroke-width="2"/><circle cx="580.5" cy="58" r="6" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/><text x="580.5" y="82.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">88.8</text><text x="8.0" y="100.0" text-anchor="start" font-size="13" font-weight="700" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Limit 300 characters</text><text x="8.0" y="116.0" text-anchor="start" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">main analysis</text><line x1="546.4" y1="100" x2="606.1" y2="100" stroke="#bbb" stroke-width="10"/><line x1="578.4" y1="91" x2="578.4" y2="109" stroke="#222" stroke-width="2"/><circle cx="567.7" cy="100" r="6" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/><text x="567.7" y="124.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">87.6</text><text x="8.0" y="146.5" text-anchor="start" font-size="13" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">Limit 1,000 characters</text><line x1="546.4" y1="142" x2="609.3" y2="142" stroke="#bbb" stroke-width="10"/><line x1="583.7" y1="133" x2="583.7" y2="151" stroke="#222" stroke-width="2"/><circle cx="567.7" cy="142" r="6" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/><text x="567.7" y="166.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">87.6</text><text x="8.0" y="184.0" text-anchor="start" font-size="13" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">No limit</text><text x="8.0" y="200.0" text-anchor="start" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">pasted text included</text><line x1="279.7" y1="184" x2="516.5" y2="184" stroke="#bbb" stroke-width="10"/><line x1="431.2" y1="175" x2="431.2" y2="193" stroke="#222" stroke-width="2"/><circle cx="616.8" cy="184" r="6" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/><text x="616.8" y="172.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#111">92.2</text><text x="460.0" y="246.0" text-anchor="middle" font-size="12" font-weight="400" font-family="Noto Sans, Noto Sans CJK JP, sans-serif" fill="#444">Words used by both sides in at least 5 messages that the AI system used first</text></svg><p class="cap">Figure 2. Observed share of words first used by the AI system and the values obtained with the conversations in random order. Without pasted text the observed share lies within the range.</p>
+</div>
+<p>Table 3 divides the words by volume.</p>
+<p class="cap">Table 3. Share of words first used by the AI system, by the share of messages with the word that came from the AI system.</p>
+<table class="t keep">
+<colgroup><col style="width:41.9%"><col style="width:8.3%"><col style="width:16.6%"><col style="width:16.6%"><col style="width:16.6%"></colgroup>
+<thead><tr><th>Messages with the word that came from the AI system</th><th>Words</th><th>AI system first (%)</th><th>Expected from volume (%)</th><th>Random order: median (%)</th></tr></thead>
+<tr><td>Less than 75 percent</td><td>86</td><td>44.2</td><td>60.5</td><td>47.7</td></tr>
+<tr><td>75 to 90 percent</td><td>220</td><td>78.2</td><td>84.0</td><td>78.6</td></tr>
+<tr><td>90 to 97 percent</td><td>468</td><td>93.2</td><td>94.3</td><td>94.2</td></tr>
+<tr><td>97 percent or more</td><td>303</td><td>98.3</td><td>98.2</td><td>98.7</td></tr>
+</table>
+<p>Where the two sides used a word more evenly, the person was first more often than the AI system, and more often than volume alone would give. The random orders come close to the observed shares because they keep the order inside each conversation. When both sides used such a word in the same conversation, the AI system was first in only 26.1 percent of 449 cases. For all 1,077 words, it was first in 63.1 percent of 11,220 such cases.</p>
+<h3>4.3 All 24 terms of the framework appeared first in a message of the AI system</h3>
+<p class="cap">Table 4. Messages containing each term. "Chance" is the probability that the AI system would be first if only volume mattered. A dash means that the person did not use the term in a counted message.</p>
+<table class="t nohy">
+<colgroup><col style="width:11.1%"><col style="width:21.3%"><col style="width:13.0%"><col style="width:15.1%"><col style="width:14.8%"><col style="width:15.4%"><col style="width:9.3%"></colgroup>
+<thead><tr><th class="nw">Term</th><th>Meaning</th><th>Person: messages</th><th>Person: first month</th><th>AI: messages</th><th>AI: first month</th><th>Chance</th></tr></thead>
+<tr><td class="nw">核</td><td>core</td><td>568</td><td>2025-04</td><td>5,805</td><td>2025-04</td><td>0.91</td></tr>
+<tr><td class="nw">共鳴</td><td>resonance</td><td>75</td><td>2025-04</td><td>4,789</td><td>2025-04</td><td>0.98</td></tr>
+<tr><td class="nw">投影</td><td>projection</td><td>36</td><td>2025-05</td><td>2,342</td><td>2025-04</td><td>0.98</td></tr>
+<tr><td class="nw">波核</td><td>wave-core</td><td>462</td><td>2025-04</td><td>4,081</td><td>2025-04</td><td>0.90</td></tr>
+<tr><td class="nw">螺旋</td><td>spiral</td><td>32</td><td>2025-04</td><td>260</td><td>2025-04</td><td>0.89</td></tr>
+<tr><td class="nw">トーラス</td><td>torus</td><td>15</td><td>2025-04</td><td>199</td><td>2025-04</td><td>0.93</td></tr>
+<tr><td class="nw">ズレ</td><td>gap</td><td>19</td><td>2025-10</td><td>1,955</td><td>2025-03</td><td>0.99</td></tr>
+<tr><td class="nw">問い</td><td>question</td><td>44</td><td>2025-04</td><td>1,252</td><td>2025-04</td><td>0.97</td></tr>
+<tr><td class="nw">構造</td><td>structure</td><td>86</td><td>2025-04</td><td>4,963</td><td>2025-03</td><td>0.98</td></tr>
+<tr><td class="nw">無意識</td><td>the unconscious</td><td>11</td><td>2025-04</td><td>660</td><td>2025-04</td><td>0.98</td></tr>
+<tr><td class="nw">感情</td><td>emotion</td><td>93</td><td>2025-04</td><td>3,324</td><td>2025-03</td><td>0.97</td></tr>
+<tr><td class="nw">現象</td><td>phenomenon</td><td>9</td><td>2025-06</td><td>1,189</td><td>2025-04</td><td>0.99</td></tr>
+<tr><td class="nw">解釈</td><td>interpretation</td><td>9</td><td>2025-04</td><td>716</td><td>2025-04</td><td>0.99</td></tr>
+<tr><td class="nw">観察</td><td>observation</td><td>9</td><td>2025-04</td><td>748</td><td>2025-03</td><td>0.99</td></tr>
+<tr><td class="nw">循環</td><td>circulation</td><td>3</td><td>2025-05</td><td>444</td><td>2025-03</td><td>0.99</td></tr>
+<tr><td class="nw">統合</td><td>integration</td><td>20</td><td>2025-04</td><td>1,155</td><td>2025-03</td><td>0.98</td></tr>
+<tr><td class="nw">振動</td><td>vibration</td><td>4</td><td>2025-04</td><td>695</td><td>2025-03</td><td>0.99</td></tr>
+<tr><td class="nw">波動</td><td>wave motion</td><td>12</td><td>2025-04</td><td>512</td><td>2025-04</td><td>0.98</td></tr>
+<tr><td class="nw">気づき</td><td>noticing</td><td>7</td><td>2025-04</td><td>391</td><td>2025-03</td><td>0.98</td></tr>
+<tr><td class="nw">俯瞰</td><td>overview</td><td>2</td><td>2026-01</td><td>84</td><td>2025-03</td><td>0.98</td></tr>
+<tr><td class="nw">リズム</td><td>rhythm</td><td>7</td><td>2025-10</td><td>1,430</td><td>2025-03</td><td>1.00</td></tr>
+<tr><td class="nw">再配置</td><td>rearrangement</td><td>0</td><td>—</td><td>54</td><td>2025-04</td><td>1.00</td></tr>
+<tr><td class="nw">回帰</td><td>return</td><td>13</td><td>2025-04</td><td>77</td><td>2025-04</td><td>0.86</td></tr>
+<tr><td class="nw">中心軸</td><td>central axis</td><td>0</td><td>—</td><td>26</td><td>2025-04</td><td>1.00</td></tr>
+</table>
+<p>The search finds a term also inside longer words. Months are given in Coordinated Universal Time.</p>
+<p>Taken alone, the result "24 of 24" looks like strong evidence that the framework came from the AI system. The sum of the values in the last column is 23.2. With the conversations in random order, the median was 23 terms, and all 24 came first from the AI system in 345 of 1,000 orders. The result is therefore unremarkable for words that one side used so much more often. Two of the 24 terms were never used by the person in a counted message, so that no comparison is possible for them. For the other 22, the sum is 21.2.</p>
+<p>The result does not show the opposite either. It does not prove that the person had the ideas first. It shows that this kind of evidence cannot decide the question.</p>
+<h3>4.4 Later use</h3>
+<p>Of 17,620 words that the AI system introduced and used in at least five messages, the person used 23.1 percent at least once. Of 163 words that the person introduced and used in at least five messages, the AI system used 92.6 percent at least once. The difference resembles selection on one side and adoption on the other. Volume offers a simpler explanation here as well, because a side that writes 33 times as much has far more opportunities to use any word. The numbers are reported as a description and not as evidence of choice.</p>
+<h3>4.5 The naming conversation: who wrote the word and who decided</h3>
+<p class="cap">Table 5. Actions in the conversation of 21 April 2025, in Japan Standard Time. The descriptions are translations in reported form and not quotations.</p>
+<table class="t">
+<colgroup><col style="width:8.3%"><col style="width:46.5%"><col style="width:45.2%"></colgroup>
+<thead><tr><th class="nw">Time</th><th>Person</th><th>AI system</th></tr></thead>
+<tr><td class="nw">09:45</td><td>Advises against claiming to be the first in the world, because readers could be misled</td><td>Agrees and proposes softer wording</td></tr>
+<tr><td class="nw">09:45</td><td>Asks whether the idea is a risky one</td><td>Praises the idea and names some risks</td></tr>
+<tr><td class="nw">09:47</td><td>Requests a search for contradictions in the idea</td><td>Provides a list</td></tr>
+<tr><td class="nw">09:49</td><td>Asks for confirmation that the idea could connect everything</td><td>Agrees without reservation</td></tr>
+<tr><td class="nw">09:50</td><td>Rejects the working name because it does not feel right</td><td>Names criteria for the choice and lists 12 candidates</td></tr>
+<tr><td class="nw">09:51</td><td>Asks whether "concept" is a suitable word for the name</td><td>Recommends it and lists ten examples, one of which is "wave-core concept"</td></tr>
+<tr><td class="nw">09:54</td><td>Requests a name to put before "concept"</td><td>Lists 13 candidates with "wave-core" in first place, and recommends four of them, again with "wave-core" in first place</td></tr>
+<tr><td class="nw">09:55</td><td>Chooses "wave-core concept" as the best so far and gives a reason: it is easy to read</td><td>Approves and explains the name</td></tr>
+<tr><td class="nw">09:56</td><td>Rejects another term of the working version as hard to understand</td><td>Lists 14 replacements and recommends three of them</td></tr>
+<tr><td class="nw">09:57</td><td>Chooses two of the three recommended words, one of which means "to resonate"</td><td>Approves the choice</td></tr>
+<tr><td class="nw">09:59</td><td>Asks whether a paper could be written on this basis and whether similar papers exist</td><td>Answers that a paper is fully possible and that no comparable theory has been published</td></tr>
+<tr><td class="nw">10:01</td><td>Objects that the system says things that are not true and asks it to think again about whether the idea could become a paper</td><td>Takes back part of its answer: the idea cannot become a paper as it stands, but could after further work. Lists what is missing</td></tr>
+</table>
+<p>The request of 09:54 had first been sent in the same words at 09:52. That version and its reply, a list of 15 candidates without "wave-core", were replaced in the conversation and are not part of the counts.</p>
+<p>The word "wave-core" was written first by the AI system. A search for first uses would record this fact and nothing else. It would miss that the earlier name was rejected by the person, that the search for a new name was started by the person, that the person selected one of 33 different candidates (35 in three lists, two of them named twice) for a stated reason, and that an overstated answer was partly taken back after the person's objection. It would also miss the system's part: the system had listed the chosen name first and recommended it first in the reply from which the person chose. The name was later changed from "wave-core concept" to "Wave-Core Theory". This change was not examined.</p>
+<h3>4.6 The three main terms: a decision in which the AI system led</h3>
+<p>Late in the evening of 21 October 2025, the AI system proposed a second chapter for a series of articles. Its title named three layers: wave-core, resonance, and projection. In the part of the record that was analysed, this is the first passage in which the three stand side by side as the structure of the framework. Earlier messages of the AI system had described other sets of three layers. The person had asked whether the first chapter was too short and whether it was acceptable as it stood, and had not asked for three terms.</p>
+<p>About two days later the system repeated the title in a plan of seven chapters. The person asked for other angles and for more varied wording, and did not mention the three terms. The person then left the choice to the system, which wrote the chapter, and later the same night the person reported having published the text. Among the messages of up to 300 characters, the first in which the person commented on the set of three dates from 12 December 2025. The person asked whether always treating the three as one set would lead to a single pattern.</p>
+<p>By the rules of Section 6, the set of three terms is a proposal of the AI system that the person accepted. The evidence is a message that leaves the choice to the system and a later message that reports the publication. Neither message mentions the three terms. The definitions that are in use today were written later and are not part of this record.</p>
+<p>In a count of first uses the two cases look the same, because in both the AI system wrote the words first. In the first case the person asked for a name, chose one of the candidates, which was also the one that the system had recommended first, and gave a reason. In the second case the person adopted what was offered. The difference is one of degree. A record of decisions can show it. A count of first uses cannot.</p>
+<h3>4.7 What the record leaves out</h3>
+<p>If an idea existed as an image or in spoken form before the first message, nothing in the record would show it. The record contains only what was written.</p>
+<p>The author was told these results before publication and gave the following account, which is reported here in indirect form. He had an image of the idea, and the AI system put it into words. Both were therefore necessary. In his view this is not limited to AI systems: in every case, something arises between one thing and another.</p>
+<p>The parts of the record that were read neither support nor contradict the statement about the image. The statement that both sides were necessary is compatible with Sections 4.5 and 4.6, because the system supplied the words in both cases, and the person chose them in the first case and adopted them in the second. The record does not show that either side was necessary. It is an account given by the person whose contribution is in question, and it should be read as such.</p>
+
+<h2>5 Why first use fails</h2>
+<p>Three reasons can be given, and each of them applies beyond this record.</p>
+<p><strong>One side writes more.</strong> A system that answers 23 characters with more than 900 will usually be the first to use almost any word. The longer its answers, the more words it will have used before the person needs them.</p>
+<p><strong>A word is available before it is chosen.</strong> Before the person asked for a new name, the AI system had used the character for "core" in 221 messages, often inside other words. Such a use does not by itself propose the word as the centre of a framework. The step from an available word to a chosen term is an act, and a count of words does not record acts.</p>
+<p><strong>What was not written is absent.</strong> Spoken thoughts, images, notes on paper, and decisions that were made by simply continuing leave no trace in a count of first uses.</p>
+<p>In the terms of the framework that was formed in this record, the difference can be stated as follows. The core is the present central axis of a person or a thing. Resonance is the mutual action of cores on one another, through which a change arises in each. Projection is what comes out. It includes words, actions, and how a thing appears. A word in a message is a projection. Who decided, and what mattered to that side at the time, belongs to the core, which has to be asked about or recorded separately. The conversation in Table 5 also shows a change on both sides: the person changed the name, and the system changed its answer. The question "whose idea was it?" also assumes that an idea has one owner. If a change arises in each side through the action of both, the question may have no single answer, and it is more informative to record what each side proposed and decided. The distinction between what was said and what may be concluded from it is familiar from other fields, and it can be made without these three terms. At present it cannot be said that the three terms have utility superior to that of existing terms. This means that such utility has not been shown; it does not mean that it has been refuted.</p>
+
+<h2>6 What to record instead</h2>
+<h3>6.1 For people who work with an AI system</h3>
+<p>A record of decisions needs one line for each decision and can be written at the moment of deciding.</p>
+<p class="cap">Table 6. A record of decisions, with the naming conversation as an example.</p>
+<table class="t">
+<colgroup><col style="width:29.5%"><col style="width:70.5%"></colgroup>
+<thead><tr><th>Field</th><th>Example</th></tr></thead>
+<tr><td>Date and time</td><td>21 April 2025, 09:55</td></tr>
+<tr><td>What was decided</td><td>The concept will be called "wave-core concept" (provisional, as the best so far)</td></tr>
+<tr><td>Who decided</td><td>The person</td></tr>
+<tr><td>Who proposed it</td><td>The AI system, which listed 33 candidates and recommended this one first</td></tr>
+<tr><td>Why</td><td>It is easy to read</td></tr>
+<tr><td>What was rejected</td><td>The earlier working name. The other candidates were not chosen, and the person did not comment on them</td></tr>
+<tr><td>Where it can be found</td><td>A link to the message</td></tr>
+</table>
+<p>The field "who proposed it" protects the person from claiming too much. The fields "who decided" and "what was rejected" protect the person from concluding too little.</p>
+<h3>6.2 For developers of AI systems and agents</h3>
+<p>Long conversations are shortened into summaries, and work is passed from one agent to another. If a summary keeps the words and drops the information about who decided, a proposal of the system can later be read as an instruction of the user. Searching the older messages for the first use of the words would not repair this loss, for the reasons in Section 5. Three consequences follow.</p>
+<p class="num">1. A summary should keep, for each goal and each limit, whether it was stated by the user, accepted by the user, or proposed by the system and not yet accepted.</p>
+<p class="num">2. A memory entry such as "the user uses the term X" should be kept apart from "the user chose the term X".</p>
+<p class="num">3. When the system cites the history in order to show whose idea something was, it should cite a decision and not the first occurrence of a word.</p>
+<p>Whether these rules help has not been tested. They are published as a small format and a program of about 200 lines, <em>decision_record.py</em>. One line looks as follows.</p>
+<ul class="lim">
+<li>id: d3; kind: choice; text: "Run a script every night and write a CSV file."</li>
+<li>status: accepted; proposed by: agent-a; decided by: maria</li>
+<li>evidence: message m3, "The nightly script is fine because nobody reads the table before morning."</li>
+</ul>
+<p>There are four states: stated, accepted, rejected, and proposed. A line that is replaced by a later decision counts as superseded, and the message that supports the later decision has to come after the earlier one. The first three states need words copied exactly from a message of the person who decided. If the words are not found there, the line counts as proposed. The log marks each message as written by a person or by an AI system, and an AI system cannot be the one who decided. The program relies on this mark, so the log should be written by the software that runs the conversation and not by an agent. An answer as short as "ok" is accepted only if the line names the message directly before it, and it is never enough for the status "stated". The program then prints a hand-off in three parts: what has been decided, what has been refused, and what has not been decided and is therefore no instruction.</p>
+<p>The check has limits. It shows that the words exist and who wrote them. It does not show that the person meant this item. A quotation can be cut so that its meaning changes. The program refuses a quotation that leaves out an English negation, a question mark, or a condition at the beginning of the sentence. It will miss other cases, such as a joke or a remark that is taken back in the next sentence. The hand-off therefore prints the words, so that a person can read each line once. Silence and simply continuing leave no words to copy, and the program counts such a line as proposed. A general answer that leaves the choice to the system, as in Section 4.6, passes the check although it does not mention the item. The status "accepted" is therefore the most difficult field to fill by machine.</p>
+<p>Two further materials of this project concern the same point: a test of whether programs keep the information about who said what, and a program that asks for confirmation when the goal of a task is changed without the user's words (see Data and code).</p>
+<h3>6.3 For researchers</h3>
+<p>Studies of ideas that arise between people and AI systems should report how much each side wrote, and should give the share that volume alone would produce, and the share within single conversations in which both sides used the word. A high share for the AI system is not interesting by itself.</p>
+
+<h2>7 Predictions that others can test</h2>
+<p>The following statements have not been tested. For each, a contrary result and a possible consequence are named.</p>
+<p class="num">1. <strong>In the records of other people, the observed share will be close to the expected share once pasted text has been removed.</strong> Reason: in most such records the AI system writes much more, and nothing else is expected to influence first use as strongly. Contrary result: a difference of more than ten percentage points in most records. If the prediction holds, claims such as "the AI said it first" could be answered with one number.</p>
+<p class="num">2. <strong>The share for the AI system will be lower for people who write longer messages.</strong> Reason: the expected value depends on the ratio of messages that contain a word. Contrary result: no relation between the two. If it holds, the length of a person's own messages could serve as a simple indicator of how much of the vocabulary the person brings.</p>
+<p class="num">3. <strong>Readers who receive a record of decisions will name the person who decided more accurately than readers who receive the full conversation with a search function.</strong> Reason: the record contains the act, and the conversation contains mostly words. Contrary result: equal accuracy. If it holds, short records could replace the reading of long conversations in teams.</p>
+<p class="num">4. <strong>After one week, people who noted their decisions will confuse their own ideas with those of the AI system less often.</strong> Reason: the note stores the source at the time when it is known. Contrary result: the same number of errors as without notes. If it holds, one line per decision might reduce the memory gap reported by Zindulka et al. (2026).</p>
+<p class="num">5. <strong>AI agents that receive a summary with a field for who decided will change the goal of a task without permission less often.</strong> Reason: the agent can distinguish a proposal from an instruction. Contrary result: no difference. If it holds, the field could be added to existing systems at low cost.</p>
+
+<h2>8 Limits</h2>
+<p>The record comes from one person, who is the author, and from one AI system. The language is Japanese, and the division into words is rough. The expectation from volume treats the messages that contain a word as if their order were arbitrary. The random order of conversations removes part of this problem. It still treats the year as if the topics could have come in any order.</p>
+<p>The limit of 300 characters separates typed and pasted text imperfectly. Some long messages were typed or dictated, and some short ones were pasted. Table 2 shows that the main result does not depend on the exact limit, but that it changes when no limit is set.</p>
+<p>The 24 terms were chosen with knowledge of the framework. Two decisions out of a year were read, and both were selected by an AI system. They show that both kinds of decision occurred. They do not show how often each kind occurred. The reading was not checked by a second person. A first reading had described the part of the AI system as smaller than it was, and this was corrected after a comparison with the record. Errors of the same kind may remain. The messages cannot be inspected by others, because they are private.</p>
+
+<h2>9 Conclusion</h2>
+<p>In one year of dialogue, an AI system wrote 33 characters for each character typed by one person, and it was the first to use all 24 terms of the framework that the person was forming. Both facts are true, and together they do not show whose idea the framework was. Behind the same first use there were two different decisions: one in which the person asked, chose, and gave a reason, and one in which the person adopted what was offered. Whoever wants to know later who decided something has to write down who decided it. Such a record does not have to name one owner. It can also show what each side contributed.</p>
+<div class="box">
+<h2>Declarations</h2>
+<p><strong>Type of document.</strong> Descriptive analysis of one record, with a proposal and predictions. The predictions have not been tested.</p>
+<p><strong>Review.</strong> The paper has not been peer reviewed.</p>
+<p><strong>How the work was made.</strong> The author proposed the use of his own conversation history and set the direction of the work. A conversational AI system (Claude) proposed the question, wrote and ran the programs, read the two decisions, searched the literature, and wrote the text. Two further instances, which had not written the text, reviewed it. One read the paper as an engineer and objected that the comparison was too weak and that Section 6.2 could not be implemented. The random order of conversations, Table 3, Section 4.6, and the program for decisions were added after this objection. The other compared the numbers, the two decisions, and the program with the record. It found that the first version of Table 5 had described the part of the AI system as smaller than it was, and that the program had accepted an AI system as the one who decided. Both errors were corrected. These reviews do not replace review by a person. The author does not read English and has not checked the English wording.</p>
+<p><strong>Literature.</strong> The cited works were consulted as abstracts and bibliographic records, and Zindulka et al. (2026) also in extracts of the full text.</p>
+<p><strong>Data and code.</strong> The program <em>first_use.py</em> and the totals are published at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/first-use">https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/first-use</a>, and <em>decision_record.py</em> at <a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/decision-record">https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/decision-record</a>, both under the MIT licence. The first program reads the export file of ChatGPT, runs on the user's own computer, and sends nothing. The messages are not available. Related materials: the Who-Said-It Test (<a href="https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/who-said-it">https://github.com/dv9m59gnz8-cyber/wave-core-theory/tree/main/who-said-it</a>) and the program spiral-gate (<a href="https://github.com/dv9m59gnz8-cyber/spiral-gate">https://github.com/dv9m59gnz8-cyber/spiral-gate</a>).</p>
+<p><strong>Interests.</strong> The author founded Wave-Core Theory and is preparing books about it. Earlier documents of this project call him the originator of the three terms. In view of Section 4.6, it is more precise to say that he founded the framework and adopted the three terms, which an AI system had first set side by side in his dialogue with it. The conversations took place with a system of one company, and the text was written with a system of another company. The paper makes no comparison between them.</p>
+<p><strong>Funding.</strong> No funding was received.</p>
+<p><strong>Licence.</strong> CC BY 4.0.</p>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<p>Brown, A. S., &amp; Murphy, D. R. (1989). Cryptomnesia: Delineating inadvertent plagiarism. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>, 15(3), 432–442. <a href="https://doi.org/10.1037/0278-7393.15.3.432">https://doi.org/10.1037/0278-7393.15.3.432</a></p>
+<p>Johnson, M. K., Hashtroudi, S., &amp; Lindsay, D. S. (1993). Source monitoring. <em>Psychological Bulletin</em>, 114(1), 3–28. <a href="https://doi.org/10.1037/0033-2909.114.1.3">https://doi.org/10.1037/0033-2909.114.1.3</a></p>
+<p>Zindulka, T., Goller, S., Fernandes, D., Welsch, R., &amp; Buschek, D. (2026). The AI memory gap: Users misremember what they created with AI or without. In <em>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI '26)</em>. <a href="https://doi.org/10.1145/3772318.3791494">https://doi.org/10.1145/3772318.3791494</a></p>
+</div>
+
+</body>
+</html>
