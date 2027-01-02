@@ -61,8 +61,8 @@ Each message in the log has `id`, `by`, `role` (`person` or `ai`), and `text`. T
 
 1. `stated`, `accepted`, and `rejected` need words copied exactly from a message of the person who decided. Otherwise the line counts as `proposed`.
 2. An AI system can propose. It cannot decide.
-3. "ok" and other answers of up to 12 characters count only together with the message of the proposer directly before them (field `answers`), and never as `stated`. A short decision such as "No cloud." therefore needs this field too.
-4. A quote is refused if it leaves out a negation, a question mark, or a condition at the beginning of its sentence. Examples are "send the names" from "Do not send the names" and "deploy" from "If the tests pass, deploy".
+3. "ok" and other answers of up to 12 characters count only together with the message of the proposer directly before them (field `answers`), and never as `stated`. A short decision such as "No cloud." therefore needs this field too. There is one exception in Japanese: a sentence of up to 12 characters counts without the field, also as `stated`, if it is a whole sentence, names its object with は or を after at least two kanji, katakana, or Latin letters, and ends in one of the listed endings of a request or a statement (ください, ないで, most forms in て, ます, ません, しない, いらない, お願い, にする). Sentences with a word that only points to something (such as 全部, 今回, or 提案 before は or を) or that leaves the matter open (such as 検討, 相談, or まだ) are excepted. 「名前は送らないで。」 and 「ログを消して」 count. 「ログは残す。」, 「赤は使わないで」, and 「締切は金曜です」 are clear too, but they need the field. 「許可は出てません」 counts although it reports a fact, because the program does not understand the sentence.
+4. A quote is refused if it leaves out a negation, a question mark, or a condition at the beginning of its sentence. Examples are "send the names" from "Do not send the names" and "deploy" from "If the tests pass, deploy". In Japanese, the words around the quote are checked as well: the rest of the sentence after it, conditions before it, a line break inside a sentence, a heading such as 「やらないこと」 above a list, and a next sentence that begins with words such as 「ただし」 or 「やっぱり」.
 5. A later decision replaces an earlier one only if its quote comes from a later message.
 
 The handoff prints the words next to each decision, so that a person can compare them.
@@ -87,9 +87,11 @@ This program was examined in that way before publication. One instance of an AI 
 
 ## What it does not do
 
-- It does not understand meaning. A joke, a remark taken back in the next sentence, or a condition later in the sentence passes. It shows that the words exist and who wrote them. A person should read each line once.
+- It does not understand meaning. A joke, a remark taken back in the next sentence, or a condition later in the sentence can pass. It shows that the words exist and who wrote them. A person should read each line once.
 - It does not recognize silent agreement. If the user simply continues, the line stays `proposed`.
-- The checks for negations and conditions know only English. In other languages a short sentence may be refused although it is clear.
+- The checks for negations, questions, and conditions know English and Japanese. The Japanese checks are lists of words and endings, so they miss what is not listed. In 30 invented messages that an AI system wrote without seeing the program, the Japanese checks accepted 2 of 15 quotes that should be refused (a joke, and one of two options that were still open) and refused 3 of 15 clear ones (a reason or a further plan followed in the same sentence or line). These messages are not included here. In harder cases that a reviewer wrote after reading the program, it accepted 4 of 12 that should be refused and refused 2 of 5 clear ones. No real conversations were used. If a clear quote is refused, quoting the whole sentence usually helps.
+- A Japanese message without any kana is checked only with the English rules, except that a question mark 「？」 is recognized. In a Japanese message, a quote with more than 2,000 characters before it in the same sentence, or in a list with 200 or more items or more than 20,000 characters above it, is refused. A message that contains any kana is treated as Japanese: "Rename the product to さくら in the header", copied from a sentence that goes on with "and in the footer", is refused, although the same cut in a message without kana is accepted.
+- In other languages negations and conditions are not recognized, and a short sentence may be refused although it is clear.
 - Whether such records improve the work of agents or people has not been tested.
 
 ## Why the two are kept apart
