@@ -478,7 +478,9 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.22 is t
 | README, home page, OPEN_QUESTIONS (OQ-110 to OQ-112), READING_GUIDE, llms.txt, sitemap | 2 January 2027 | Added the paper above |
 | .zenodo.json, CITATION.cff; pages of five papers | 2 January 2027 | Added the documents of this section to the description and abstract, set the version in CITATION.cff to 1.22, and corrected the statement of the release that first contains five of the papers |
 
-### 3.30 Changes after v1.22
+### 3.30 Changes included in v1.23
+
+The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.23 is the one after v1.22.
 
 | Document | Date | Change |
 |---|---|---|
@@ -488,6 +490,8 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.22 is t
 | README, home page, links.html, OPEN_QUESTIONS (OQ-116 to OQ-118), READING_GUIDE, llms.txt, sitemap; two/ (the words WONDER and NORMAL were added to the list of words that a link can open) | 2 January 2027 | Added the paper above |
 | Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them, version 1.1 (same file names; version 1 remains in the history of the repository); connected/ (learn.py, test_learn.py, results.json, README.md; revised. steps.md; new); figures/connected-steps.png and connected-group.png (new) | 2 January 2027 | Added: the steps between two events, reasons for and against a change, noticing what was automatic, groups that use the same questions, two calculations, predictions P11 to P14. Examples extended to matters without people. The additions were examined by two further instances of the AI before publication, and the text was corrected |
 | README, home page, links.html, OPEN_QUESTIONS (OQ-119 to OQ-121), READING_GUIDE, llms.txt | 2 January 2027 | Adapted to version 1.1 |
+| links.html; connected/steps.md | 2 January 2027 | Added the animated film of the example in steps.md |
+| .zenodo.json, CITATION.cff | 2 January 2027 | Added the documents of this section to the description and abstract, and set the version in CITATION.cff to 1.23 |
 
 ## 4. Revision of this document
 
