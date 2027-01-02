@@ -494,6 +494,14 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.23 is t
 | links.html; connected/steps.md | 2 January 2027 | Added the animated film of the example in steps.md |
 | .zenodo.json, CITATION.cff | 2 January 2027 | Added the documents of this section to the description and abstract, and set the version in CITATION.cff to 1.23 |
 
+### 3.31 Changes after v1.23
+
+| Document | Date | Change |
+|---|---|---|
+| Record of the DOI of v1.23 (CHANGELOG, CITING, README, SUMMARY, home page; Japanese and English) | 2 January 2027 | Added |
+| decision-record/ (decision_record.py, test_decision_record.py, README.md; version 0.2) | 2 January 2027 | Negations, questions, conditions, headings, and the next sentence are now checked in Japanese as well. In a comparison with 60,000 random texts the verdicts for English were unchanged, except that a question mark in full-width form is now recognized. Names, identifiers, and quotes are cleaned before they are printed, because a name with line breaks could forge the section DECIDED of the handoff; this also concerned the version published before. Checked before publication by a further instance of the AI that had not written it. Its effect has not been tested |
+| For researchers: three small studies (FOR_RESEARCHERS.md; docs/for-researchers/plan.py and message-pairs.csv; new, English only); README, llms.txt | 2 January 2027 | Three designs with numbers of participants that rest on assumed effects, draft materials, and the result that would count against each idea. None of the studies has been carried out |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.

@@ -32,12 +32,13 @@ The following are proposals, not results. Each one gives the reason why the chan
 
 The reasons, the conditions under which each proposal would be rejected, and the present status are given in [Proposed applications of Wave-Core Theory and their limits](docs/wave-core-proposed-applications-and-limits-v1.en.md). The framework is proposed as a method of description and has not been validated as a scientific theory. Researchers who wish to test any of these proposals are welcome.
 
-## Start with one of these three
+## Start with one of these four
 
 | If you want to | Open | What you get |
 |---|---|---|
 | keep a coding agent from changing your goal by itself | [Spiral Gate](https://github.com/dv9m59gnz8-cyber/spiral-gate) | a small plugin for Grok Build, Codex, and Claude Code; it asks you before the goal file changes |
 | find out what an AI's "you are right" is worth | [The Both-Sides Bound, calculator](https://dv9m59gnz8-cyber.github.io/wave-core-theory/both-sides-bound/) | an upper limit from one number, in the browser; nothing to install |
+| run a small study | [For researchers](FOR_RESEARCHERS.md) | three studies with numbers of participants, materials, and the result that would count against each |
 | know what the three terms are for | [Introduction](https://dv9m59gnz8-cyber.github.io/wave-core-theory/start.html) | a page for general readers, with examples |
 
 A small program for handoffs between AI agents: [decision record](decision-record/README.md) keeps what a person has decided apart from what an AI system has only proposed. An AI system cannot enter itself as the one who decided.
@@ -91,7 +92,7 @@ Depending on the reader's purpose, the following order is recommended. The locat
 | Reader | Read first | Read next |
 |---|---|---|
 | First-time readers | The [one-page summary](SUMMARY.md); the Introduction for General Readers | The Overview; [anticipated questions and answers](FAQ.md); the [guide to use](HOW_TO_USE.md) and the [prompt](wave-core-prompt.md) |
-| Researchers | The Overview; the Definitions | The NBIES document; the [preregistration](preregistration-nbies/README.md); the [errata](docs/errata-2025.en.md); the [analysis of the trial records](trials/reading.ja.md) (Japanese); the [open questions](OPEN_QUESTIONS.md) |
+| Researchers | [Three small studies](FOR_RESEARCHERS.md); the Overview; the Definitions | The NBIES document; the [preregistration](preregistration-nbies/README.md); the [errata](docs/errata-2025.en.md); the [analysis of the trial records](trials/reading.ja.md) (Japanese); the [open questions](OPEN_QUESTIONS.md) |
 | People in companies and organizations | The Introduction for General Readers; the document on companies and organizations | The Applications and Possibilities; Section 7 of the Overview (what has been measured and what has not been checked); Sections 5 and 6 of this README |
 | Developers of conversational AI | The [implementation guide](docs/implementation-guide.md); the [reference implementation](implementation/README.md) | Sections 4 and 6 of the NBIES document; the [preregistration](preregistration-nbies/README.md); the [record of design figures produced by a conversational AI](grok-build-thread/figures.md) |
 | People who wish to replicate the studies or propose applications | The [preregistration](preregistration-nbies/README.md); the [guide to proposing applications](PROPOSING_APPLICATIONS.md) | Section 9.2 of the NBIES document (falsifiable predictions); Sections 2.11 and 2.12 of the Applications and Possibilities (predictions and fair comparison); the [open questions](OPEN_QUESTIONS.md); the [trial records](trials/README.ja.md) (Japanese); the [prompt](wave-core-prompt.md); [A Path by Which Non-Experts Can Help Experts](docs/wave-core-lay-to-expert-v1.en.pdf) |
