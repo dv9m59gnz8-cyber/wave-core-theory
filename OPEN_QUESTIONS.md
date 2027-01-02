@@ -302,6 +302,16 @@ The following three questions are posed in Section 7 of [The AI wrote 33 times a
 | OQ-111 | Do readers who receive a record of decisions name the person who decided more accurately than readers who receive the full conversation with a search function? | 2027-01-02 | *The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was* |
 | OQ-112 | Do AI agents that receive a summary with a field for who decided change the goal of a task without permission less often? | 2027-01-02 | *The AI wrote 33 times as much and said most words first: why first use does not show whose idea it was* |
 
+### 2.26 What arises between a person and an AI system
+
+The following three questions are posed in Section 8 of [Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory](docs/recognized-not-yet-said-v1.en.pdf). They have not been tested.
+
+| No. | Question | Recorded | Source |
+|---|---|---|---|
+| OQ-113 | In tasks in which people can recognize a fitting result but cannot state it in advance, is a mutual exchange with an AI system better than each of three other arms with the same effort (apart, only the person reads, only the AI system reads)? | 2027-01-02 | *Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory* |
+| OQ-114 | Does the advantage of a mutual exchange grow with the number of proposals per turn and shrink with what the AI system already knows about the aim of the person? | 2027-01-02 | *Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory* |
+| OQ-115 | Do people who work with an AI system underestimate how much their own aim has changed during the work? | 2027-01-02 | *Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory* |
+
 ## 3. Closed questions
 
 Each closed question is stated with the limits of what was closed. Questions beyond those limits remain open in Section 2.

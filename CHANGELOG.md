@@ -478,6 +478,13 @@ The DOI referring to all versions is 10.5281/zenodo.25514334. Version v1.22 is t
 | README, home page, OPEN_QUESTIONS (OQ-110 to OQ-112), READING_GUIDE, llms.txt, sitemap | 2 January 2027 | Added the paper above |
 | .zenodo.json, CITATION.cff; pages of five papers | 2 January 2027 | Added the documents of this section to the description and abstract, set the version in CITATION.cff to 1.22, and corrected the statement of the release that first contains five of the papers |
 
+### 3.30 Changes after v1.22
+
+| Document | Date | Change |
+|---|---|---|
+| Recognized but not yet said: what may arise between a person and an AI system, how to test it, and eight possibilities of Wave-Core Theory, version 1 (docs/recognized-not-yet-said-v1.en.pdf, .en.md, -fulltext.en.html, papers/recognized-not-yet-said-v1.en.html; new, English only); between/ (between.py, test_between.py, run_all.py, results.json, README.md; new) | 2 January 2027 | Proposal of a test, calculation with assumed values, and hypotheses (no experiment). Corrected before publication after two further instances of the AI had reviewed it |
+| README, home page, links.html, OPEN_QUESTIONS (OQ-113 to OQ-115), READING_GUIDE, llms.txt, sitemap | 2 January 2027 | Added the paper above |
+
 ## 4. Revision of this document
 
 This document is updated whenever a document version is raised and whenever a release is made.
