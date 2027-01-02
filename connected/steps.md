@@ -28,6 +28,8 @@ Afterwards:
 
 A branch falls on a road, and on the next day a pupil gives a talk about bees and not about volcanoes.
 
+The same example as an animated film (43 seconds): https://youtube.com/shorts/m0MhA1fvRGE
+
 | Step | What came out | What it met, and what was central there | What changed | What else had to be true | Where it could have ended |
 |---|---|---|---|---|---|
 | 1 | A branch closes one lane | Morning traffic; people have to arrive in time | Cars turn into a side street | It is the rush hour | At night, nobody would have been there |
