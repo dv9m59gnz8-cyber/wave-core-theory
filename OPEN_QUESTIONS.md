@@ -314,13 +314,16 @@ The following three questions are posed in Section 8 of [Recognized but not yet 
 
 ### 2.27 Experiences while learning the theory
 
-The following three questions are posed in Section 11 of [Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them](docs/connected-or-obvious-v1.en.pdf). They have not been tested.
+The following questions are posed in Section 11 of [Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them](docs/connected-or-obvious-v1.en.pdf). They have not been tested.
 
 | No. | Question | Recorded | Source |
 |---|---|---|---|
 | OQ-116 | Does the strength of a feeling of connection during learning follow the speed of the change when the final level is held constant? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them* |
 | OQ-117 | Is the strength of this feeling related to the ability to tell connected events from unconnected ones? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them* |
 | OQ-118 | Among people who call the three questions obvious, how many use them in a new situation before the questions have been mentioned? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them* |
+| OQ-119 | After practice with the three questions, do people give more correct steps between two events in material about machines and nature than people who keep a diary, and is the difference smaller than half a standard deviation? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them*, version 1.1 |
+| OQ-120 | Do people mark more of their first readings as their own readings after practice, and is the gain larger in areas that they know well? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them*, version 1.1 |
+| OQ-121 | Do groups that use the same questions for their notes reach more correct steps together than groups that write freely, when the steps written alone are taken into account? | 2027-01-02 | *Everything seems connected, or it was obvious all along: predictions about what people may experience while learning Wave-Core Theory, and how to test them*, version 1.1 |
 
 ## 3. Closed questions
 
