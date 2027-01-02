@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINE / HELP — one sculpture, two words</title>
+<meta name="description" content="Walk around one sculpture that reads FINE from the front and HELP from the side. Then make your own from two words.">
+<meta property="og:title" content="Read this word. Then walk around it."><meta property="og:description" content="One sculpture, two words. Turn it yourself, and make your own."><meta property="og:image" content="https://dv9m59gnz8-cyber.github.io/wave-core-theory/two/assets/card.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:I;src:url(assets/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:I;src:url(assets/inter-700.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:I;src:url(assets/inter-800.woff2) format("woff2");font-weight:800;font-display:swap}
+*{box-sizing:border-box}html{background:#06191c;color:#fff8ec;font:17px/1.6 I,system-ui,sans-serif}body{margin:0}
+.stage{position:relative;height:min(86svh,980px);overflow:hidden;touch-action:pan-y}canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}canvas:active{cursor:grabbing}
+.top{position:absolute;inset:0 0 auto;padding:clamp(22px,5vh,54px) 20px 90px;text-align:center;pointer-events:none;background:linear-gradient(rgba(6,25,28,.50),rgba(6,25,28,.26) 55%,transparent)}
+h1{margin:0;font-size:clamp(30px,6.4vw,62px);line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance}.top p{margin:12px auto 0;max-width:32em;font-size:clamp(16px,2.2vw,20px)}
+.side{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:0 16px}
+button,input{font:inherit}.side button{min-height:50px;padding:0 24px;border:0;border-radius:14px;font-weight:800;letter-spacing:.06em;color:#06191c;background:#ffc533;cursor:pointer}.side #fb{background:#ff6a4a}.side #who{background:#06191c;color:#fff8ec;letter-spacing:0;font-weight:600;border:1px solid rgba(255,248,236,.4)}
+:focus-visible{outline:3px solid #a9ddff;outline-offset:3px}
+#load{position:absolute;inset:0;display:grid;place-items:center;background:#06191c}
+main{max-width:44rem;margin:0 auto;padding:56px 22px 90px}h2{font-size:clamp(24px,4vw,32px);line-height:1.2;letter-spacing:-.015em;margin:56px 0 14px}h2:first-child{margin-top:0}p{margin:0 0 16px}a{color:#a9ddff;text-underline-offset:3px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0 14px}label{font-size:15px;color:#c9dcd9}input{display:block;width:100%;margin-top:6px;height:58px;padding:0 16px;border-radius:12px;border:2px solid #2c5f64;background:#0b2b30;color:#fff8ec;font-size:26px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+form button,#share{grid-column:1/-1;height:54px;border:0;border-radius:12px;background:#8fe3cf;color:#06191c;font-weight:800;cursor:pointer}#share{width:100%;background:#a9ddff;margin-bottom:12px}.ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.ex button{border:1px solid #2c5f64;background:none;color:#fff8ec;border-radius:999px;padding:8px 16px;cursor:pointer}#msg{min-height:1.6em;color:#ffc533}
+dl{margin:0}dt{font-weight:800;font-size:21px;margin-top:20px}dt:nth-of-type(1){color:#ffc533}dt:nth-of-type(2){color:#a9ddff}dt:nth-of-type(3){color:#8fe3cf}dd{margin:4px 0 0}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="stage"><canvas aria-label="A sculpture in a hall with water. From the front it reads the first word, and from the side it reads the second word. Use the left and right arrow keys or the buttons to walk around it."></canvas>
+<div class="top"><h1>Read this word. Then walk around it.</h1><p>It is one sculpture. Drag to the left or right.</p></div>
+<div class="side"><button id="fa">FINE</button><button id="fb">HELP</button><button id="who">Who is behind it?</button></div><div id="load">Loading the sculpture…</div></div>
+<main>
+<h2>Make your own</h2>
+<p>Choose two words with the same number of letters, up to six. One of them will be seen from the front and the other from the side.</p>
+<form><label>From the front<input id="a" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>From the side<input id="b" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button>Make the sculpture</button></form>
+<button id="share" hidden>Share this sculpture</button><div id="msg" role="status"></div>
+<div class="ex"><button data-w="RUDE/BUSY">RUDE / BUSY</button><button data-w="COLD/WORN">COLD / WORN</button><button data-w="EASY/HARD">EASY / HARD</button><button data-w="YES/BUT">YES / BUT</button><button data-w="FINE/HELP">FINE / HELP</button></div>
+<h2>What it shows</h2>
+<p>Two people can look at the same thing, read different words, and both be right. What each of them sees is only the side that reaches them. The same can happen with what a person says or does. This is the idea that Wave-Core Theory gives names to.</p>
+<dl><dt>Projection</dt><dd>Projection is what comes out. It includes words, actions, and how a thing appears. In the sculpture, it is the word that you can read from where you stand.</dd>
+<dt>Core</dt><dd>The core is the present central axis of a person or a thing. In a person, it is what matters most right now. It cannot be read from outside, so you have to ask.</dd>
+<dt>Resonance</dt><dd>Resonance is the mutual action of cores on one another, through which a change arises in each. When two people compare what they see, both of them may come away with a different view.</dd></dl>
+<h2>Read more</h2>
+<p><a href="https://masatsunemekaru.substack.com/p/you-think-they-understood-they-think">You Think They Understood. They Think So Too.</a> This essay looks at research on e-mail, kindness, asking for help, and AI.</p>
+<p><a href="../start.html">An introduction to Wave-Core Theory</a>, with its possible uses and the questions that are still open. It has not been shown that this way of looking is more useful than others.</p>
+<p>Wave-Core Theory was founded by Masatsune Mekaru.</p>
+</main><script src="assets/page.js"></script></body></html>
