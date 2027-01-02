@@ -36,6 +36,6 @@ In ordinary words, for a person:
 
 Design-stage records such as `designs/` are not current claims. A reading order is in the [README](README.md).
 
-**How to cite.** All versions: 10.5281/zenodo.25514334. v1.0 (Overview, Definitions, Applications and Possibilities, NBIES, and others): 10.5281/zenodo.25514335. v1.1 (adds the Introduction, the preregistration, companies and organizations, and the guide to proposing applications): 10.5281/zenodo.25519304. v1.2 (version 1.1 of the six PDF documents): 10.5281/zenodo.25523784. The latest archived version is v1.22 (2 January 2027): 10.5281/zenodo.25885789. Forms for each document are in Section 8 of the README.
+**How to cite.** All versions: 10.5281/zenodo.25514334. v1.0 (Overview, Definitions, Applications and Possibilities, NBIES, and others): 10.5281/zenodo.25514335. v1.1 (adds the Introduction, the preregistration, companies and organizations, and the guide to proposing applications): 10.5281/zenodo.25519304. v1.2 (version 1.1 of the six PDF documents): 10.5281/zenodo.25523784. The latest archived version is v1.23 (2 January 2027): 10.5281/zenodo.25898094. Forms for each document are in Section 8 of the README.
 
 > Mekaru, M. (2026). *Overview of Wave-Core Theory: A method of describing situations with three terms—Core, resonance, and projection* (Version 1; English translation) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25514335
